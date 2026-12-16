@@ -1,22 +1,33 @@
 {
-  "updated_at": "2026-12-16 22:36 UTC",
+  "updated_at": "2026-12-16 22:40 UTC",
   "games": [
     {
       "sport": "NBA",
       "date": "2026-12-17T00:00Z",
       "status": "12/16 - 7:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "BOS -11.5",
         "total": "O/U 217.5",
         "home_ml": "-543",
-        "away_ml": "+409"
+        "away_ml": "+409",
+        "home_spread": -11.5
       },
       "edge": {
         "team": "Washington Wizards",
         "edge_pct": 0.4,
         "implied_pct": 19.6,
         "is_value": false
+      },
+      "projection": {
+        "proj_home": 117.1,
+        "proj_away": 107.5,
+        "proj_margin": 9.6,
+        "proj_total": 224.6,
+        "spread_pick": "Washington Wizards +11.5",
+        "spread_edge": -1.9,
+        "total_pick": "OVER 217.5",
+        "total_edge": 7.1
       },
       "home": {
         "name": "Boston Celtics",
@@ -46,17 +57,28 @@
       "date": "2026-12-17T00:00Z",
       "status": "12/16 - 7:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "CHA -3.5",
         "total": "O/U 210.5",
         "home_ml": "-160",
-        "away_ml": "+135"
+        "away_ml": "+135",
+        "home_spread": -3.5
       },
       "edge": {
         "team": "Charlotte Hornets",
         "edge_pct": 2.9,
         "implied_pct": 61.5,
         "is_value": false
+      },
+      "projection": {
+        "proj_home": 111.5,
+        "proj_away": 105.6,
+        "proj_margin": 5.9,
+        "proj_total": 217.0,
+        "spread_pick": "Charlotte Hornets -3.5",
+        "spread_edge": 2.4,
+        "total_pick": "OVER 210.5",
+        "total_edge": 6.5
       },
       "home": {
         "name": "Charlotte Hornets",
@@ -86,17 +108,28 @@
       "date": "2026-12-17T00:00Z",
       "status": "12/16 - 7:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "DET -5.5",
         "total": "O/U 214.5",
         "home_ml": "-202",
-        "away_ml": "+168"
+        "away_ml": "+168",
+        "home_spread": -5.5
       },
       "edge": {
         "team": "Phoenix Suns",
         "edge_pct": 2.7,
         "implied_pct": 37.3,
         "is_value": false
+      },
+      "projection": {
+        "proj_home": 110.7,
+        "proj_away": 107.7,
+        "proj_margin": 3.1,
+        "proj_total": 218.4,
+        "spread_pick": "Phoenix Suns +5.5",
+        "spread_edge": -2.4,
+        "total_pick": "OVER 214.5",
+        "total_edge": 3.9
       },
       "home": {
         "name": "Detroit Pistons",
@@ -132,11 +165,12 @@
       "date": "2026-12-17T00:00Z",
       "status": "12/16 - 7:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "IND -6.5",
         "total": "O/U 227.5",
         "home_ml": "-266",
-        "away_ml": "+218"
+        "away_ml": "+218",
+        "home_spread": -6.5
       },
       "edge": {
         "team": "Golden State Warriors",
@@ -144,14 +178,24 @@
         "implied_pct": 31.4,
         "is_value": true
       },
+      "projection": {
+        "proj_home": 109.7,
+        "proj_away": 107.7,
+        "proj_margin": 2.0,
+        "proj_total": 217.4,
+        "spread_pick": "Golden State Warriors +6.5",
+        "spread_edge": -4.5,
+        "total_pick": "UNDER 227.5",
+        "total_edge": -10.1
+      },
       "home": {
         "name": "Indiana Pacers",
         "record": "10-15",
         "win_prob": 45.3,
         "injury_penalty": 15.8,
         "injuries": [
-          "Johnny Furphy (G) \u2014 Out",
           "Tyrese Haliburton (G) \u2014 Day-To-Day",
+          "Johnny Furphy (G) \u2014 Out",
           "Quenton Jackson (G) \u2014 Out",
           "Ben Sheppard (G) \u2014 Out"
         ]
@@ -177,17 +221,28 @@
       "date": "2026-12-17T00:00Z",
       "status": "12/16 - 7:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "ORL -2.5",
         "total": "O/U 220.5",
         "home_ml": "-136",
-        "away_ml": "+115"
+        "away_ml": "+115",
+        "home_spread": -2.5
       },
       "edge": {
         "team": "Cleveland Cavaliers",
         "edge_pct": 2.6,
         "implied_pct": 46.5,
         "is_value": false
+      },
+      "projection": {
+        "proj_home": 109.9,
+        "proj_away": 110.3,
+        "proj_margin": -0.3,
+        "proj_total": 220.2,
+        "spread_pick": "Cleveland Cavaliers +2.5",
+        "spread_edge": -2.8,
+        "total_pick": "Pass",
+        "total_edge": -0.3
       },
       "home": {
         "name": "Orlando Magic",
@@ -219,17 +274,28 @@
       "date": "2026-12-17T00:30Z",
       "status": "12/16 - 7:30 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "DAL -4.5",
         "total": "O/U 224.5",
         "home_ml": "+159",
-        "away_ml": "-191"
+        "away_ml": "-191",
+        "home_spread": 4.5
       },
       "edge": {
         "team": "Brooklyn Nets",
         "edge_pct": 7.8,
         "implied_pct": 38.6,
         "is_value": false
+      },
+      "projection": {
+        "proj_home": 111.3,
+        "proj_away": 108.0,
+        "proj_margin": 3.3,
+        "proj_total": 219.3,
+        "spread_pick": "Brooklyn Nets +4.5",
+        "spread_edge": 7.8,
+        "total_pick": "UNDER 224.5",
+        "total_edge": -5.2
       },
       "home": {
         "name": "Brooklyn Nets",
@@ -263,17 +329,28 @@
       "date": "2026-12-17T00:30Z",
       "status": "12/16 - 7:30 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "TOR -4.5",
         "total": "O/U 217.5",
         "home_ml": "-173",
-        "away_ml": "+145"
+        "away_ml": "+145",
+        "home_spread": -4.5
       },
       "edge": {
         "team": "San Antonio Spurs",
         "edge_pct": 29.6,
         "implied_pct": 40.8,
         "is_value": true
+      },
+      "projection": {
+        "proj_home": 110.5,
+        "proj_away": 111.2,
+        "proj_margin": -0.8,
+        "proj_total": 221.7,
+        "spread_pick": "San Antonio Spurs +4.5",
+        "spread_edge": -5.3,
+        "total_pick": "OVER 217.5",
+        "total_edge": 4.2
       },
       "home": {
         "name": "Toronto Raptors",
@@ -310,17 +387,28 @@
       "date": "2026-12-17T01:00Z",
       "status": "12/16 - 8:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "CHI -1.5",
         "total": "O/U 236.5",
         "home_ml": "-108",
-        "away_ml": "-110"
+        "away_ml": "-110",
+        "home_spread": -1.5
       },
       "edge": {
         "team": "Chicago Bulls",
         "edge_pct": 13.7,
         "implied_pct": 51.9,
         "is_value": true
+      },
+      "projection": {
+        "proj_home": 113.0,
+        "proj_away": 107.4,
+        "proj_margin": 5.6,
+        "proj_total": 220.4,
+        "spread_pick": "Chicago Bulls -1.5",
+        "spread_edge": 4.1,
+        "total_pick": "UNDER 236.5",
+        "total_edge": -16.1
       },
       "home": {
         "name": "Chicago Bulls",
@@ -349,17 +437,28 @@
       "date": "2026-12-17T01:00Z",
       "status": "12/16 - 8:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "MIA -1.5",
         "total": "O/U 228.5",
         "home_ml": "-102",
-        "away_ml": "-116"
+        "away_ml": "-116",
+        "home_spread": 1.5
       },
       "edge": {
         "team": "Miami Heat",
         "edge_pct": 10.7,
         "implied_pct": 53.7,
         "is_value": true
+      },
+      "projection": {
+        "proj_home": 111.7,
+        "proj_away": 115.5,
+        "proj_margin": -3.8,
+        "proj_total": 227.2,
+        "spread_pick": "Miami Heat -1.5",
+        "spread_edge": -2.3,
+        "total_pick": "Pass",
+        "total_edge": -1.3
       },
       "home": {
         "name": "Memphis Grizzlies",
@@ -391,17 +490,28 @@
       "date": "2026-12-17T01:00Z",
       "status": "12/16 - 8:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "NY -6.5",
         "total": "O/U 224.5",
         "home_ml": "+199",
-        "away_ml": "-242"
+        "away_ml": "-242",
+        "home_spread": 6.5
       },
       "edge": {
         "team": "New Orleans Pelicans",
         "edge_pct": 3.2,
         "implied_pct": 33.4,
         "is_value": false
+      },
+      "projection": {
+        "proj_home": 110.0,
+        "proj_away": 110.2,
+        "proj_margin": -0.2,
+        "proj_total": 220.2,
+        "spread_pick": "New Orleans Pelicans +6.5",
+        "spread_edge": 6.3,
+        "total_pick": "UNDER 224.5",
+        "total_edge": -4.3
       },
       "home": {
         "name": "New Orleans Pelicans",
@@ -433,17 +543,28 @@
       "date": "2026-12-17T01:00Z",
       "status": "12/16 - 8:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "OKC -14.5",
         "total": "O/U 224.5",
         "home_ml": "-700",
-        "away_ml": "+503"
+        "away_ml": "+503",
+        "home_spread": -14.5
       },
       "edge": {
         "team": "Sacramento Kings",
         "edge_pct": 12.6,
         "implied_pct": 16.6,
         "is_value": true
+      },
+      "projection": {
+        "proj_home": 110.9,
+        "proj_away": 106.6,
+        "proj_margin": 4.2,
+        "proj_total": 217.5,
+        "spread_pick": "Sacramento Kings +14.5",
+        "spread_edge": -10.3,
+        "total_pick": "UNDER 224.5",
+        "total_edge": -7.0
       },
       "home": {
         "name": "Oklahoma City Thunder",
@@ -475,17 +596,28 @@
       "date": "2026-12-17T01:30Z",
       "status": "12/16 - 8:30 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "HOU -15.5",
         "total": "O/U 230.5",
         "home_ml": "-920",
-        "away_ml": "+620"
+        "away_ml": "+620",
+        "home_spread": -15.5
       },
       "edge": {
         "team": "Houston Rockets",
         "edge_pct": -0.2,
         "implied_pct": 90.2,
         "is_value": false
+      },
+      "projection": {
+        "proj_home": 118.1,
+        "proj_away": 103.7,
+        "proj_margin": 14.4,
+        "proj_total": 221.8,
+        "spread_pick": "Pass",
+        "spread_edge": -1.1,
+        "total_pick": "UNDER 230.5",
+        "total_edge": -8.7
       },
       "home": {
         "name": "Houston Rockets",
@@ -517,17 +649,28 @@
       "date": "2026-12-17T02:30Z",
       "status": "12/16 - 9:30 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "MIN -3.5",
         "total": "O/U 223.5",
         "home_ml": "-154",
-        "away_ml": "+130"
+        "away_ml": "+130",
+        "home_spread": -3.5
       },
       "edge": {
         "team": "Los Angeles Lakers",
         "edge_pct": 15.4,
         "implied_pct": 43.5,
         "is_value": true
+      },
+      "projection": {
+        "proj_home": 112.7,
+        "proj_away": 114.3,
+        "proj_margin": -1.5,
+        "proj_total": 227.0,
+        "spread_pick": "Los Angeles Lakers +3.5",
+        "spread_edge": -5.0,
+        "total_pick": "OVER 223.5",
+        "total_edge": 3.5
       },
       "home": {
         "name": "Minnesota Timberwolves",
@@ -561,70 +704,88 @@
       "date": "2026-12-17T00:30Z",
       "status": "12/16 - 7:30 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "PHI -155",
         "total": "O/U 5.5",
         "home_ml": "-155",
-        "away_ml": "+130"
+        "away_ml": "+130",
+        "home_spread": -1.5
       },
       "edge": {
         "team": "New York Rangers",
-        "edge_pct": 6.4,
+        "edge_pct": 3.4,
         "implied_pct": 43.5,
         "is_value": false
+      },
+      "projection": {
+        "proj_home": 3.1,
+        "proj_away": 2.6,
+        "proj_margin": 0.5,
+        "proj_total": 5.6,
+        "spread_pick": "New York Rangers +1.5",
+        "spread_edge": -1.0,
+        "total_pick": "Pass",
+        "total_edge": 0.1
       },
       "home": {
         "name": "Philadelphia Flyers",
         "record": "12-17-6",
-        "win_prob": 50.1,
-        "injury_penalty": 9.5,
+        "win_prob": 53.1,
+        "injury_penalty": 5.5,
         "injuries": [
           "Porter Martone (RW) \u2014 Day-To-Day",
-          "Dan Vladar (G) \u2014 Injured Reserve",
-          "Nikita Grebenkin (RW) \u2014 Injured Reserve"
+          "Dan Vladar (G) \u2014 Injured Reserve"
         ]
       },
       "away": {
         "name": "New York Rangers",
         "record": "18-14-2",
-        "win_prob": 49.9,
+        "win_prob": 46.9,
         "injury_penalty": 22.0,
         "injuries": [
           "Eeli Tolvanen (RW) \u2014 Injured Reserve",
           "Pavel Dorofeyev (RW) \u2014 Injured Reserve",
           "Gabe Perreault (RW) \u2014 Injured Reserve",
-          "Oliver Bjorkstrand (RW) \u2014 Injured Reserve",
           "Alberts Smits (D) \u2014 Injured Reserve",
-          "Joe Veleno (C) \u2014 Injured Reserve",
-          "Igor Shesterkin (G) \u2014 Injured Reserve",
           "Aidan Thompson (C) \u2014 Injured Reserve",
           "Adam Sykora (LW) \u2014 Injured Reserve"
         ]
       },
       "pick": "Philadelphia Flyers",
-      "confidence": 50.1
+      "confidence": 53.1
     },
     {
       "sport": "NHL",
       "date": "2026-12-17T02:00Z",
       "status": "12/16 - 9:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "COL -265",
         "total": "O/U 6.5",
         "home_ml": "-265",
-        "away_ml": "+215"
+        "away_ml": "+215",
+        "home_spread": -1.5
       },
       "edge": {
         "team": "New York Islanders",
-        "edge_pct": 11.0,
+        "edge_pct": 13.9,
         "implied_pct": 31.7,
         "is_value": true
+      },
+      "projection": {
+        "proj_home": 3.0,
+        "proj_away": 2.8,
+        "proj_margin": 0.2,
+        "proj_total": 5.8,
+        "spread_pick": "New York Islanders +1.5",
+        "spread_edge": -1.3,
+        "total_pick": "UNDER 6.5",
+        "total_edge": -0.7
       },
       "home": {
         "name": "Colorado Avalanche",
         "record": "20-9-4",
-        "win_prob": 57.3,
+        "win_prob": 54.3,
         "injury_penalty": 20.0,
         "injuries": [
           "Logan O'Connor (RW) \u2014 Out",
@@ -636,39 +797,49 @@
       "away": {
         "name": "New York Islanders",
         "record": "15-11-7",
-        "win_prob": 42.7,
-        "injury_penalty": 16.0,
+        "win_prob": 45.7,
+        "injury_penalty": 12.0,
         "injuries": [
           "Ryan Pulock (D) \u2014 Out",
           "Anthony Duclair (LW) \u2014 Injured Reserve",
-          "Kyle Palmieri (C) \u2014 Injured Reserve",
-          "Alexander Romanov (D) \u2014 Injured Reserve"
+          "Kyle Palmieri (C) \u2014 Injured Reserve"
         ]
       },
       "pick": "Colorado Avalanche",
-      "confidence": 57.3
+      "confidence": 54.3
     },
     {
       "sport": "NHL",
       "date": "2026-12-17T02:00Z",
       "status": "12/16 - 9:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "ANA -278",
         "total": "O/U 6.5",
         "home_ml": "-278",
-        "away_ml": "+225"
+        "away_ml": "+225",
+        "home_spread": -1.5
       },
       "edge": {
         "team": "Anaheim Ducks",
-        "edge_pct": 6.3,
+        "edge_pct": 5.3,
         "implied_pct": 73.5,
         "is_value": false
+      },
+      "projection": {
+        "proj_home": 3.1,
+        "proj_away": 2.2,
+        "proj_margin": 0.9,
+        "proj_total": 5.3,
+        "spread_pick": "Vancouver Canucks +1.5",
+        "spread_edge": -0.6,
+        "total_pick": "UNDER 6.5",
+        "total_edge": -1.2
       },
       "home": {
         "name": "Anaheim Ducks",
         "record": "16-16-3",
-        "win_prob": 79.9,
+        "win_prob": 78.9,
         "injury_penalty": 8.0,
         "injuries": [
           "Troy Terry (RW) \u2014 Out",
@@ -678,36 +849,46 @@
       "away": {
         "name": "Vancouver Canucks",
         "record": "7-27-2",
-        "win_prob": 20.1,
-        "injury_penalty": 22.0,
+        "win_prob": 21.1,
+        "injury_penalty": 20.0,
         "injuries": [
           "Jake DeBrusk (LW) \u2014 Injured Reserve",
           "Zeev Buium (D) \u2014 Injured Reserve",
           "Filip Chytil (C) \u2014 Injured Reserve",
           "Guillaume Brisebois (D) \u2014 Injured Reserve",
-          "Mackenzie MacEachern (LW) \u2014 Injured Reserve",
-          "Thatcher Demko (G) \u2014 Injured Reserve"
+          "Mackenzie MacEachern (LW) \u2014 Injured Reserve"
         ]
       },
       "pick": "Anaheim Ducks",
-      "confidence": 79.9
+      "confidence": 78.9
     },
     {
       "sport": "NHL",
       "date": "2026-12-17T03:00Z",
       "status": "12/16 - 10:00 PM EST",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "VGK -238",
         "total": "O/U 6.5",
         "home_ml": "-238",
-        "away_ml": "+195"
+        "away_ml": "+195",
+        "home_spread": -1.5
       },
       "edge": {
         "team": "Vegas Golden Knights",
         "edge_pct": -0.4,
         "implied_pct": 70.4,
         "is_value": false
+      },
+      "projection": {
+        "proj_home": 3.4,
+        "proj_away": 2.8,
+        "proj_margin": 0.6,
+        "proj_total": 6.2,
+        "spread_pick": "San Jose Sharks +1.5",
+        "spread_edge": -0.9,
+        "total_pick": "Pass",
+        "total_edge": -0.3
       },
       "home": {
         "name": "Vegas Golden Knights",

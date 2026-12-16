@@ -88,6 +88,7 @@ def extract_odds(comp: dict) -> dict:
         "total": f"O/U {over_under}" if over_under is not None else "N/A",
         "home_ml": fmt_ml(home_ml),
         "away_ml": fmt_ml(away_ml),
+        "home_spread": o.get("spread"),
     }
 
 
@@ -124,6 +125,96 @@ def calculate_edge(home_name: str, away_name: str, home_prob: float, away_prob: 
         "edge_pct": best_edge,
         "implied_pct": best_imp,
         "is_value": best_edge >= 10.0,  # Flags games with >= 10% model edge as value plays
+    }
+
+
+LEAGUE_BASE_SCORING = {
+    "NBA": {"avg_pts": 113.0, "form_scale": 14.0, "home_edge": 2.5, "inj_scale": 28.0, "spread_thresh": 1.5, "total_thresh": 2.5},
+    "NHL": {"avg_pts": 3.05,  "form_scale": 1.1,  "home_edge": 0.25, "inj_scale": 2.5,  "spread_thresh": 0.35, "total_thresh": 0.45},
+}
+
+
+def parse_spread_number(spread_str: str, home_name: str):
+    """
+    Parses a spread string like 'BOS -6.5' or 'Boston Celtics +3.5' into a home-team line.
+    Returns float (negative if home is favored, positive if home is underdog) or None.
+    """
+    if not spread_str or spread_str == "N/A":
+        return None
+    m = re.search(r"([+-]?\d+(?:\.\d+)?)", spread_str)
+    if not m:
+        return None
+    val = float(m.group(1))
+    # If the spread string names the away team with a negative line, flip sign for home
+    home_last = home_name.lower().split()[-1]
+    if home_last not in spread_str.lower() and not any(part in spread_str.lower() for part in home_name.lower().split()[:1]):
+        return -val
+    return val
+
+
+def parse_total_number(total_str: str):
+    """Parses 'O/U 224.5' into 224.5, or None."""
+    if not total_str or total_str == "N/A":
+        return None
+    m = re.search(r"(\d+(?:\.\d+)?)", total_str)
+    return float(m.group(1)) if m else None
+
+
+def project_spread_and_total(
+    sport: str,
+    home_name: str,
+    away_name: str,
+    home_form: float,
+    away_form: float,
+    home_inj_pen: float,
+    away_inj_pen: float,
+    odds: dict,
+) -> dict:
+    cfg = LEAGUE_BASE_SCORING[sport]
+
+    # Expected scoring per team based on league average, win% form, home edge, and injuries
+    home_exp = cfg["avg_pts"] + (home_form - 0.5) * cfg["form_scale"] + cfg["home_edge"] - (home_inj_pen * cfg["inj_scale"])
+    away_exp = cfg["avg_pts"] + (away_form - 0.5) * cfg["form_scale"] - (away_inj_pen * cfg["inj_scale"])
+
+    proj_margin = round(home_exp - away_exp, 1)  # Positive = home projected to win by X
+    proj_total = round(home_exp + away_exp, 1)
+
+    # Spread pick (prefer ESPN's numeric home line; the details string uses abbreviations)
+    home_spread = odds.get("home_spread")
+    if home_spread is None:
+        home_spread = parse_spread_number(odds.get("spread"), home_name)
+    spread_pick = "Pass"
+    spread_edge = None
+    if home_spread is not None:
+        # home covers if proj_margin + home_spread > 0
+        cover_diff = proj_margin + home_spread
+        spread_edge = round(cover_diff, 1)
+        if cover_diff >= cfg["spread_thresh"]:
+            spread_pick = f"{home_name} {home_spread:+g}"
+        elif cover_diff <= -cfg["spread_thresh"]:
+            spread_pick = f"{away_name} {-home_spread:+g}"
+
+    # Total pick
+    total_line = parse_total_number(odds.get("total"))
+    total_pick = "Pass"
+    total_edge = None
+    if total_line is not None:
+        diff = proj_total - total_line
+        total_edge = round(diff, 1)
+        if diff >= cfg["total_thresh"]:
+            total_pick = f"OVER {total_line:g}"
+        elif diff <= -cfg["total_thresh"]:
+            total_pick = f"UNDER {total_line:g}"
+
+    return {
+        "proj_home": round(home_exp, 1),
+        "proj_away": round(away_exp, 1),
+        "proj_margin": proj_margin,
+        "proj_total": proj_total,
+        "spread_pick": spread_pick,
+        "spread_edge": spread_edge,
+        "total_pick": total_pick,
+        "total_edge": total_edge,
     }
 
 
@@ -259,6 +350,10 @@ def build_predictions() -> dict:
             confidence = round(max(home_prob, away_prob) * 100, 1)
             odds = extract_odds(comp)
             edge = calculate_edge(home_name, away_name, home_prob, away_prob, odds)
+            proj = project_spread_and_total(
+                sport, home_name, away_name, home_form, away_form,
+                home_inj["penalty"], away_inj["penalty"], odds,
+            )
 
             output["games"].append({
                 "sport": sport,
@@ -266,6 +361,7 @@ def build_predictions() -> dict:
                 "status": comp.get("status", {}).get("type", {}).get("shortDetail", "Scheduled"),
                 "odds": odds,
                 "edge": edge,
+                "projection": proj,
                 "home": {
                     "name": home_name,
                     "record": home_rec,

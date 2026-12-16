@@ -116,6 +116,11 @@
             <span class="badge">${g.confidence}% conf.</span>
           </div>
           ${edgeHtml}
+          ${g.projection ? `<div class="odds-row" style="margin-top:10px;margin-bottom:0">
+            <span>Proj: <strong>${g.projection.proj_away} - ${g.projection.proj_home}</strong></span>
+            <span>Spread: <strong>${g.projection.spread_pick}</strong></span>
+            <span>Total: <strong>${g.projection.total_pick}</strong></span>
+          </div>` : ''}
           <details>
             <summary>
               <span>Injuries (${totalInj})</span>
