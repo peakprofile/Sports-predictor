@@ -2,6 +2,7 @@ import json
 import math
 import os
 from datetime import datetime, timezone
+import re
 import urllib.request
 
 os.makedirs("data", exist_ok=True)
@@ -11,11 +12,15 @@ LEAGUES = {
         "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
         "injuries": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
         "home_advantage": 0.035,
+        "leaders": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/{season}/types/2/leaders",
+        "star_categories": {"pointsPerGame": 3.0, "PER": 3.0, "minutesPerGame": 1.8},
     },
     "NHL": {
         "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
         "injuries": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries",
         "home_advantage": 0.025,
+        "leaders": "https://sports.core.api.espn.com/v2/sports/hockey/leagues/nhl/seasons/{season}/types/2/leaders",
+        "star_categories": {"points": 3.0, "goals": 2.5, "wins": 2.5, "savePct": 2.0},
     },
 }
 
@@ -122,7 +127,51 @@ def calculate_edge(home_name: str, away_name: str, home_prob: float, away_prob: 
     }
 
 
-def fetch_league_injuries(url: str) -> dict:
+def fetch_star_multipliers(cfg: dict) -> dict:
+    """Maps athlete id -> injury weight multiplier from league leader boards.
+
+    A top-5 scorer's absence counts up to 3x a role player's; top 25 counts
+    at least 1.5x. Players on no leader board keep the base weight (1.0).
+    """
+    now = datetime.now(timezone.utc)
+    season = now.year + 1 if now.month >= 7 else now.year
+    multipliers = {}
+    try:
+        data = fetch_json(cfg["leaders"].format(season=season))
+    except Exception as e:
+        print(f"Error fetching leaders: {e}")
+        return multipliers
+    for category in data.get("categories", []):
+        top_mult = cfg["star_categories"].get(category.get("name"))
+        if not top_mult:
+            continue
+        for rank, leader in enumerate(category.get("leaders", []), start=1):
+            ref = leader.get("athlete", {}).get("$ref", "")
+            m = re.search(r"/athletes/(\d+)", ref)
+            if not m:
+                continue
+            if rank <= 5:
+                mult = top_mult
+            elif rank <= 10:
+                mult = max(1.5, top_mult - 0.5)
+            else:
+                mult = 1.5
+            athlete_id = m.group(1)
+            multipliers[athlete_id] = max(multipliers.get(athlete_id, 1.0), mult)
+    print(f"Star multipliers loaded for {len(multipliers)} players")
+    return multipliers
+
+
+def athlete_id_from_injury(item: dict):
+    for link in item.get("athlete", {}).get("links", []):
+        m = re.search(r"/id/(\d+)/", link.get("href", ""))
+        if m:
+            return m.group(1)
+    return None
+
+
+def fetch_league_injuries(url: str, star_multipliers: dict = None) -> dict:
+    star_multipliers = star_multipliers or {}
     injury_map = {}
     try:
         data = fetch_json(url)
@@ -143,13 +192,14 @@ def fetch_league_injuries(url: str) -> dict:
             athlete = item.get("athlete", {}).get("displayName", "Unknown")
             pos = item.get("athlete", {}).get("position", {}).get("abbreviation", "")
             weight = INJURY_WEIGHTS.get(status, 0.01)
+            weight *= star_multipliers.get(athlete_id_from_injury(item), 1.0)
 
             penalty += weight
             label = f"{athlete} ({pos}) — {status}" if pos else f"{athlete} — {status}"
             flagged.append(label)
 
         injury_map[team_name] = {
-            "penalty": min(penalty, 0.14),
+            "penalty": min(penalty, 0.22),
             "list": flagged,
         }
 
@@ -174,7 +224,8 @@ def build_predictions() -> dict:
             print(f"Error fetching {sport} scoreboard: {e}")
             continue
 
-        injuries_by_team = fetch_league_injuries(cfg["injuries"])
+        star_multipliers = fetch_star_multipliers(cfg)
+        injuries_by_team = fetch_league_injuries(cfg["injuries"], star_multipliers)
         print(f"{sport}: loaded injuries for {len(injuries_by_team)} teams")
 
         for event in scoreboard.get("events", []):
