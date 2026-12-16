@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sports Predictor</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 16px;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #0e2140; color: #f3eddc;
+  }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; color: #d9a514; }
+  #updated { font-size: 0.85rem; opacity: 0.75; margin-bottom: 16px; }
+  .pick {
+    background: #fffdf6; color: #0e2140;
+    border-radius: 12px; padding: 14px 16px; margin-bottom: 12px;
+  }
+  .pick .matchup { font-weight: 700; }
+  .pick .meta { font-size: 0.9rem; opacity: 0.8; margin-top: 4px; }
+  .empty { opacity: 0.8; }
+</style>
+</head>
+<body>
+<h1>Sports Predictor</h1>
+<div id="updated">Loading…</div>
+<div id="picks"></div>
+<script>
+async function load() {
+  const updated = document.getElementById('updated');
+  const picksEl = document.getElementById('picks');
+  try {
+    const res = await fetch('data/predictions.json', { cache: 'no-store' });
+    const data = await res.json();
+    updated.textContent = data.updated_at
+      ? 'Updated ' + new Date(data.updated_at).toLocaleString()
+      : 'Not updated yet';
+    const picks = data.picks || [];
+    if (!picks.length) {
+      picksEl.innerHTML = '<p class="empty">No predictions yet — check back after the next update.</p>';
+      return;
+    }
+    picksEl.innerHTML = picks.map(p => `
+      <div class="pick">
+        <div class="matchup">${p.matchup ?? ''}</div>
+        <div class="meta">${p.pick ?? ''}${p.odds ? ' · ' + p.odds : ''}${p.score ? ' · Score ' + p.score : ''}</div>
+        ${p.reason ? `<div class="meta">${p.reason}</div>` : ''}
+      </div>`).join('');
+  } catch (e) {
+    updated.textContent = 'Could not load predictions.';
+  }
+}
+load();
+</script>
+</body>
+</html>
