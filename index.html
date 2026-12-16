@@ -83,6 +83,13 @@
       el.innerHTML = games.map(g => {
         const odds = g.odds || { spread: 'N/A', total: 'N/A', home_ml: 'N/A', away_ml: 'N/A' };
         const edge = g.edge || { team: null, edge_pct: null, implied_pct: null, is_value: false };
+        const proj = g.projections || {};
+        const projHtml = proj.proj_total
+          ? `<div class="odds-row" style="margin-top:8px; margin-bottom:0;">
+               <span>Spread Pick: <strong>${proj.spread_pick || 'Pass'}</strong></span>
+               <span>Total Pick: <strong>${proj.total_pick || 'Pass'}</strong> <span style="opacity:.7">(${proj.proj_total})</span></span>
+             </div>`
+          : '';
         const totalInj = (g.away.injuries?.length || 0) + (g.home.injuries?.length || 0);
 
         const edgeHtml = edge.edge_pct !== null
@@ -116,11 +123,7 @@
             <span class="badge">${g.confidence}% conf.</span>
           </div>
           ${edgeHtml}
-          ${g.projection ? `<div class="odds-row" style="margin-top:10px;margin-bottom:0">
-            <span>Proj: <strong>${g.projection.proj_away} - ${g.projection.proj_home}</strong></span>
-            <span>Spread: <strong>${g.projection.spread_pick}</strong></span>
-            <span>Total: <strong>${g.projection.total_pick}</strong></span>
-          </div>` : ''}
+          ${projHtml}
           <details>
             <summary>
               <span>Injuries (${totalInj})</span>

@@ -361,7 +361,7 @@ def build_predictions() -> dict:
                 "status": comp.get("status", {}).get("type", {}).get("shortDetail", "Scheduled"),
                 "odds": odds,
                 "edge": edge,
-                "projection": proj,
+                "projections": proj,
                 "home": {
                     "name": home_name,
                     "record": home_rec,
