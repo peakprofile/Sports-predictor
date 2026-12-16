@@ -379,10 +379,11 @@ def build_predictions() -> dict:
             confidence = round(max(home_prob, away_prob) * 100, 1)
             odds = extract_odds(comp)
             edge = calculate_edge(home_name, away_name, home_prob, away_prob, odds)
+            home_abbr = home["team"].get("abbreviation", "")
             proj = project_spread_and_total(
                 sport, home_name, away_name, home_form, away_form,
                 home_inj["penalty"], away_inj["penalty"], odds,
-                home_abbr=home["team"].get("abbreviation", ""),
+                home_abbr=home_abbr,
             )
 
             output["games"].append({
