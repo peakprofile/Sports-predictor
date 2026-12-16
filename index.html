@@ -36,6 +36,10 @@
     .inj-section { margin-top: 8px; font-size: 0.78rem; line-height: 1.45; color: var(--muted); }
     .inj-team { color: var(--text); font-weight: 600; margin-top: 6px; display: block; }
     .inj-list { margin: 2px 0 0 14px; padding: 0; }
+    .card.value-card { border-color: var(--green); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.25); }
+    .edge-badge { background: rgba(56, 189, 248, 0.15); color: var(--accent); padding: 4px 8px; border-radius: 8px; font-weight: 700; font-size: 0.72rem; }
+    .edge-badge.positive { background: rgba(34, 197, 94, 0.18); color: var(--green); }
+    .edge-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; color: var(--muted); margin-top: 6px; }
   </style>
 </head>
 <body>
@@ -78,9 +82,18 @@
       if (!games.length) { el.innerHTML = '<div class="card">No games scheduled.</div>'; return; }
       el.innerHTML = games.map(g => {
         const odds = g.odds || { spread: 'N/A', total: 'N/A', home_ml: 'N/A', away_ml: 'N/A' };
+        const edge = g.edge || { team: null, edge_pct: null, implied_pct: null, is_value: false };
         const totalInj = (g.away.injuries?.length || 0) + (g.home.injuries?.length || 0);
+
+        const edgeHtml = edge.edge_pct !== null
+          ? `<div class="edge-row">
+               <span>Best Edge: <strong>${edge.team}</strong> (Implied ${edge.implied_pct}%)</span>
+               <span class="edge-badge ${edge.is_value ? 'positive' : ''}">${edge.edge_pct > 0 ? '+' : ''}${edge.edge_pct}%${edge.is_value ? ' VALUE' : ''}</span>
+             </div>`
+          : '';
+
         return `
-        <div class="card">
+        <div class="card ${edge.is_value ? 'value-card' : ''}">
           <div class="meta"><span>${g.sport}</span><span>${g.status}</span></div>
           <div class="matchup">
             <span>${g.away.name} <span class="rec">(${g.away.record})</span></span>
@@ -102,10 +115,7 @@
             <span>Pick: <strong>${g.pick}</strong></span>
             <span class="badge">${g.confidence}% conf.</span>
           </div>
-          ${g.edge && g.edge.team ? `<div class="odds-row" style="margin-top:10px;margin-bottom:0">
-            <span>Edge: <strong>${g.edge.team} ${g.edge.edge_pct > 0 ? '+' : ''}${g.edge.edge_pct}%</strong> vs ${g.edge.implied_pct}% implied</span>
-            ${g.edge.is_value ? '<span class="badge">VALUE</span>' : ''}
-          </div>` : ''}
+          ${edgeHtml}
           <details>
             <summary>
               <span>Injuries (${totalInj})</span>
