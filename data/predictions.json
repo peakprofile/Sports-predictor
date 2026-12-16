@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 22:42 UTC",
+  "updated_at": "2026-12-16 22:46 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -20,14 +20,14 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 117.1,
-        "proj_away": 107.5,
-        "proj_margin": 9.6,
-        "proj_total": 224.6,
+        "proj_home": 117.9,
+        "proj_away": 107.4,
+        "proj_margin": 10.4,
+        "proj_total": 225.3,
         "spread_pick": "Washington Wizards +11.5",
-        "spread_edge": -1.9,
+        "spread_edge": -1.1,
         "total_pick": "OVER 217.5",
-        "total_edge": 7.1
+        "total_edge": 7.8
       },
       "home": {
         "name": "Boston Celtics",
@@ -72,13 +72,13 @@
       },
       "projections": {
         "proj_home": 111.5,
-        "proj_away": 105.6,
-        "proj_margin": 5.9,
-        "proj_total": 217.0,
+        "proj_away": 105.2,
+        "proj_margin": 6.2,
+        "proj_total": 216.7,
         "spread_pick": "Charlotte Hornets -3.5",
-        "spread_edge": 2.4,
+        "spread_edge": 2.7,
         "total_pick": "OVER 210.5",
-        "total_edge": 6.5
+        "total_edge": 6.2
       },
       "home": {
         "name": "Charlotte Hornets",
@@ -122,14 +122,14 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 110.7,
+        "proj_home": 111.0,
         "proj_away": 107.7,
-        "proj_margin": 3.1,
-        "proj_total": 218.4,
+        "proj_margin": 3.3,
+        "proj_total": 218.7,
         "spread_pick": "Phoenix Suns +5.5",
-        "spread_edge": -2.4,
+        "spread_edge": -2.2,
         "total_pick": "OVER 214.5",
-        "total_edge": 3.9
+        "total_edge": 4.2
       },
       "home": {
         "name": "Detroit Pistons",
@@ -168,25 +168,25 @@
         "provider": "DraftKings",
         "spread": "IND -6.5",
         "total": "O/U 227.5",
-        "home_ml": "-266",
-        "away_ml": "+218",
+        "home_ml": "-249",
+        "away_ml": "+205",
         "home_spread": -6.5
       },
       "edge": {
         "team": "Golden State Warriors",
-        "edge_pct": 23.2,
-        "implied_pct": 31.4,
+        "edge_pct": 21.9,
+        "implied_pct": 32.8,
         "is_value": true
       },
       "projections": {
         "proj_home": 109.7,
-        "proj_away": 107.7,
-        "proj_margin": 2.0,
-        "proj_total": 217.4,
+        "proj_away": 107.9,
+        "proj_margin": 1.8,
+        "proj_total": 217.5,
         "spread_pick": "Golden State Warriors +6.5",
-        "spread_edge": -4.5,
+        "spread_edge": -4.7,
         "total_pick": "UNDER 227.5",
-        "total_edge": -10.1
+        "total_edge": -10.0
       },
       "home": {
         "name": "Indiana Pacers",
@@ -235,14 +235,14 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 109.9,
-        "proj_away": 110.3,
-        "proj_margin": -0.3,
-        "proj_total": 220.2,
+        "proj_home": 110.1,
+        "proj_away": 110.5,
+        "proj_margin": -0.4,
+        "proj_total": 220.5,
         "spread_pick": "Cleveland Cavaliers +2.5",
-        "spread_edge": -2.8,
-        "total_pick": "Pass",
-        "total_edge": -0.3
+        "spread_edge": -2.9,
+        "total_pick": "Lean OVER 220.5",
+        "total_edge": 0.0
       },
       "home": {
         "name": "Orlando Magic",
@@ -288,14 +288,14 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 111.3,
-        "proj_away": 108.0,
-        "proj_margin": 3.3,
-        "proj_total": 219.3,
+        "proj_home": 111.4,
+        "proj_away": 108.2,
+        "proj_margin": 3.1,
+        "proj_total": 219.6,
         "spread_pick": "Brooklyn Nets +4.5",
-        "spread_edge": 7.8,
+        "spread_edge": 7.6,
         "total_pick": "UNDER 224.5",
-        "total_edge": -5.2
+        "total_edge": -4.9
       },
       "home": {
         "name": "Brooklyn Nets",
@@ -344,13 +344,13 @@
       },
       "projections": {
         "proj_home": 110.5,
-        "proj_away": 111.2,
-        "proj_margin": -0.8,
-        "proj_total": 221.7,
+        "proj_away": 111.9,
+        "proj_margin": -1.4,
+        "proj_total": 222.4,
         "spread_pick": "San Antonio Spurs +4.5",
-        "spread_edge": -5.3,
+        "spread_edge": -5.9,
         "total_pick": "OVER 217.5",
-        "total_edge": 4.2
+        "total_edge": 4.9
       },
       "home": {
         "name": "Toronto Raptors",
@@ -401,12 +401,12 @@
         "is_value": true
       },
       "projections": {
-        "proj_home": 113.0,
-        "proj_away": 107.4,
-        "proj_margin": 5.6,
+        "proj_home": 113.2,
+        "proj_away": 107.2,
+        "proj_margin": 6.0,
         "proj_total": 220.4,
         "spread_pick": "Chicago Bulls -1.5",
-        "spread_edge": 4.1,
+        "spread_edge": 4.5,
         "total_pick": "UNDER 236.5",
         "total_edge": -16.1
       },
@@ -451,14 +451,14 @@
         "is_value": true
       },
       "projections": {
-        "proj_home": 111.7,
-        "proj_away": 115.5,
-        "proj_margin": -3.8,
-        "proj_total": 227.2,
+        "proj_home": 112.1,
+        "proj_away": 116.4,
+        "proj_margin": -4.3,
+        "proj_total": 228.4,
         "spread_pick": "Miami Heat -1.5",
-        "spread_edge": -2.3,
-        "total_pick": "Pass",
-        "total_edge": -1.3
+        "spread_edge": -2.8,
+        "total_pick": "Lean UNDER 228.5",
+        "total_edge": -0.1
       },
       "home": {
         "name": "Memphis Grizzlies",
@@ -504,14 +504,14 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 110.0,
-        "proj_away": 110.2,
-        "proj_margin": -0.2,
-        "proj_total": 220.2,
+        "proj_home": 109.9,
+        "proj_away": 110.5,
+        "proj_margin": -0.6,
+        "proj_total": 220.4,
         "spread_pick": "New Orleans Pelicans +6.5",
-        "spread_edge": 6.3,
+        "spread_edge": 5.9,
         "total_pick": "UNDER 224.5",
-        "total_edge": -4.3
+        "total_edge": -4.1
       },
       "home": {
         "name": "New Orleans Pelicans",
@@ -557,14 +557,14 @@
         "is_value": true
       },
       "projections": {
-        "proj_home": 110.9,
-        "proj_away": 106.6,
-        "proj_margin": 4.2,
-        "proj_total": 217.5,
+        "proj_home": 111.1,
+        "proj_away": 106.3,
+        "proj_margin": 4.8,
+        "proj_total": 217.4,
         "spread_pick": "Sacramento Kings +14.5",
-        "spread_edge": -10.3,
+        "spread_edge": -9.7,
         "total_pick": "UNDER 224.5",
-        "total_edge": -7.0
+        "total_edge": -7.1
       },
       "home": {
         "name": "Oklahoma City Thunder",
@@ -610,14 +610,14 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 118.1,
-        "proj_away": 103.7,
-        "proj_margin": 14.4,
-        "proj_total": 221.8,
-        "spread_pick": "Pass",
-        "spread_edge": -1.1,
+        "proj_home": 119.0,
+        "proj_away": 103.2,
+        "proj_margin": 15.8,
+        "proj_total": 222.2,
+        "spread_pick": "Lean Houston Rockets",
+        "spread_edge": 0.3,
         "total_pick": "UNDER 230.5",
-        "total_edge": -8.7
+        "total_edge": -8.3
       },
       "home": {
         "name": "Houston Rockets",
@@ -663,14 +663,14 @@
         "is_value": true
       },
       "projections": {
-        "proj_home": 112.7,
-        "proj_away": 114.3,
-        "proj_margin": -1.5,
-        "proj_total": 227.0,
+        "proj_home": 113.3,
+        "proj_away": 115.1,
+        "proj_margin": -1.9,
+        "proj_total": 228.4,
         "spread_pick": "Los Angeles Lakers +3.5",
-        "spread_edge": -5.0,
+        "spread_edge": -5.4,
         "total_pick": "OVER 223.5",
-        "total_edge": 3.5
+        "total_edge": 4.9
       },
       "home": {
         "name": "Minnesota Timberwolves",
@@ -718,14 +718,14 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.0,
-        "proj_away": 2.6,
+        "proj_home": 2.9,
+        "proj_away": 2.5,
         "proj_margin": 0.4,
-        "proj_total": 5.5,
+        "proj_total": 5.4,
         "spread_pick": "New York Rangers +1.5",
         "spread_edge": -1.1,
-        "total_pick": "Pass",
-        "total_edge": 0.0
+        "total_pick": "Lean UNDER 5.5",
+        "total_edge": -0.1
       },
       "home": {
         "name": "Philadelphia Flyers",
@@ -819,27 +819,27 @@
       "status": "12/16 - 9:00 PM EST",
       "odds": {
         "provider": "DraftKings",
-        "spread": "ANA -278",
+        "spread": "ANA -265",
         "total": "O/U 6.5",
-        "home_ml": "-278",
-        "away_ml": "+225",
+        "home_ml": "-265",
+        "away_ml": "+215",
         "home_spread": -1.5
       },
       "edge": {
         "team": "Anaheim Ducks",
-        "edge_pct": 6.3,
-        "implied_pct": 73.5,
+        "edge_pct": 7.3,
+        "implied_pct": 72.6,
         "is_value": false
       },
       "projections": {
         "proj_home": 3.1,
-        "proj_away": 2.2,
-        "proj_margin": 0.9,
-        "proj_total": 5.3,
+        "proj_away": 2.1,
+        "proj_margin": 1.0,
+        "proj_total": 5.2,
         "spread_pick": "Vancouver Canucks +1.5",
-        "spread_edge": -0.6,
+        "spread_edge": -0.5,
         "total_pick": "UNDER 6.5",
-        "total_edge": -1.2
+        "total_edge": -1.3
       },
       "home": {
         "name": "Anaheim Ducks",
@@ -893,7 +893,7 @@
         "proj_total": 6.2,
         "spread_pick": "San Jose Sharks +1.5",
         "spread_edge": -0.9,
-        "total_pick": "Pass",
+        "total_pick": "UNDER 6.5",
         "total_edge": -0.3
       },
       "home": {

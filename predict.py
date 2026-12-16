@@ -129,15 +129,29 @@ def calculate_edge(home_name: str, away_name: str, home_prob: float, away_prob: 
 
 
 LEAGUE_BASE_SCORING = {
-    "NBA": {"avg_pts": 113.0, "form_scale": 14.0, "home_edge": 2.5, "inj_scale": 28.0, "spread_thresh": 1.5, "total_thresh": 2.5},
-    "NHL": {"avg_pts": 3.05,  "form_scale": 1.1,  "home_edge": 0.25, "inj_scale": 2.5,  "spread_thresh": 0.35, "total_thresh": 0.45},
+    "NBA": {
+        "avg_pts": 113.5,
+        "form_scale": 16.0,
+        "home_edge": 2.5,
+        "inj_scale": 30.0,
+        "spread_min_edge": 0.5,   # Min points of edge to flag a spread play
+        "total_min_edge": 1.0,    # Min points of edge to flag an O/U play
+    },
+    "NHL": {
+        "avg_pts": 3.05,
+        "form_scale": 1.2,
+        "home_edge": 0.25,
+        "inj_scale": 2.8,
+        "spread_min_edge": 0.15,  # Min goals of edge to flag a puckline play
+        "total_min_edge": 0.25,   # Min goals of edge to flag an O/U play
+    },
 }
 
 
-def parse_spread_number(spread_str: str, home_name: str):
+def parse_spread_number(spread_str: str, home_name: str, home_abbr: str = ""):
     """
-    Parses a spread string like 'BOS -6.5' or 'Boston Celtics +3.5' into a home-team line.
-    Returns float (negative if home is favored, positive if home is underdog) or None.
+    Parses strings like 'BOS -6.5', 'Boston Celtics -6.5', or 'TOR +3.5'
+    into a spread relative to the HOME team (negative = home favored).
     """
     if not spread_str or spread_str == "N/A":
         return None
@@ -145,15 +159,18 @@ def parse_spread_number(spread_str: str, home_name: str):
     if not m:
         return None
     val = float(m.group(1))
-    # If the spread string names the away team with a negative line, flip sign for home
-    home_last = home_name.lower().split()[-1]
-    if home_last not in spread_str.lower() and not any(part in spread_str.lower() for part in home_name.lower().split()[:1]):
-        return -val
-    return val
+    s_low = spread_str.lower()
+    h_low = home_name.lower()
+    abbr_low = (home_abbr or "").strip().lower()
+
+    mentions_home = (
+        (abbr_low and re.search(rf"\b{re.escape(abbr_low)}\b", s_low))
+        or any(word in s_low for word in h_low.split() if len(word) > 2)
+    )
+    return val if mentions_home else -val
 
 
 def parse_total_number(total_str: str):
-    """Parses 'O/U 224.5' into 224.5, or None."""
     if not total_str or total_str == "N/A":
         return None
     m = re.search(r"(\d+(?:\.\d+)?)", total_str)
@@ -169,42 +186,54 @@ def project_spread_and_total(
     home_inj_pen: float,
     away_inj_pen: float,
     odds: dict,
+    home_abbr: str = "",
 ) -> dict:
     cfg = LEAGUE_BASE_SCORING[sport]
 
-    # Expected scoring per team based on league average, win% form, home edge, and injuries
-    home_exp = cfg["avg_pts"] + (home_form - 0.5) * cfg["form_scale"] + cfg["home_edge"] - (home_inj_pen * cfg["inj_scale"])
-    away_exp = cfg["avg_pts"] + (away_form - 0.5) * cfg["form_scale"] - (away_inj_pen * cfg["inj_scale"])
+    home_exp = (
+        cfg["avg_pts"]
+        + (home_form - 0.5) * cfg["form_scale"]
+        + cfg["home_edge"]
+        - (home_inj_pen * cfg["inj_scale"])
+    )
+    away_exp = (
+        cfg["avg_pts"]
+        + (away_form - 0.5) * cfg["form_scale"]
+        - (away_inj_pen * cfg["inj_scale"])
+    )
 
-    proj_margin = round(home_exp - away_exp, 1)  # Positive = home projected to win by X
+    proj_margin = round(home_exp - away_exp, 1)
     proj_total = round(home_exp + away_exp, 1)
 
-    # Spread pick (prefer ESPN's numeric home line; the details string uses abbreviations)
+    # Prefer ESPN's numeric home line; NHL details strings are moneyline-style ('PHI -155')
     home_spread = odds.get("home_spread")
     if home_spread is None:
-        home_spread = parse_spread_number(odds.get("spread"), home_name)
-    spread_pick = "Pass"
+        home_spread = parse_spread_number(odds.get("spread"), home_name, home_abbr)
+    spread_pick = "No Line"
     spread_edge = None
     if home_spread is not None:
-        # home covers if proj_margin + home_spread > 0
-        cover_diff = proj_margin + home_spread
-        spread_edge = round(cover_diff, 1)
-        if cover_diff >= cfg["spread_thresh"]:
+        # Positive cover_diff means home beats the spread (e.g., proj_margin +6 > -4 line)
+        cover_diff = round(proj_margin + home_spread, 1)
+        spread_edge = cover_diff
+        if cover_diff >= cfg["spread_min_edge"]:
             spread_pick = f"{home_name} {home_spread:+g}"
-        elif cover_diff <= -cfg["spread_thresh"]:
+        elif cover_diff <= -cfg["spread_min_edge"]:
             spread_pick = f"{away_name} {-home_spread:+g}"
+        else:
+            spread_pick = f"Lean {home_name if cover_diff >= 0 else away_name}"
 
-    # Total pick
     total_line = parse_total_number(odds.get("total"))
-    total_pick = "Pass"
+    total_pick = "No Line"
     total_edge = None
     if total_line is not None:
-        diff = proj_total - total_line
-        total_edge = round(diff, 1)
-        if diff >= cfg["total_thresh"]:
+        diff = round(proj_total - total_line, 1)
+        total_edge = diff
+        if diff >= cfg["total_min_edge"]:
             total_pick = f"OVER {total_line:g}"
-        elif diff <= -cfg["total_thresh"]:
+        elif diff <= -cfg["total_min_edge"]:
             total_pick = f"UNDER {total_line:g}"
+        else:
+            total_pick = f"Lean {'OVER' if diff >= 0 else 'UNDER'} {total_line:g}"
 
     return {
         "proj_home": round(home_exp, 1),
@@ -353,6 +382,7 @@ def build_predictions() -> dict:
             proj = project_spread_and_total(
                 sport, home_name, away_name, home_form, away_form,
                 home_inj["penalty"], away_inj["penalty"], odds,
+                home_abbr=home["team"].get("abbreviation", ""),
             )
 
             output["games"].append({
