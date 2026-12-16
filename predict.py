@@ -341,6 +341,78 @@ def norm_team(name: str) -> str:
     )
 
 
+ODDS_API_SPORTS = {"NBA": "basketball_nba", "NHL": "icehockey_nhl"}
+
+
+def fetch_the_odds_api(sport: str) -> dict:
+    """Live odds from The Odds API, keyed 'norm(home)|norm(away)'.
+
+    Needs ODDS_API_KEY in the environment (GitHub Actions secret).
+    Returns {} when no key is set, so ESPN odds remain the fallback.
+    """
+    api_key = os.environ.get("ODDS_API_KEY")
+    if not api_key:
+        return {}
+    url = (
+        f"https://api.the-odds-api.com/v4/sports/{ODDS_API_SPORTS[sport]}/odds"
+        f"?apiKey={api_key}&regions=us&markets=h2h,spreads,totals&oddsFormat=american"
+    )
+    try:
+        events = fetch_json(url)
+    except Exception as e:
+        print(f"Error fetching Odds API {sport}: {e}")
+        return {}
+
+    odds_map = {}
+    for event in events:
+        home = event.get("home_team", "")
+        away = event.get("away_team", "")
+        if not home or not away:
+            continue
+        # Prefer a bookmaker offering all three markets
+        book = None
+        for candidate in event.get("bookmakers", []):
+            markets = {m["key"] for m in candidate.get("markets", [])}
+            if {"h2h", "spreads", "totals"} <= markets:
+                book = candidate
+                break
+        if book is None and event.get("bookmakers"):
+            book = event["bookmakers"][0]
+        if book is None:
+            continue
+
+        home_ml = away_ml = None
+        home_spread = None
+        total = None
+        for market in book.get("markets", []):
+            outcomes = {o["name"]: o for o in market.get("outcomes", [])}
+            if market["key"] == "h2h":
+                home_ml = outcomes.get(home, {}).get("price")
+                away_ml = outcomes.get(away, {}).get("price")
+            elif market["key"] == "spreads":
+                home_spread = outcomes.get(home, {}).get("point")
+            elif market["key"] == "totals":
+                over = outcomes.get("Over", {})
+                if over.get("point") is not None:
+                    total = f"O/U {over['point']:g}"
+
+        spread_str = "N/A"
+        if home_spread is not None:
+            fav = home if home_spread < 0 else away
+            spread_str = f"{fav} {min(home_spread, -home_spread):g}"
+
+        odds_map[f"{norm_team(home)}|{norm_team(away)}"] = {
+            "provider": book.get("title", "Odds API"),
+            "spread": spread_str,
+            "total": total or "N/A",
+            "home_ml": fmt_ml(home_ml),
+            "away_ml": fmt_ml(away_ml),
+            "home_spread": home_spread,
+        }
+    print(f"{sport}: Odds API loaded {len(odds_map)} games")
+    return odds_map
+
+
 def build_best_plays(games: list, max_plays: int = 8) -> list:
     """
     Extracts every qualifying ML, Spread, and Total play across all games,
@@ -429,6 +501,7 @@ def build_predictions() -> dict:
             print(f"Error fetching {sport} scoreboard: {e}")
             continue
 
+        live_odds = fetch_the_odds_api(sport)
         star_multipliers = fetch_star_multipliers(cfg)
         injuries_by_team = fetch_league_injuries(cfg["injuries"], star_multipliers)
         print(f"{sport}: loaded injuries for {len(injuries_by_team)} teams")
@@ -462,7 +535,8 @@ def build_predictions() -> dict:
 
             pick = home_name if home_prob >= away_prob else away_name
             confidence = round(max(home_prob, away_prob) * 100, 1)
-            odds = extract_odds(comp)
+            odds_key = f"{norm_team(home_name)}|{norm_team(away_name)}"
+            odds = live_odds.get(odds_key) or extract_odds(comp)
             edge = calculate_edge(home_name, away_name, home_prob, away_prob, odds)
             home_abbr = home["team"].get("abbreviation", "")
             proj = project_spread_and_total(
