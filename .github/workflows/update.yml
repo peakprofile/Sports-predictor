@@ -21,6 +21,8 @@ jobs:
           python-version: '3.12'
 
       - name: Run prediction script
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python predict.py
 
       - name: Commit updated predictions
