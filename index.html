@@ -57,13 +57,12 @@
   </header>
 
   <div class="filters">
-    <button class="active" onclick="filterSport('ALL', this)">All</button>
-    <button onclick="filterSport('NBA', this)">NBA</button>
-    <button onclick="filterSport('NHL', this)">NHL</button>
+    <button class="active" onclick="setView('BEST', this)">Best Plays</button>
+    <button onclick="setView('ALL', this)">All Games</button>
   </div>
 
   <div id="best-plays"></div>
-  <div id="games"></div>
+  <div id="games" style="display:none"></div>
 
   <script>
     let allGames = [];
@@ -85,6 +84,12 @@
           <div class="play-matchup">${p.matchup}</div>
           <div class="play-footer"><span>${p.reason}</span><span class="edge-badge ${p.is_top ? 'positive' : ''}">${p.edge_label}</span></div>
         </div>`).join('');
+    }
+    function setView(view, btn) {
+      document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('best-plays').style.display = view === 'BEST' ? '' : 'none';
+      document.getElementById('games').style.display = view === 'ALL' ? '' : 'none';
     }
     function filterSport(sport, btn) {
       document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
