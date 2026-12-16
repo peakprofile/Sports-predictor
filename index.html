@@ -1,64 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sports Predictor</title>
-<style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; padding: 16px;
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    background: #0e2140; color: #f3eddc;
-  }
-  h1 { font-size: 1.4rem; margin: 0 0 4px; color: #d9a514; }
-  #updated { font-size: 0.85rem; opacity: 0.75; margin-bottom: 16px; }
-  .game {
-    background: #fffdf6; color: #0e2140;
-    border-radius: 12px; padding: 14px 16px; margin-bottom: 12px;
-  }
-  .game .head { display: flex; justify-content: space-between; font-size: 0.8rem; opacity: 0.75; }
-  .game .matchup { font-weight: 700; margin-top: 6px; }
-  .game .meta { font-size: 0.9rem; opacity: 0.85; margin-top: 4px; }
-  .game .pick { margin-top: 8px; font-weight: 700; color: #9c7208; }
-  .bar { height: 8px; background: #e5ddc4; border-radius: 4px; margin-top: 8px; overflow: hidden; }
-  .bar > div { height: 100%; background: #d9a514; }
-  .empty { opacity: 0.8; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Automated Sports Predictor</title>
+  <style>
+    :root {
+      --bg: #0f172a; --card: #1e293b; --text: #f8fafc;
+      --muted: #94a3b8; --accent: #38bdf8; --green: #22c55e; --border: #334155;
+    }
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; padding: 16px; background: var(--bg); color: var(--text); max-width: 600px; margin-inline: auto; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    h1 { font-size: 1.25rem; margin: 0; }
+    .updated { font-size: 0.75rem; color: var(--muted); }
+    .filters { display: flex; gap: 8px; margin-bottom: 16px; }
+    button { flex: 1; padding: 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-weight: 600; cursor: pointer; }
+    button.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px; margin-bottom: 12px; }
+    .meta { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--muted); margin-bottom: 10px; }
+    .matchup { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 0.95rem; font-weight: 600; }
+    .rec { font-size: 0.75rem; color: var(--muted); font-weight: 400; }
+    .bar { height: 8px; background: #0f172a; border-radius: 99px; overflow: hidden; display: flex; margin: 10px 0; }
+    .bar-away { background: #64748b; }
+    .bar-home { background: var(--accent); }
+    .pick { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; padding-top: 8px; border-top: 1px solid var(--border); }
+    .badge { background: rgba(34, 197, 94, 0.15); color: var(--green); padding: 4px 8px; border-radius: 8px; font-weight: 700; font-size: 0.75rem; }
+  </style>
 </head>
 <body>
-<h1>Sports Predictor</h1>
-<div id="updated">Loading…</div>
-<div id="games"></div>
-<script>
-async function load() {
-  const updated = document.getElementById('updated');
-  const gamesEl = document.getElementById('games');
-  try {
-    const res = await fetch('data/predictions.json', { cache: 'no-store' });
-    const data = await res.json();
-    updated.textContent = data.updated_at ? 'Updated ' + data.updated_at : 'Not updated yet';
-    const games = data.games || [];
-    if (!games.length) {
-      gamesEl.innerHTML = '<p class="empty">No predictions yet — check back after the next update.</p>';
-      return;
+  <header>
+    <h1>Sports Predictor</h1>
+    <div id="updated" class="updated">Loading...</div>
+  </header>
+
+  <div class="filters">
+    <button class="active" onclick="filterSport('ALL', this)">All</button>
+    <button onclick="filterSport('NBA', this)">NBA</button>
+    <button onclick="filterSport('NHL', this)">NHL</button>
+  </div>
+
+  <div id="games"></div>
+
+  <script>
+    let allGames = [];
+    async function load() {
+      const res = await fetch('data/predictions.json?t=' + Date.now());
+      const data = await res.json();
+      document.getElementById('updated').textContent = 'Updated: ' + data.updated_at;
+      allGames = data.games || [];
+      render(allGames);
     }
-    gamesEl.innerHTML = games.map(g => `
-      <div class="game">
-        <div class="head"><span>${g.sport}</span><span>${g.status}</span></div>
-        <div class="matchup">${g.away.name} (${g.away.record}) at ${g.home.name} (${g.home.record})</div>
-        <div class="meta">${g.away.name} ${g.away.win_prob}% · ${g.home.name} ${g.home.win_prob}%</div>
-        ${(g.home.injuries.length || g.away.injuries.length)
-          ? `<div class="meta">Injuries: ${[...g.away.injuries, ...g.home.injuries].join(', ')}</div>` : ''}
-        <div class="pick">Pick: ${g.pick} — ${g.confidence}% confidence</div>
-        <div class="bar"><div style="width:${g.confidence}%"></div></div>
-      </div>`).join('');
-  } catch (e) {
-    updated.textContent = 'Could not load predictions.';
-  }
-}
-load();
-</script>
+    function filterSport(sport, btn) {
+      document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      render(sport === 'ALL' ? allGames : allGames.filter(g => g.sport === sport));
+    }
+    function render(games) {
+      const el = document.getElementById('games');
+      if (!games.length) { el.innerHTML = '<div class="card">No games scheduled.</div>'; return; }
+      el.innerHTML = games.map(g => `
+        <div class="card">
+          <div class="meta"><span>${g.sport}</span><span>${g.status}</span></div>
+          <div class="matchup">
+            <span>${g.away.name} <span class="rec">(${g.away.record})</span></span>
+            <span>${g.away.win_prob}%</span>
+          </div>
+          <div class="matchup">
+            <span>${g.home.name} <span class="rec">(${g.home.record})</span></span>
+            <span>${g.home.win_prob}%</span>
+          </div>
+          <div class="bar">
+            <div class="bar-away" style="width:${g.away.win_prob}%"></div>
+            <div class="bar-home" style="width:${g.home.win_prob}%"></div>
+          </div>
+          <div class="pick">
+            <span>Pick: <strong>${g.pick}</strong></span>
+            <span class="badge">${g.confidence}% conf.</span>
+          </div>
+        </div>
+      `).join('');
+    }
+    load();
+  </script>
 </body>
 </html>
