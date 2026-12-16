@@ -6,26 +6,36 @@
   <title>Automated Sports Predictor</title>
   <style>
     :root {
-      --bg: #0f172a; --card: #1e293b; --text: #f8fafc;
-      --muted: #94a3b8; --accent: #38bdf8; --green: #22c55e; --border: #334155;
+      --bg: #0f172a; --card: #1e293b; --card-sub: #0f172a; --text: #f8fafc;
+      --muted: #94a3b8; --accent: #38bdf8; --green: #22c55e; --amber: #f59e0b; --border: #334155;
     }
     * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { margin: 0; padding: 16px; background: var(--bg); color: var(--text); max-width: 600px; margin-inline: auto; }
     header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
     h1 { font-size: 1.25rem; margin: 0; }
-    .updated { font-size: 0.75rem; color: var(--muted); }
+    .updated { font-size: 0.72rem; color: var(--muted); }
     .filters { display: flex; gap: 8px; margin-bottom: 16px; }
-    button { flex: 1; padding: 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-weight: 600; cursor: pointer; }
-    button.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+    .filters button { flex: 1; padding: 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-weight: 600; cursor: pointer; }
+    .filters button.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px; margin-bottom: 12px; }
     .meta { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--muted); margin-bottom: 10px; }
     .matchup { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 0.95rem; font-weight: 600; }
     .rec { font-size: 0.75rem; color: var(--muted); font-weight: 400; }
+    .right-stats { display: flex; align-items: center; gap: 8px; }
+    .ml { font-size: 0.78rem; color: var(--muted); background: var(--card-sub); padding: 2px 6px; border-radius: 6px; border: 1px solid var(--border); }
     .bar { height: 8px; background: #0f172a; border-radius: 99px; overflow: hidden; display: flex; margin: 10px 0; }
     .bar-away { background: #64748b; }
     .bar-home { background: var(--accent); }
+    .odds-row { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--muted); background: var(--card-sub); padding: 7px 10px; border-radius: 8px; margin-bottom: 10px; }
+    .odds-row strong { color: var(--text); }
     .pick { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; padding-top: 8px; border-top: 1px solid var(--border); }
     .badge { background: rgba(34, 197, 94, 0.15); color: var(--green); padding: 4px 8px; border-radius: 8px; font-weight: 700; font-size: 0.75rem; }
+    details { margin-top: 10px; background: var(--card-sub); border-radius: 8px; padding: 8px 10px; border: 1px solid var(--border); }
+    summary { font-size: 0.8rem; color: var(--amber); font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; }
+    summary::-webkit-details-marker { display: none; }
+    .inj-section { margin-top: 8px; font-size: 0.78rem; line-height: 1.45; color: var(--muted); }
+    .inj-team { color: var(--text); font-weight: 600; margin-top: 6px; display: block; }
+    .inj-list { margin: 2px 0 0 14px; padding: 0; }
   </style>
 </head>
 <body>
@@ -56,31 +66,54 @@
       btn.classList.add('active');
       render(sport === 'ALL' ? allGames : allGames.filter(g => g.sport === sport));
     }
+    function renderInjuries(team) {
+      if (!team.injuries || !team.injuries.length) {
+        return `<span class="inj-team">${team.name} (0% pen.)</span><div>No reported injuries</div>`;
+      }
+      return `<span class="inj-team">${team.name} (-${team.injury_penalty}% pen.)</span>
+        <ul class="inj-list">${team.injuries.map(i => `<li>${i}</li>`).join('')}</ul>`;
+    }
     function render(games) {
       const el = document.getElementById('games');
       if (!games.length) { el.innerHTML = '<div class="card">No games scheduled.</div>'; return; }
-      el.innerHTML = games.map(g => `
+      el.innerHTML = games.map(g => {
+        const odds = g.odds || { spread: 'N/A', total: 'N/A', home_ml: 'N/A', away_ml: 'N/A' };
+        const totalInj = (g.away.injuries?.length || 0) + (g.home.injuries?.length || 0);
+        return `
         <div class="card">
           <div class="meta"><span>${g.sport}</span><span>${g.status}</span></div>
           <div class="matchup">
             <span>${g.away.name} <span class="rec">(${g.away.record})</span></span>
-            <span>${g.away.win_prob}%</span>
+            <span class="right-stats"><span class="ml">${odds.away_ml}</span><span>${g.away.win_prob}%</span></span>
           </div>
           <div class="matchup">
             <span>${g.home.name} <span class="rec">(${g.home.record})</span></span>
-            <span>${g.home.win_prob}%</span>
+            <span class="right-stats"><span class="ml">${odds.home_ml}</span><span>${g.home.win_prob}%</span></span>
           </div>
           <div class="bar">
             <div class="bar-away" style="width:${g.away.win_prob}%"></div>
             <div class="bar-home" style="width:${g.home.win_prob}%"></div>
           </div>
-          ${g.odds ? `<div class="meta"><span>${g.odds.spread} · ${g.odds.total}</span><span>ML ${g.odds.away_ml} / ${g.odds.home_ml}</span></div>` : ''}
+          <div class="odds-row">
+            <span>Spread: <strong>${odds.spread}</strong></span>
+            <span>Total: <strong>${odds.total}</strong></span>
+          </div>
           <div class="pick">
             <span>Pick: <strong>${g.pick}</strong></span>
             <span class="badge">${g.confidence}% conf.</span>
           </div>
-        </div>
-      `).join('');
+          <details>
+            <summary>
+              <span>Injuries (${totalInj})</span>
+              <span>Tap to view ▾</span>
+            </summary>
+            <div class="inj-section">
+              ${renderInjuries(g.away)}
+              ${renderInjuries(g.home)}
+            </div>
+          </details>
+        </div>`;
+      }).join('');
     }
     load();
   </script>
