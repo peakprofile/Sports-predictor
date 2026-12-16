@@ -89,6 +89,12 @@ def extract_odds(comp: dict) -> dict:
         "home_ml": fmt_ml(home_ml),
         "away_ml": fmt_ml(away_ml),
         "home_spread": o.get("spread"),
+        "spread_odds": fmt_ml(o.get("pointSpread", {}).get("home", {}).get("close", {}).get("odds")),
+        "total_odds": fmt_ml(o.get("total", {}).get("over", {}).get("close", {}).get("odds")),
+        "home_spread_odds": fmt_ml(o.get("pointSpread", {}).get("home", {}).get("close", {}).get("odds")),
+        "away_spread_odds": fmt_ml(o.get("pointSpread", {}).get("away", {}).get("close", {}).get("odds")),
+        "over_odds": fmt_ml(o.get("total", {}).get("over", {}).get("close", {}).get("odds")),
+        "under_odds": fmt_ml(o.get("total", {}).get("under", {}).get("close", {}).get("odds")),
     }
 
 
@@ -384,6 +390,8 @@ def fetch_the_odds_api(sport: str) -> dict:
         home_ml = away_ml = None
         home_spread = None
         total = None
+        spread_odds = total_odds = None
+        home_spread_odds = away_spread_odds = over_odds = under_odds = None
         for market in book.get("markets", []):
             outcomes = {o["name"]: o for o in market.get("outcomes", [])}
             if market["key"] == "h2h":
@@ -391,10 +399,16 @@ def fetch_the_odds_api(sport: str) -> dict:
                 away_ml = outcomes.get(away, {}).get("price")
             elif market["key"] == "spreads":
                 home_spread = outcomes.get(home, {}).get("point")
+                spread_odds = fmt_ml(outcomes.get(home, {}).get("price"))
+                home_spread_odds = spread_odds
+                away_spread_odds = fmt_ml(outcomes.get(away, {}).get("price"))
             elif market["key"] == "totals":
                 over = outcomes.get("Over", {})
                 if over.get("point") is not None:
                     total = f"O/U {over['point']:g}"
+                total_odds = fmt_ml(over.get("price"))
+                over_odds = total_odds
+                under_odds = fmt_ml(outcomes.get("Under", {}).get("price"))
 
         spread_str = "N/A"
         if home_spread is not None:
@@ -408,6 +422,12 @@ def fetch_the_odds_api(sport: str) -> dict:
             "home_ml": fmt_ml(home_ml),
             "away_ml": fmt_ml(away_ml),
             "home_spread": home_spread,
+            "spread_odds": spread_odds,
+            "total_odds": total_odds,
+            "home_spread_odds": home_spread_odds,
+            "away_spread_odds": away_spread_odds,
+            "over_odds": over_odds,
+            "under_odds": under_odds,
         }
     print(f"{sport}: Odds API loaded {len(odds_map)} games")
     return odds_map
@@ -428,57 +448,64 @@ def build_best_plays(games: list, max_plays: int = 8) -> list:
         edge = g.get("edge", {})
         proj = g.get("projections", {})
 
-        # 1. Moneyline value play (requires >= 3.0% model edge over implied odds)
+        # 1. Moneyline (already has ml_price)
         if edge.get("team") and edge.get("edge_pct") is not None and edge["edge_pct"] >= 3.0:
             is_home = edge["team"] == g["home"]["name"]
             ml_price = odds.get("home_ml") if is_home else odds.get("away_ml")
-            candidates.append({
-                "sport": sport,
-                "matchup": matchup,
-                "status": status,
-                "market": "ML",
-                "pick": f"{edge['team']} ({ml_price})",
-                "edge_label": f"+{edge['edge_pct']}% edge",
-                "reason": f"Model {round(edge['implied_pct'] + edge['edge_pct'], 1)}% vs implied {edge['implied_pct']}%",
-                "score": round(edge["edge_pct"] * 1.2, 2),
-                "is_top": edge["edge_pct"] >= 6.0,
-            })
+            if ml_price and ml_price != "N/A":
+                candidates.append({
+                    "sport": sport,
+                    "matchup": matchup,
+                    "status": status,
+                    "market": "ML",
+                    "pick": f"{edge['team']} ({ml_price})",
+                    "edge_label": f"+{edge['edge_pct']}% edge",
+                    "reason": f"Model {round(edge['implied_pct'] + edge['edge_pct'], 1)}% vs implied {edge['implied_pct']}%",
+                    "score": round(edge["edge_pct"] * 1.2, 2),
+                    "is_top": edge["edge_pct"] >= 6.0,
+                })
 
-        # 2. Spread play (scaled so NBA points and NHL goals compete fairly)
+        # 2. Spread play (only if a real line exists)
         sp_pick = proj.get("spread_pick", "")
         sp_edge = proj.get("spread_edge")
         if sp_pick and sp_pick not in ("Pass", "No Line") and not sp_pick.startswith("Lean") and sp_edge is not None:
             abs_edge = abs(sp_edge)
-            # Normalize: NBA 1.0 pt ~= NHL 0.25 goal ~= score 3.0
             norm_score = abs_edge * (2.5 if sport == "NBA" else 10.0)
             unit = "pts" if sport == "NBA" else "goals"
+            sp_is_home = sp_pick.startswith(g["home"]["name"])
+            sp_juice = odds.get("home_spread_odds" if sp_is_home else "away_spread_odds")
+            if not sp_juice or sp_juice == "N/A":
+                sp_juice = odds.get("spread_odds", "-110")  # default standard juice if API omits it
             candidates.append({
                 "sport": sport,
                 "matchup": matchup,
                 "status": status,
                 "market": "SPREAD",
-                "pick": sp_pick,
+                "pick": f"{sp_pick} ({sp_juice})",
                 "edge_label": f"+{abs_edge} {unit} vs line",
-                "reason": f"Projected margin {proj.get('proj_margin'):+g} {unit}",
+                "reason": f"Line: {odds.get('spread', 'N/A')} · Proj margin {proj.get('proj_margin'):+g}",
                 "score": round(norm_score, 2),
                 "is_top": norm_score >= 5.0,
             })
 
-        # 3. Total (Over/Under) play
+        # 3. Total play (only if a real O/U line exists)
         tot_pick = proj.get("total_pick", "")
         tot_edge = proj.get("total_edge")
         if tot_pick and tot_pick not in ("Pass", "No Line") and not tot_pick.startswith("Lean") and tot_edge is not None:
             abs_edge = abs(tot_edge)
             norm_score = abs_edge * (1.8 if sport == "NBA" else 8.0)
             unit = "pts" if sport == "NBA" else "goals"
+            tot_juice = odds.get("over_odds" if tot_pick.startswith("OVER") else "under_odds")
+            if not tot_juice or tot_juice == "N/A":
+                tot_juice = odds.get("total_odds", "-110")
             candidates.append({
                 "sport": sport,
                 "matchup": matchup,
                 "status": status,
                 "market": "TOTAL",
-                "pick": tot_pick,
+                "pick": f"{tot_pick} ({tot_juice})",
                 "edge_label": f"+{abs_edge} {unit} vs O/U",
-                "reason": f"Projected total {proj.get('proj_total')} {unit}",
+                "reason": f"Line: {odds.get('total', 'N/A')} · Proj total {proj.get('proj_total')}",
                 "score": round(norm_score, 2),
                 "is_top": norm_score >= 5.0,
             })
