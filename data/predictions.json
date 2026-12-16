@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 22:09 UTC",
+  "updated_at": "2026-12-16 22:24 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -8,19 +8,25 @@
       "home": {
         "name": "Boston Celtics",
         "record": "18-8",
-        "win_prob": 90.8,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 94.1,
+        "injury_penalty": 4.0,
+        "injuries": [
+          "Derrick White (G) - Out"
+        ]
       },
       "away": {
         "name": "Washington Wizards",
         "record": "9-17",
-        "win_prob": 9.2,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 5.9,
+        "injury_penalty": 12.0,
+        "injuries": [
+          "Tristan Vukcevic (F) - Out",
+          "Justin Champagnie (F) - Out",
+          "Jamir Watkins (G) - Out"
+        ]
       },
       "pick": "Boston Celtics",
-      "confidence": 90.8
+      "confidence": 94.1
     },
     {
       "sport": "NBA",
@@ -29,19 +35,25 @@
       "home": {
         "name": "Charlotte Hornets",
         "record": "7-17",
-        "win_prob": 67.0,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 76.7,
+        "injury_penalty": 4.0,
+        "injuries": [
+          "Kon Knueppel (G) - Out"
+        ]
       },
       "away": {
         "name": "LA Clippers",
         "record": "5-19",
-        "win_prob": 33.0,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 23.3,
+        "injury_penalty": 12.0,
+        "injuries": [
+          "Yanic Konan Niederhauser (C) - Out",
+          "Bradley Beal (G) - Out",
+          "Jordan Miller (G) - Out"
+        ]
       },
       "pick": "Charlotte Hornets",
-      "confidence": 67.0
+      "confidence": 76.7
     },
     {
       "sport": "NBA",
@@ -51,15 +63,27 @@
         "name": "Detroit Pistons",
         "record": "15-10",
         "win_prob": 76.3,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Isaiah Joe (G) - Day-To-Day",
+          "Paul Reed (F) - Out",
+          "Javonte Green (G) - Out",
+          "Jalen Duren (C) - Out",
+          "Cade Cunningham (G) - Out",
+          "Taurean Prince (F) - Out"
+        ]
       },
       "away": {
         "name": "Phoenix Suns",
         "record": "11-14",
         "win_prob": 23.7,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Luke Kennard (G) - Out",
+          "Koa Peat (F) - Out",
+          "Collin Gillespie (G) - Out",
+          "Mark Williams (C) - Out"
+        ]
       },
       "pick": "Detroit Pistons",
       "confidence": 76.3
@@ -71,19 +95,30 @@
       "home": {
         "name": "Indiana Pacers",
         "record": "10-15",
-        "win_prob": 32.1,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 32.7,
+        "injury_penalty": 13.5,
+        "injuries": [
+          "Johnny Furphy (G) - Out",
+          "Tyrese Haliburton (G) - Day-To-Day",
+          "Quenton Jackson (G) - Out",
+          "Ben Sheppard (G) - Out"
+        ]
       },
       "away": {
         "name": "Golden State Warriors",
         "record": "14-11",
-        "win_prob": 67.9,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 67.3,
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Stephen Curry (G) - Out",
+          "Draymond Green (F) - Day-To-Day",
+          "Moses Moody (G) - Out",
+          "Jimmy Butler III (F) - Out",
+          "Kristaps Porzingis (C) - Out"
+        ]
       },
       "pick": "Golden State Warriors",
-      "confidence": 67.9
+      "confidence": 67.3
     },
     {
       "sport": "NBA",
@@ -92,19 +127,27 @@
       "home": {
         "name": "Orlando Magic",
         "record": "13-11",
-        "win_prob": 76.0,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 63.5,
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Noah Penda (F) - Out",
+          "Jonathan Isaac (F) - Out",
+          "Paolo Banchero (F) - Out",
+          "Franz Wagner (F) - Out",
+          "Izaiyah Nelson (F) - Out"
+        ]
       },
       "away": {
         "name": "Cleveland Cavaliers",
         "record": "10-16",
-        "win_prob": 24.0,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 36.5,
+        "injury_penalty": 4.0,
+        "injuries": [
+          "Nae'Qwan Tomlin (F) - Out"
+        ]
       },
       "pick": "Orlando Magic",
-      "confidence": 76.0
+      "confidence": 63.5
     },
     {
       "sport": "NBA",
@@ -113,19 +156,29 @@
       "home": {
         "name": "Brooklyn Nets",
         "record": "9-16",
-        "win_prob": 24.4,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 31.6,
+        "injury_penalty": 8.0,
+        "injuries": [
+          "Moritz Wagner (C) - Out",
+          "Nolan Traore (G) - Out"
+        ]
       },
       "away": {
         "name": "Dallas Mavericks",
         "record": "14-10",
-        "win_prob": 75.6,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 68.4,
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Tobi Lawal (F) - Out",
+          "Jett Howard (G) - Out",
+          "Sergio de Larrea (F) - Out",
+          "P.J. Washington (F) - Out",
+          "Dereck Lively II (C) - Out",
+          "Tarik Biberovic (F) - Out"
+        ]
       },
       "pick": "Dallas Mavericks",
-      "confidence": 75.6
+      "confidence": 68.4
     },
     {
       "sport": "NBA",
@@ -134,19 +187,32 @@
       "home": {
         "name": "Toronto Raptors",
         "record": "10-15",
-        "win_prob": 9.3,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 10.9,
+        "injury_penalty": 11.0,
+        "injuries": [
+          "Jamison Battle (F) - Day-To-Day",
+          "Collin Murray-Boyles (F) - Day-To-Day",
+          "Kawhi Leonard (F) - Out",
+          "Trayce Jackson-Davis (F) - Out"
+        ]
       },
       "away": {
         "name": "San Antonio Spurs",
         "record": "22-5",
-        "win_prob": 90.7,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 89.1,
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Luke Kornet (C) - Out",
+          "Tobias Harris (F) - Out",
+          "Dylan Harper (G) - Day-To-Day",
+          "Victor Wembanyama (F) - Day-To-Day",
+          "Jayden Quaintance (F) - Out",
+          "De'Aaron Fox (G) - Out",
+          "Keldon Johnson (F) - Out"
+        ]
       },
       "pick": "San Antonio Spurs",
-      "confidence": 90.7
+      "confidence": 89.1
     },
     {
       "sport": "NBA",
@@ -155,19 +221,24 @@
       "home": {
         "name": "Chicago Bulls",
         "record": "10-15",
-        "win_prob": 74.2,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 78.5,
+        "injury_penalty": 4.0,
+        "injuries": [
+          "Caleb Wilson (F) - Out"
+        ]
       },
       "away": {
         "name": "Utah Jazz",
         "record": "7-20",
-        "win_prob": 25.8,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 21.5,
+        "injury_penalty": 8.0,
+        "injuries": [
+          "Darryn Peterson (G) - Out",
+          "Josh Green (G) - Out"
+        ]
       },
       "pick": "Chicago Bulls",
-      "confidence": 74.2
+      "confidence": 78.5
     },
     {
       "sport": "NBA",
@@ -176,19 +247,27 @@
       "home": {
         "name": "Memphis Grizzlies",
         "record": "18-9",
-        "win_prob": 53.2,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 33.0,
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Quinten Post (C) - Day-To-Day",
+          "Karim Lopez (F) - Out",
+          "Lawson Lovering (C) - Day-To-Day",
+          "Ty Jerome (G) - Out",
+          "Cameron Boozer (F) - Out",
+          "GG Jackson (F) - Out",
+          "Richie Saunders (G) - Out"
+        ]
       },
       "away": {
         "name": "Miami Heat",
         "record": "17-8",
-        "win_prob": 46.8,
+        "win_prob": 67.0,
         "injury_penalty": 0.0,
         "injuries": []
       },
-      "pick": "Memphis Grizzlies",
-      "confidence": 53.2
+      "pick": "Miami Heat",
+      "confidence": 67.0
     },
     {
       "sport": "NBA",
@@ -197,19 +276,27 @@
       "home": {
         "name": "New Orleans Pelicans",
         "record": "8-19",
-        "win_prob": 22.4,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 25.1,
+        "injury_penalty": 9.5,
+        "injuries": [
+          "AJ Johnson (G) - Day-To-Day",
+          "Karlo Matkovic (F) - Out",
+          "Bennedict Mathurin (G) - Out"
+        ]
       },
       "away": {
         "name": "New York Knicks",
         "record": "14-12",
-        "win_prob": 77.6,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 74.9,
+        "injury_penalty": 12.0,
+        "injuries": [
+          "Mohamed Diawara (F) - Out",
+          "Jordan Clarkson (G) - Out",
+          "Miles McBride (G) - Out"
+        ]
       },
       "pick": "New York Knicks",
-      "confidence": 77.6
+      "confidence": 74.9
     },
     {
       "sport": "NBA",
@@ -218,19 +305,27 @@
       "home": {
         "name": "Oklahoma City Thunder",
         "record": "13-12",
-        "win_prob": 93.0,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 87.9,
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Isaiah Hartenstein (C) - Day-To-Day",
+          "Jalen Williams (G) - Out",
+          "Thomas Sorber (C) - Out",
+          "Cason Wallace (G) - Out",
+          "Chet Holmgren (C) - Out"
+        ]
       },
       "away": {
         "name": "Sacramento Kings",
         "record": "3-21",
-        "win_prob": 7.0,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 12.1,
+        "injury_penalty": 4.0,
+        "injuries": [
+          "Ben Simmons (G) - Out"
+        ]
       },
       "pick": "Oklahoma City Thunder",
-      "confidence": 93.0
+      "confidence": 87.9
     },
     {
       "sport": "NBA",
@@ -239,19 +334,27 @@
       "home": {
         "name": "Houston Rockets",
         "record": "19-7",
-        "win_prob": 97.0,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 98.6,
+        "injury_penalty": 1.5,
+        "injuries": [
+          "Alperen Sengun (C) - Day-To-Day"
+        ]
       },
       "away": {
         "name": "Milwaukee Bucks",
         "record": "5-22",
-        "win_prob": 3.0,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 1.4,
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Nate Ament (F) - Out",
+          "Kyle Kuzma (F) - Day-To-Day",
+          "Kasparas Jakucionis (G) - Out",
+          "Jaime Jaquez Jr. (F) - Out",
+          "Myles Turner (C) - Out"
+        ]
       },
       "pick": "Houston Rockets",
-      "confidence": 97.0
+      "confidence": 98.6
     },
     {
       "sport": "NBA",
@@ -260,19 +363,29 @@
       "home": {
         "name": "Minnesota Timberwolves",
         "record": "20-7",
-        "win_prob": 52.4,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 39.8,
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Terrence Shannon Jr. (G) - Out",
+          "Bones Hyland (G) - Day-To-Day",
+          "Joan Beringer (F) - Out",
+          "Jaylen Clark (G) - Out",
+          "Donte DiVincenzo (G) - Out",
+          "Anthony Edwards (G) - Out"
+        ]
       },
       "away": {
         "name": "Los Angeles Lakers",
         "record": "19-6",
-        "win_prob": 47.6,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 60.2,
+        "injury_penalty": 5.5,
+        "injuries": [
+          "Bronny James (G) - Out",
+          "Luka Doncic (G) - Day-To-Day"
+        ]
       },
-      "pick": "Minnesota Timberwolves",
-      "confidence": 52.4
+      "pick": "Los Angeles Lakers",
+      "confidence": 60.2
     },
     {
       "sport": "NHL",
@@ -281,19 +394,33 @@
       "home": {
         "name": "Philadelphia Flyers",
         "record": "12-17-6",
-        "win_prob": 32.3,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 38.4,
+        "injury_penalty": 9.5,
+        "injuries": [
+          "Porter Martone (RW) - Day-To-Day",
+          "Dan Vladar (G) - Injured Reserve",
+          "Nikita Grebenkin (RW) - Injured Reserve"
+        ]
       },
       "away": {
         "name": "New York Rangers",
         "record": "18-14-2",
-        "win_prob": 67.7,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 61.6,
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Eeli Tolvanen (RW) - Injured Reserve",
+          "Pavel Dorofeyev (RW) - Injured Reserve",
+          "Gabe Perreault (RW) - Injured Reserve",
+          "Oliver Bjorkstrand (RW) - Injured Reserve",
+          "Alberts Smits (D) - Injured Reserve",
+          "Joe Veleno (C) - Injured Reserve",
+          "Igor Shesterkin (G) - Injured Reserve",
+          "Aidan Thompson (C) - Injured Reserve",
+          "Adam Sykora (LW) - Injured Reserve"
+        ]
       },
       "pick": "New York Rangers",
-      "confidence": 67.7
+      "confidence": 61.6
     },
     {
       "sport": "NHL",
@@ -303,15 +430,25 @@
         "name": "Colorado Avalanche",
         "record": "20-9-4",
         "win_prob": 69.6,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Logan O'Connor (RW) - Out",
+          "Nathan MacKinnon (C) - Injured Reserve",
+          "Josh Manson (D) - Injured Reserve",
+          "Mackenzie Blackwood (G) - Out"
+        ]
       },
       "away": {
         "name": "New York Islanders",
         "record": "15-11-7",
         "win_prob": 30.4,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Ryan Pulock (D) - Out",
+          "Anthony Duclair (LW) - Injured Reserve",
+          "Kyle Palmieri (C) - Injured Reserve",
+          "Alexander Romanov (D) - Injured Reserve"
+        ]
       },
       "pick": "Colorado Avalanche",
       "confidence": 69.6
@@ -323,19 +460,29 @@
       "home": {
         "name": "Anaheim Ducks",
         "record": "16-16-3",
-        "win_prob": 87.2,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 90.7,
+        "injury_penalty": 8.0,
+        "injuries": [
+          "Troy Terry (RW) - Out",
+          "Tim Washe (C) - Injured Reserve"
+        ]
       },
       "away": {
         "name": "Vancouver Canucks",
         "record": "7-27-2",
-        "win_prob": 12.8,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 9.3,
+        "injury_penalty": 14.0,
+        "injuries": [
+          "Jake DeBrusk (LW) - Injured Reserve",
+          "Zeev Buium (D) - Injured Reserve",
+          "Filip Chytil (C) - Injured Reserve",
+          "Guillaume Brisebois (D) - Injured Reserve",
+          "Mackenzie MacEachern (LW) - Injured Reserve",
+          "Thatcher Demko (G) - Injured Reserve"
+        ]
       },
       "pick": "Anaheim Ducks",
-      "confidence": 87.2
+      "confidence": 90.7
     },
     {
       "sport": "NHL",
@@ -344,19 +491,25 @@
       "home": {
         "name": "Vegas Golden Knights",
         "record": "19-8-7",
-        "win_prob": 82.5,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 84.5,
+        "injury_penalty": 5.5,
+        "injuries": [
+          "Victor Olofsson (LW) - Day-To-Day",
+          "Brett Howden (C) - Injured Reserve"
+        ]
       },
       "away": {
         "name": "San Jose Sharks",
         "record": "16-18-3",
-        "win_prob": 17.5,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "win_prob": 15.5,
+        "injury_penalty": 8.0,
+        "injuries": [
+          "Igor Chernyshov (LW) - Injured Reserve",
+          "Quentin Musty (LW) - Injured Reserve"
+        ]
       },
       "pick": "Vegas Golden Knights",
-      "confidence": 82.5
+      "confidence": 84.5
     }
   ]
 }

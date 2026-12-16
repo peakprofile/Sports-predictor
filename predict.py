@@ -6,22 +6,26 @@ import urllib.request
 
 os.makedirs("data", exist_ok=True)
 
-ESPN_ENDPOINTS = {
-    "NBA": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
-    "NHL": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+LEAGUES = {
+    "NBA": {
+        "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
+        "injuries": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
+        "home_advantage": 0.035,
+    },
+    "NHL": {
+        "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard",
+        "injuries": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries",
+        "home_advantage": 0.025,
+    },
 }
 
 INJURY_WEIGHTS = {
-    "Out": 0.045,
-    "Injured Reserve": 0.045,
-    "Day-To-Day": 0.015,
+    "Out": 0.040,
+    "Injured Reserve": 0.040,
+    "Suspension": 0.035,
+    "Doubtful": 0.028,
     "Questionable": 0.015,
-    "Doubtful": 0.030,
-}
-
-HOME_ADVANTAGE = {
-    "NBA": 0.035,
-    "NHL": 0.025,
+    "Day-To-Day": 0.015,
 }
 
 
@@ -41,26 +45,45 @@ def parse_record(record_str: str) -> float:
         return 0.500
 
 
-def get_injury_penalty(sport: str, team_id: str) -> tuple[float, list]:
-    """Pulls live team injury report from ESPN and calculates a capped penalty."""
-    league_path = "basketball/nba" if sport == "NBA" else "hockey/nhl"
-    url = f"https://site.api.espn.com/apis/site/v2/sports/{league_path}/teams/{team_id}"
+def fetch_league_injuries(url: str) -> dict:
+    """
+    Returns a dict keyed by team displayName (lowercased):
+    {
+      "boston celtics": {"penalty": 0.055, "list": ["Player A (Out)", "Player B (Day-To-Day)"]}
+    }
+    """
+    injury_map = {}
     try:
         data = fetch_json(url)
-        injuries = data.get("team", {}).get("injuries", [])
-        # Note: Some ESPN team endpoints return injuries in separate roster/injury calls;
-        # we safely parse any returned list here and cap total penalty.
+    except Exception as e:
+        print(f"Error fetching injuries from {url}: {e}")
+        return injury_map
+
+    for team_entry in data.get("injuries", []):
+        team_name = team_entry.get("displayName", "").strip().lower()
+        if not team_name:
+            continue
+
         penalty = 0.0
         flagged = []
-        for inj in injuries[:5]:
-            status = inj.get("status", "Day-To-Day")
-            athlete = inj.get("athlete", {}).get("displayName", "Player")
+
+        for item in team_entry.get("injuries", []):
+            status = item.get("status", "Day-To-Day")
+            athlete = item.get("athlete", {}).get("displayName", "Unknown")
+            pos = item.get("athlete", {}).get("position", {}).get("abbreviation", "")
             weight = INJURY_WEIGHTS.get(status, 0.01)
+
             penalty += weight
-            flagged.append(f"{athlete} ({status})")
-        return min(penalty, 0.14), flagged
-    except Exception:
-        return 0.0, []
+            label = f"{athlete} ({pos}) - {status}" if pos else f"{athlete} - {status}"
+            flagged.append(label)
+
+        # Cap total team penalty so a long bench injury list doesn't break the model
+        injury_map[team_name] = {
+            "penalty": min(penalty, 0.14),
+            "list": flagged,
+        }
+
+    return injury_map
 
 
 def logistic_win_prob(home_rating: float, away_rating: float) -> float:
@@ -74,12 +97,15 @@ def build_predictions() -> dict:
         "games": [],
     }
 
-    for sport, url in ESPN_ENDPOINTS.items():
+    for sport, cfg in LEAGUES.items():
         try:
-            scoreboard = fetch_json(url)
+            scoreboard = fetch_json(cfg["scoreboard"])
         except Exception as e:
-            print(f"Error fetching {sport}: {e}")
+            print(f"Error fetching {sport} scoreboard: {e}")
             continue
+
+        injuries_by_team = fetch_league_injuries(cfg["injuries"])
+        print(f"{sport}: loaded injuries for {len(injuries_by_team)} teams")
 
         for event in scoreboard.get("events", []):
             comp = event.get("competitions", [{}])[0]
@@ -92,8 +118,6 @@ def build_predictions() -> dict:
 
             home_name = home["team"]["displayName"]
             away_name = away["team"]["displayName"]
-            home_id = home["team"]["id"]
-            away_id = away["team"]["id"]
 
             home_rec = home.get("records", [{}])[0].get("summary", "0-0") if home.get("records") else "0-0"
             away_rec = away.get("records", [{}])[0].get("summary", "0-0") if away.get("records") else "0-0"
@@ -101,11 +125,11 @@ def build_predictions() -> dict:
             home_form = parse_record(home_rec)
             away_form = parse_record(away_rec)
 
-            home_inj_pen, home_inj_list = get_injury_penalty(sport, home_id)
-            away_inj_pen, away_inj_list = get_injury_penalty(sport, away_id)
+            home_inj = injuries_by_team.get(home_name.lower(), {"penalty": 0.0, "list": []})
+            away_inj = injuries_by_team.get(away_name.lower(), {"penalty": 0.0, "list": []})
 
-            home_rating = home_form + HOME_ADVANTAGE[sport] - home_inj_pen
-            away_rating = away_form - away_inj_pen
+            home_rating = home_form + cfg["home_advantage"] - home_inj["penalty"]
+            away_rating = away_form - away_inj["penalty"]
 
             home_prob = logistic_win_prob(home_rating, away_rating)
             away_prob = 1.0 - home_prob
@@ -121,15 +145,15 @@ def build_predictions() -> dict:
                     "name": home_name,
                     "record": home_rec,
                     "win_prob": round(home_prob * 100, 1),
-                    "injury_penalty": round(home_inj_pen * 100, 1),
-                    "injuries": home_inj_list,
+                    "injury_penalty": round(home_inj["penalty"] * 100, 1),
+                    "injuries": home_inj["list"],
                 },
                 "away": {
                     "name": away_name,
                     "record": away_rec,
                     "win_prob": round(away_prob * 100, 1),
-                    "injury_penalty": round(away_inj_pen * 100, 1),
-                    "injuries": away_inj_list,
+                    "injury_penalty": round(away_inj["penalty"] * 100, 1),
+                    "injuries": away_inj["list"],
                 },
                 "pick": pick,
                 "confidence": confidence,
