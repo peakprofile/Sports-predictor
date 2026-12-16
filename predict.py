@@ -300,7 +300,7 @@ def fetch_league_injuries(url: str, star_multipliers: dict = None) -> dict:
         return injury_map
 
     for team_entry in data.get("injuries", []):
-        team_name = team_entry.get("displayName", "").strip().lower()
+        team_name = norm_team(team_entry.get("displayName", ""))
         if not team_name:
             continue
 
@@ -329,6 +329,16 @@ def fetch_league_injuries(url: str, star_multipliers: dict = None) -> dict:
 def logistic_win_prob(home_rating: float, away_rating: float) -> float:
     diff = home_rating - away_rating
     return 1.0 / (1.0 + math.exp(-diff * 3.0))
+
+
+def norm_team(name: str) -> str:
+    return (
+        name.lower()
+        .replace("los angeles", "la")
+        .replace("new york", "ny")
+        .replace(".", "")
+        .strip()
+    )
 
 
 def build_best_plays(games: list, max_plays: int = 8) -> list:
@@ -441,8 +451,8 @@ def build_predictions() -> dict:
             home_form = parse_record(home_rec)
             away_form = parse_record(away_rec)
 
-            home_inj = injuries_by_team.get(home_name.lower(), {"penalty": 0.0, "list": []})
-            away_inj = injuries_by_team.get(away_name.lower(), {"penalty": 0.0, "list": []})
+            home_inj = injuries_by_team.get(norm_team(home_name), {"penalty": 0.0, "list": []})
+            away_inj = injuries_by_team.get(norm_team(away_name), {"penalty": 0.0, "list": []})
 
             home_rating = home_form + cfg["home_advantage"] - home_inj["penalty"]
             away_rating = away_form - away_inj["penalty"]
