@@ -118,7 +118,7 @@ def calculate_edge(home_name: str, away_name: str, home_prob: float, away_prob: 
         "team": best_team,
         "edge_pct": best_edge,
         "implied_pct": best_imp,
-        "is_value": best_edge >= 3.0,  # Flags games with >= 3% model edge as value plays
+        "is_value": best_edge >= 10.0,  # Flags games with >= 10% model edge as value plays
     }
 
 
@@ -158,7 +158,7 @@ def fetch_league_injuries(url: str) -> dict:
 
 def logistic_win_prob(home_rating: float, away_rating: float) -> float:
     diff = home_rating - away_rating
-    return 1.0 / (1.0 + math.exp(-diff * 6.0))
+    return 1.0 / (1.0 + math.exp(-diff * 3.0))
 
 
 def build_predictions() -> dict:
