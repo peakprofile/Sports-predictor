@@ -86,6 +86,42 @@ def extract_odds(comp: dict) -> dict:
     }
 
 
+def american_to_implied_prob(ml_str: str):
+    """Converts American moneyline string (e.g. '-150', '+130') to implied win probability (0–1)."""
+    if not ml_str or ml_str == "N/A":
+        return None
+    try:
+        ml = float(ml_str.replace("+", ""))
+        if ml > 0:
+            return 100.0 / (ml + 100.0)
+        return abs(ml) / (abs(ml) + 100.0)
+    except Exception:
+        return None
+
+
+def calculate_edge(home_name: str, away_name: str, home_prob: float, away_prob: float, odds: dict) -> dict:
+    """Compares model win probability to sportsbook implied probability and returns the best edge."""
+    home_imp = american_to_implied_prob(odds.get("home_ml"))
+    away_imp = american_to_implied_prob(odds.get("away_ml"))
+
+    edges = []
+    if home_imp is not None:
+        edges.append((home_name, round((home_prob - home_imp) * 100, 1), round(home_imp * 100, 1)))
+    if away_imp is not None:
+        edges.append((away_name, round((away_prob - away_imp) * 100, 1), round(away_imp * 100, 1)))
+
+    if not edges:
+        return {"team": None, "edge_pct": None, "implied_pct": None, "is_value": False}
+
+    best_team, best_edge, best_imp = max(edges, key=lambda x: x[1])
+    return {
+        "team": best_team,
+        "edge_pct": best_edge,
+        "implied_pct": best_imp,
+        "is_value": best_edge >= 3.0,  # Flags games with >= 3% model edge as value plays
+    }
+
+
 def fetch_league_injuries(url: str) -> dict:
     injury_map = {}
     try:
@@ -170,12 +206,15 @@ def build_predictions() -> dict:
 
             pick = home_name if home_prob >= away_prob else away_name
             confidence = round(max(home_prob, away_prob) * 100, 1)
+            odds = extract_odds(comp)
+            edge = calculate_edge(home_name, away_name, home_prob, away_prob, odds)
 
             output["games"].append({
                 "sport": sport,
                 "date": event.get("date", ""),
                 "status": comp.get("status", {}).get("type", {}).get("shortDetail", "Scheduled"),
-                "odds": extract_odds(comp),
+                "odds": odds,
+                "edge": edge,
                 "home": {
                     "name": home_name,
                     "record": home_rec,

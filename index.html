@@ -102,6 +102,10 @@
             <span>Pick: <strong>${g.pick}</strong></span>
             <span class="badge">${g.confidence}% conf.</span>
           </div>
+          ${g.edge && g.edge.team ? `<div class="odds-row" style="margin-top:10px;margin-bottom:0">
+            <span>Edge: <strong>${g.edge.team} ${g.edge.edge_pct > 0 ? '+' : ''}${g.edge.edge_pct}%</strong> vs ${g.edge.implied_pct}% implied</span>
+            ${g.edge.is_value ? '<span class="badge">VALUE</span>' : ''}
+          </div>` : ''}
           <details>
             <summary>
               <span>Injuries (${totalInj})</span>
