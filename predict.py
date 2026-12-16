@@ -486,7 +486,7 @@ def build_predictions() -> dict:
                 "confidence": confidence,
             })
 
-    output["best_plays"] = build_best_plays(output["games"])
+    output["best_plays"] = build_best_plays(output["games"], max_plays=8)
 
     with open("data/predictions.json", "w") as f:
         json.dump(output, f, indent=2)
