@@ -1,1 +1,362 @@
-{"picks":[],"updated_at":null}
+{
+  "updated_at": "2026-12-16 22:09 UTC",
+  "games": [
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T00:00Z",
+      "status": "12/16 - 7:00 PM EST",
+      "home": {
+        "name": "Boston Celtics",
+        "record": "18-8",
+        "win_prob": 90.8,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Washington Wizards",
+        "record": "9-17",
+        "win_prob": 9.2,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Boston Celtics",
+      "confidence": 90.8
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T00:00Z",
+      "status": "12/16 - 7:00 PM EST",
+      "home": {
+        "name": "Charlotte Hornets",
+        "record": "7-17",
+        "win_prob": 67.0,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "LA Clippers",
+        "record": "5-19",
+        "win_prob": 33.0,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Charlotte Hornets",
+      "confidence": 67.0
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T00:00Z",
+      "status": "12/16 - 7:00 PM EST",
+      "home": {
+        "name": "Detroit Pistons",
+        "record": "15-10",
+        "win_prob": 76.3,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Phoenix Suns",
+        "record": "11-14",
+        "win_prob": 23.7,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Detroit Pistons",
+      "confidence": 76.3
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T00:00Z",
+      "status": "12/16 - 7:00 PM EST",
+      "home": {
+        "name": "Indiana Pacers",
+        "record": "10-15",
+        "win_prob": 32.1,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Golden State Warriors",
+        "record": "14-11",
+        "win_prob": 67.9,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Golden State Warriors",
+      "confidence": 67.9
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T00:00Z",
+      "status": "12/16 - 7:00 PM EST",
+      "home": {
+        "name": "Orlando Magic",
+        "record": "13-11",
+        "win_prob": 76.0,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Cleveland Cavaliers",
+        "record": "10-16",
+        "win_prob": 24.0,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Orlando Magic",
+      "confidence": 76.0
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T00:30Z",
+      "status": "12/16 - 7:30 PM EST",
+      "home": {
+        "name": "Brooklyn Nets",
+        "record": "9-16",
+        "win_prob": 24.4,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "record": "14-10",
+        "win_prob": 75.6,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Dallas Mavericks",
+      "confidence": 75.6
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T00:30Z",
+      "status": "12/16 - 7:30 PM EST",
+      "home": {
+        "name": "Toronto Raptors",
+        "record": "10-15",
+        "win_prob": 9.3,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "San Antonio Spurs",
+        "record": "22-5",
+        "win_prob": 90.7,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "San Antonio Spurs",
+      "confidence": 90.7
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T01:00Z",
+      "status": "12/16 - 8:00 PM EST",
+      "home": {
+        "name": "Chicago Bulls",
+        "record": "10-15",
+        "win_prob": 74.2,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Utah Jazz",
+        "record": "7-20",
+        "win_prob": 25.8,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Chicago Bulls",
+      "confidence": 74.2
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T01:00Z",
+      "status": "12/16 - 8:00 PM EST",
+      "home": {
+        "name": "Memphis Grizzlies",
+        "record": "18-9",
+        "win_prob": 53.2,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Miami Heat",
+        "record": "17-8",
+        "win_prob": 46.8,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Memphis Grizzlies",
+      "confidence": 53.2
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T01:00Z",
+      "status": "12/16 - 8:00 PM EST",
+      "home": {
+        "name": "New Orleans Pelicans",
+        "record": "8-19",
+        "win_prob": 22.4,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "New York Knicks",
+        "record": "14-12",
+        "win_prob": 77.6,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "New York Knicks",
+      "confidence": 77.6
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T01:00Z",
+      "status": "12/16 - 8:00 PM EST",
+      "home": {
+        "name": "Oklahoma City Thunder",
+        "record": "13-12",
+        "win_prob": 93.0,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Sacramento Kings",
+        "record": "3-21",
+        "win_prob": 7.0,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Oklahoma City Thunder",
+      "confidence": 93.0
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T01:30Z",
+      "status": "12/16 - 8:30 PM EST",
+      "home": {
+        "name": "Houston Rockets",
+        "record": "19-7",
+        "win_prob": 97.0,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "record": "5-22",
+        "win_prob": 3.0,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Houston Rockets",
+      "confidence": 97.0
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-17T02:30Z",
+      "status": "12/16 - 9:30 PM EST",
+      "home": {
+        "name": "Minnesota Timberwolves",
+        "record": "20-7",
+        "win_prob": 52.4,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "record": "19-6",
+        "win_prob": 47.6,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Minnesota Timberwolves",
+      "confidence": 52.4
+    },
+    {
+      "sport": "NHL",
+      "date": "2026-12-17T00:30Z",
+      "status": "12/16 - 7:30 PM EST",
+      "home": {
+        "name": "Philadelphia Flyers",
+        "record": "12-17-6",
+        "win_prob": 32.3,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "New York Rangers",
+        "record": "18-14-2",
+        "win_prob": 67.7,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "New York Rangers",
+      "confidence": 67.7
+    },
+    {
+      "sport": "NHL",
+      "date": "2026-12-17T02:00Z",
+      "status": "12/16 - 9:00 PM EST",
+      "home": {
+        "name": "Colorado Avalanche",
+        "record": "20-9-4",
+        "win_prob": 69.6,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "New York Islanders",
+        "record": "15-11-7",
+        "win_prob": 30.4,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Colorado Avalanche",
+      "confidence": 69.6
+    },
+    {
+      "sport": "NHL",
+      "date": "2026-12-17T02:00Z",
+      "status": "12/16 - 9:00 PM EST",
+      "home": {
+        "name": "Anaheim Ducks",
+        "record": "16-16-3",
+        "win_prob": 87.2,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Vancouver Canucks",
+        "record": "7-27-2",
+        "win_prob": 12.8,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Anaheim Ducks",
+      "confidence": 87.2
+    },
+    {
+      "sport": "NHL",
+      "date": "2026-12-17T03:00Z",
+      "status": "12/16 - 10:00 PM EST",
+      "home": {
+        "name": "Vegas Golden Knights",
+        "record": "19-8-7",
+        "win_prob": 82.5,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "San Jose Sharks",
+        "record": "16-18-3",
+        "win_prob": 17.5,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Vegas Golden Knights",
+      "confidence": 82.5
+    }
+  ]
+}

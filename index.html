@@ -14,39 +14,45 @@
   }
   h1 { font-size: 1.4rem; margin: 0 0 4px; color: #d9a514; }
   #updated { font-size: 0.85rem; opacity: 0.75; margin-bottom: 16px; }
-  .pick {
+  .game {
     background: #fffdf6; color: #0e2140;
     border-radius: 12px; padding: 14px 16px; margin-bottom: 12px;
   }
-  .pick .matchup { font-weight: 700; }
-  .pick .meta { font-size: 0.9rem; opacity: 0.8; margin-top: 4px; }
+  .game .head { display: flex; justify-content: space-between; font-size: 0.8rem; opacity: 0.75; }
+  .game .matchup { font-weight: 700; margin-top: 6px; }
+  .game .meta { font-size: 0.9rem; opacity: 0.85; margin-top: 4px; }
+  .game .pick { margin-top: 8px; font-weight: 700; color: #9c7208; }
+  .bar { height: 8px; background: #e5ddc4; border-radius: 4px; margin-top: 8px; overflow: hidden; }
+  .bar > div { height: 100%; background: #d9a514; }
   .empty { opacity: 0.8; }
 </style>
 </head>
 <body>
 <h1>Sports Predictor</h1>
 <div id="updated">Loading…</div>
-<div id="picks"></div>
+<div id="games"></div>
 <script>
 async function load() {
   const updated = document.getElementById('updated');
-  const picksEl = document.getElementById('picks');
+  const gamesEl = document.getElementById('games');
   try {
     const res = await fetch('data/predictions.json', { cache: 'no-store' });
     const data = await res.json();
-    updated.textContent = data.updated_at
-      ? 'Updated ' + new Date(data.updated_at).toLocaleString()
-      : 'Not updated yet';
-    const picks = data.picks || [];
-    if (!picks.length) {
-      picksEl.innerHTML = '<p class="empty">No predictions yet — check back after the next update.</p>';
+    updated.textContent = data.updated_at ? 'Updated ' + data.updated_at : 'Not updated yet';
+    const games = data.games || [];
+    if (!games.length) {
+      gamesEl.innerHTML = '<p class="empty">No predictions yet — check back after the next update.</p>';
       return;
     }
-    picksEl.innerHTML = picks.map(p => `
-      <div class="pick">
-        <div class="matchup">${p.matchup ?? ''}</div>
-        <div class="meta">${p.pick ?? ''}${p.odds ? ' · ' + p.odds : ''}${p.score ? ' · Score ' + p.score : ''}</div>
-        ${p.reason ? `<div class="meta">${p.reason}</div>` : ''}
+    gamesEl.innerHTML = games.map(g => `
+      <div class="game">
+        <div class="head"><span>${g.sport}</span><span>${g.status}</span></div>
+        <div class="matchup">${g.away.name} (${g.away.record}) at ${g.home.name} (${g.home.record})</div>
+        <div class="meta">${g.away.name} ${g.away.win_prob}% · ${g.home.name} ${g.home.win_prob}%</div>
+        ${(g.home.injuries.length || g.away.injuries.length)
+          ? `<div class="meta">Injuries: ${[...g.away.injuries, ...g.home.injuries].join(', ')}</div>` : ''}
+        <div class="pick">Pick: ${g.pick} — ${g.confidence}% confidence</div>
+        <div class="bar"><div style="width:${g.confidence}%"></div></div>
       </div>`).join('');
   } catch (e) {
     updated.textContent = 'Could not load predictions.';
