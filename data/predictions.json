@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 22:41 UTC",
+  "updated_at": "2026-12-16 22:42 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -168,14 +168,14 @@
         "provider": "Draft Kings",
         "spread": "IND -6.5",
         "total": "O/U 227.5",
-        "home_ml": "-266",
-        "away_ml": "+218",
+        "home_ml": "-249",
+        "away_ml": "+205",
         "home_spread": -6.5
       },
       "edge": {
         "team": "Golden State Warriors",
-        "edge_pct": 23.2,
-        "implied_pct": 31.4,
+        "edge_pct": 21.9,
+        "implied_pct": 32.8,
         "is_value": true
       },
       "projections": {
