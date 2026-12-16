@@ -331,6 +331,81 @@ def logistic_win_prob(home_rating: float, away_rating: float) -> float:
     return 1.0 / (1.0 + math.exp(-diff * 3.0))
 
 
+def build_best_plays(games: list, max_plays: int = 8) -> list:
+    """
+    Extracts every qualifying ML, Spread, and Total play across all games,
+    normalizes their strength score, and returns only the top plays sorted best-first.
+    """
+    candidates = []
+
+    for g in games:
+        sport = g["sport"]
+        matchup = f"{g['away']['name']} @ {g['home']['name']}"
+        status = g.get("status", "Scheduled")
+        odds = g.get("odds", {})
+        edge = g.get("edge", {})
+        proj = g.get("projections", {})
+
+        # 1. Moneyline value play (requires >= 3.0% model edge over implied odds)
+        if edge.get("team") and edge.get("edge_pct") is not None and edge["edge_pct"] >= 3.0:
+            is_home = edge["team"] == g["home"]["name"]
+            ml_price = odds.get("home_ml") if is_home else odds.get("away_ml")
+            candidates.append({
+                "sport": sport,
+                "matchup": matchup,
+                "status": status,
+                "market": "ML",
+                "pick": f"{edge['team']} ({ml_price})",
+                "edge_label": f"+{edge['edge_pct']}% edge",
+                "reason": f"Model {round(edge['implied_pct'] + edge['edge_pct'], 1)}% vs implied {edge['implied_pct']}%",
+                "score": round(edge["edge_pct"] * 1.2, 2),
+                "is_top": edge["edge_pct"] >= 6.0,
+            })
+
+        # 2. Spread play (scaled so NBA points and NHL goals compete fairly)
+        sp_pick = proj.get("spread_pick", "")
+        sp_edge = proj.get("spread_edge")
+        if sp_pick and sp_pick not in ("Pass", "No Line") and not sp_pick.startswith("Lean") and sp_edge is not None:
+            abs_edge = abs(sp_edge)
+            # Normalize: NBA 1.0 pt ~= NHL 0.25 goal ~= score 3.0
+            norm_score = abs_edge * (2.5 if sport == "NBA" else 10.0)
+            unit = "pts" if sport == "NBA" else "goals"
+            candidates.append({
+                "sport": sport,
+                "matchup": matchup,
+                "status": status,
+                "market": "SPREAD",
+                "pick": sp_pick,
+                "edge_label": f"+{abs_edge} {unit} vs line",
+                "reason": f"Projected margin {proj.get('proj_margin'):+g} {unit}",
+                "score": round(norm_score, 2),
+                "is_top": norm_score >= 5.0,
+            })
+
+        # 3. Total (Over/Under) play
+        tot_pick = proj.get("total_pick", "")
+        tot_edge = proj.get("total_edge")
+        if tot_pick and tot_pick not in ("Pass", "No Line") and not tot_pick.startswith("Lean") and tot_edge is not None:
+            abs_edge = abs(tot_edge)
+            norm_score = abs_edge * (1.8 if sport == "NBA" else 8.0)
+            unit = "pts" if sport == "NBA" else "goals"
+            candidates.append({
+                "sport": sport,
+                "matchup": matchup,
+                "status": status,
+                "market": "TOTAL",
+                "pick": tot_pick,
+                "edge_label": f"+{abs_edge} {unit} vs O/U",
+                "reason": f"Projected total {proj.get('proj_total')} {unit}",
+                "score": round(norm_score, 2),
+                "is_top": norm_score >= 5.0,
+            })
+
+    # Sort strongest edge first and keep only the top plays
+    candidates.sort(key=lambda x: x["score"], reverse=True)
+    return candidates[:max_plays]
+
+
 def build_predictions() -> dict:
     output = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
@@ -410,6 +485,8 @@ def build_predictions() -> dict:
                 "pick": pick,
                 "confidence": confidence,
             })
+
+    output["best_plays"] = build_best_plays(output["games"])
 
     with open("data/predictions.json", "w") as f:
         json.dump(output, f, indent=2)

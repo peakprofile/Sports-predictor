@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 22:46 UTC",
+  "updated_at": "2026-12-16 22:49 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -918,6 +918,96 @@
       },
       "pick": "Vegas Golden Knights",
       "confidence": 70.0
+    }
+  ],
+  "best_plays": [
+    {
+      "sport": "NBA",
+      "matchup": "San Antonio Spurs @ Toronto Raptors",
+      "status": "12/16 - 7:30 PM EST",
+      "market": "ML",
+      "pick": "San Antonio Spurs (+145)",
+      "edge_label": "+29.6% edge",
+      "reason": "Model 70.4% vs implied 40.8%",
+      "score": 35.52,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Utah Jazz @ Chicago Bulls",
+      "status": "12/16 - 8:00 PM EST",
+      "market": "TOTAL",
+      "pick": "UNDER 236.5",
+      "edge_label": "+16.1 pts vs O/U",
+      "reason": "Projected total 220.4 pts",
+      "score": 28.98,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Golden State Warriors @ Indiana Pacers",
+      "status": "12/16 - 7:00 PM EST",
+      "market": "ML",
+      "pick": "Golden State Warriors (+205)",
+      "edge_label": "+21.9% edge",
+      "reason": "Model 54.7% vs implied 32.8%",
+      "score": 26.28,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Sacramento Kings @ Oklahoma City Thunder",
+      "status": "12/16 - 8:00 PM EST",
+      "market": "SPREAD",
+      "pick": "Sacramento Kings +14.5",
+      "edge_label": "+9.7 pts vs line",
+      "reason": "Projected margin +4.8 pts",
+      "score": 24.25,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Dallas Mavericks @ Brooklyn Nets",
+      "status": "12/16 - 7:30 PM EST",
+      "market": "SPREAD",
+      "pick": "Brooklyn Nets +4.5",
+      "edge_label": "+7.6 pts vs line",
+      "reason": "Projected margin +3.1 pts",
+      "score": 19.0,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
+      "status": "12/16 - 9:30 PM EST",
+      "market": "ML",
+      "pick": "Los Angeles Lakers (+130)",
+      "edge_label": "+15.4% edge",
+      "reason": "Model 58.9% vs implied 43.5%",
+      "score": 18.48,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Golden State Warriors @ Indiana Pacers",
+      "status": "12/16 - 7:00 PM EST",
+      "market": "TOTAL",
+      "pick": "UNDER 227.5",
+      "edge_label": "+10.0 pts vs O/U",
+      "reason": "Projected total 217.5 pts",
+      "score": 18.0,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Utah Jazz @ Chicago Bulls",
+      "status": "12/16 - 8:00 PM EST",
+      "market": "ML",
+      "pick": "Chicago Bulls (-108)",
+      "edge_label": "+13.7% edge",
+      "reason": "Model 65.6% vs implied 51.9%",
+      "score": 16.44,
+      "is_top": true
     }
   ]
 }
