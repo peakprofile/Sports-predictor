@@ -45,13 +45,48 @@ def parse_record(record_str: str) -> float:
         return 0.500
 
 
-def fetch_league_injuries(url: str) -> dict:
-    """
-    Returns a dict keyed by team displayName (lowercased):
-    {
-      "boston celtics": {"penalty": 0.055, "list": ["Player A (Out)", "Player B (Day-To-Day)"]}
+def fmt_ml(val):
+    if val is None or val == "":
+        return "N/A"
+    try:
+        n = int(float(val))
+        return f"+{n}" if n > 0 else str(n)
+    except Exception:
+        return str(val)
+
+
+def extract_odds(comp: dict) -> dict:
+    """Safely extracts Spread, Total (O/U), and Moneylines from ESPN scoreboard odds."""
+    odds_list = comp.get("odds", [])
+    if not odds_list:
+        return {
+            "provider": None,
+            "spread": "N/A",
+            "total": "N/A",
+            "home_ml": "N/A",
+            "away_ml": "N/A",
+        }
+
+    o = odds_list[0]
+    home_ml = o.get("homeTeamOdds", {}).get("moneyLine")
+    away_ml = o.get("awayTeamOdds", {}).get("moneyLine")
+    if home_ml is None:
+        home_ml = o.get("moneyline", {}).get("home", {}).get("close", {}).get("odds")
+    if away_ml is None:
+        away_ml = o.get("moneyline", {}).get("away", {}).get("close", {}).get("odds")
+    spread_details = o.get("details")  # e.g., "BOS -6.5"
+    over_under = o.get("overUnder")
+
+    return {
+        "provider": o.get("provider", {}).get("name", "Consensus"),
+        "spread": spread_details if spread_details else "N/A",
+        "total": f"O/U {over_under}" if over_under is not None else "N/A",
+        "home_ml": fmt_ml(home_ml),
+        "away_ml": fmt_ml(away_ml),
     }
-    """
+
+
+def fetch_league_injuries(url: str) -> dict:
     injury_map = {}
     try:
         data = fetch_json(url)
@@ -74,10 +109,9 @@ def fetch_league_injuries(url: str) -> dict:
             weight = INJURY_WEIGHTS.get(status, 0.01)
 
             penalty += weight
-            label = f"{athlete} ({pos}) - {status}" if pos else f"{athlete} - {status}"
+            label = f"{athlete} ({pos}) — {status}" if pos else f"{athlete} — {status}"
             flagged.append(label)
 
-        # Cap total team penalty so a long bench injury list doesn't break the model
         injury_map[team_name] = {
             "penalty": min(penalty, 0.14),
             "list": flagged,
@@ -141,6 +175,7 @@ def build_predictions() -> dict:
                 "sport": sport,
                 "date": event.get("date", ""),
                 "status": comp.get("status", {}).get("type", {}).get("shortDetail", "Scheduled"),
+                "odds": extract_odds(comp),
                 "home": {
                     "name": home_name,
                     "record": home_rec,

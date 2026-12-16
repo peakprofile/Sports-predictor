@@ -1,17 +1,24 @@
 {
-  "updated_at": "2026-12-16 22:28 UTC",
+  "updated_at": "2026-12-16 22:31 UTC",
   "games": [
     {
       "sport": "NBA",
       "date": "2026-12-17T00:00Z",
       "status": "12/16 - 7:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "BOS -11.5",
+        "total": "O/U 218.5",
+        "home_ml": "-543",
+        "away_ml": "+409"
+      },
       "home": {
         "name": "Boston Celtics",
         "record": "18-8",
         "win_prob": 94.1,
         "injury_penalty": 4.0,
         "injuries": [
-          "Derrick White (G) - Out"
+          "Derrick White (G) \u2014 Out"
         ]
       },
       "away": {
@@ -20,9 +27,9 @@
         "win_prob": 5.9,
         "injury_penalty": 12.0,
         "injuries": [
-          "Tristan Vukcevic (F) - Out",
-          "Justin Champagnie (F) - Out",
-          "Jamir Watkins (G) - Out"
+          "Tristan Vukcevic (F) \u2014 Out",
+          "Justin Champagnie (F) \u2014 Out",
+          "Jamir Watkins (G) \u2014 Out"
         ]
       },
       "pick": "Boston Celtics",
@@ -32,13 +39,20 @@
       "sport": "NBA",
       "date": "2026-12-17T00:00Z",
       "status": "12/16 - 7:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "CHA -3.5",
+        "total": "O/U 210.5",
+        "home_ml": "-160",
+        "away_ml": "+135"
+      },
       "home": {
         "name": "Charlotte Hornets",
         "record": "7-17",
         "win_prob": 76.7,
         "injury_penalty": 4.0,
         "injuries": [
-          "Kon Knueppel (G) - Out"
+          "Kon Knueppel (G) \u2014 Out"
         ]
       },
       "away": {
@@ -47,9 +61,9 @@
         "win_prob": 23.3,
         "injury_penalty": 12.0,
         "injuries": [
-          "Yanic Konan Niederhauser (C) - Out",
-          "Bradley Beal (G) - Out",
-          "Jordan Miller (G) - Out"
+          "Yanic Konan Niederhauser (C) \u2014 Out",
+          "Bradley Beal (G) \u2014 Out",
+          "Jordan Miller (G) \u2014 Out"
         ]
       },
       "pick": "Charlotte Hornets",
@@ -59,18 +73,25 @@
       "sport": "NBA",
       "date": "2026-12-17T00:00Z",
       "status": "12/16 - 7:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "DET -5.5",
+        "total": "O/U 214.5",
+        "home_ml": "-202",
+        "away_ml": "+168"
+      },
       "home": {
         "name": "Detroit Pistons",
         "record": "15-10",
         "win_prob": 76.3,
         "injury_penalty": 14.0,
         "injuries": [
-          "Isaiah Joe (G) - Day-To-Day",
-          "Paul Reed (F) - Out",
-          "Javonte Green (G) - Out",
-          "Jalen Duren (C) - Out",
-          "Cade Cunningham (G) - Out",
-          "Taurean Prince (F) - Out"
+          "Isaiah Joe (G) \u2014 Day-To-Day",
+          "Paul Reed (F) \u2014 Out",
+          "Javonte Green (G) \u2014 Out",
+          "Jalen Duren (C) \u2014 Out",
+          "Cade Cunningham (G) \u2014 Out",
+          "Taurean Prince (F) \u2014 Out"
         ]
       },
       "away": {
@@ -79,10 +100,10 @@
         "win_prob": 23.7,
         "injury_penalty": 14.0,
         "injuries": [
-          "Luke Kennard (G) - Out",
-          "Koa Peat (F) - Out",
-          "Collin Gillespie (G) - Out",
-          "Mark Williams (C) - Out"
+          "Luke Kennard (G) \u2014 Out",
+          "Koa Peat (F) \u2014 Out",
+          "Collin Gillespie (G) \u2014 Out",
+          "Mark Williams (C) \u2014 Out"
         ]
       },
       "pick": "Detroit Pistons",
@@ -92,16 +113,23 @@
       "sport": "NBA",
       "date": "2026-12-17T00:00Z",
       "status": "12/16 - 7:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "IND -6.5",
+        "total": "O/U 227.5",
+        "home_ml": "-266",
+        "away_ml": "+218"
+      },
       "home": {
         "name": "Indiana Pacers",
         "record": "10-15",
         "win_prob": 32.7,
         "injury_penalty": 13.5,
         "injuries": [
-          "Johnny Furphy (G) - Out",
-          "Tyrese Haliburton (G) - Day-To-Day",
-          "Quenton Jackson (G) - Out",
-          "Ben Sheppard (G) - Out"
+          "Johnny Furphy (G) \u2014 Out",
+          "Tyrese Haliburton (G) \u2014 Day-To-Day",
+          "Quenton Jackson (G) \u2014 Out",
+          "Ben Sheppard (G) \u2014 Out"
         ]
       },
       "away": {
@@ -110,11 +138,11 @@
         "win_prob": 67.3,
         "injury_penalty": 14.0,
         "injuries": [
-          "Stephen Curry (G) - Out",
-          "Draymond Green (F) - Day-To-Day",
-          "Moses Moody (G) - Out",
-          "Jimmy Butler III (F) - Out",
-          "Kristaps Porzingis (C) - Out"
+          "Stephen Curry (G) \u2014 Out",
+          "Draymond Green (F) \u2014 Day-To-Day",
+          "Moses Moody (G) \u2014 Out",
+          "Jimmy Butler III (F) \u2014 Out",
+          "Kristaps Porzingis (C) \u2014 Out"
         ]
       },
       "pick": "Golden State Warriors",
@@ -124,17 +152,24 @@
       "sport": "NBA",
       "date": "2026-12-17T00:00Z",
       "status": "12/16 - 7:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "ORL -2.5",
+        "total": "O/U 220.5",
+        "home_ml": "-136",
+        "away_ml": "+115"
+      },
       "home": {
         "name": "Orlando Magic",
         "record": "13-11",
         "win_prob": 63.5,
         "injury_penalty": 14.0,
         "injuries": [
-          "Noah Penda (F) - Out",
-          "Jonathan Isaac (F) - Out",
-          "Paolo Banchero (F) - Out",
-          "Franz Wagner (F) - Out",
-          "Izaiyah Nelson (F) - Out"
+          "Noah Penda (F) \u2014 Out",
+          "Jonathan Isaac (F) \u2014 Out",
+          "Paolo Banchero (F) \u2014 Out",
+          "Franz Wagner (F) \u2014 Out",
+          "Izaiyah Nelson (F) \u2014 Out"
         ]
       },
       "away": {
@@ -143,7 +178,7 @@
         "win_prob": 36.5,
         "injury_penalty": 4.0,
         "injuries": [
-          "Nae'Qwan Tomlin (F) - Out"
+          "Nae'Qwan Tomlin (F) \u2014 Out"
         ]
       },
       "pick": "Orlando Magic",
@@ -153,14 +188,21 @@
       "sport": "NBA",
       "date": "2026-12-17T00:30Z",
       "status": "12/16 - 7:30 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "DAL -4.5",
+        "total": "O/U 224.5",
+        "home_ml": "+159",
+        "away_ml": "-191"
+      },
       "home": {
         "name": "Brooklyn Nets",
         "record": "9-16",
         "win_prob": 31.6,
         "injury_penalty": 8.0,
         "injuries": [
-          "Moritz Wagner (C) - Out",
-          "Nolan Traore (G) - Out"
+          "Moritz Wagner (C) \u2014 Out",
+          "Nolan Traore (G) \u2014 Out"
         ]
       },
       "away": {
@@ -169,12 +211,12 @@
         "win_prob": 68.4,
         "injury_penalty": 14.0,
         "injuries": [
-          "Tobi Lawal (F) - Out",
-          "Jett Howard (G) - Out",
-          "Sergio de Larrea (F) - Out",
-          "P.J. Washington (F) - Out",
-          "Dereck Lively II (C) - Out",
-          "Tarik Biberovic (F) - Out"
+          "Tobi Lawal (F) \u2014 Out",
+          "Jett Howard (G) \u2014 Out",
+          "Sergio de Larrea (F) \u2014 Out",
+          "P.J. Washington (F) \u2014 Out",
+          "Dereck Lively II (C) \u2014 Out",
+          "Tarik Biberovic (F) \u2014 Out"
         ]
       },
       "pick": "Dallas Mavericks",
@@ -184,16 +226,23 @@
       "sport": "NBA",
       "date": "2026-12-17T00:30Z",
       "status": "12/16 - 7:30 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "TOR -4.5",
+        "total": "O/U 217.5",
+        "home_ml": "-173",
+        "away_ml": "+145"
+      },
       "home": {
         "name": "Toronto Raptors",
         "record": "10-15",
         "win_prob": 10.9,
         "injury_penalty": 11.0,
         "injuries": [
-          "Jamison Battle (F) - Day-To-Day",
-          "Collin Murray-Boyles (F) - Day-To-Day",
-          "Kawhi Leonard (F) - Out",
-          "Trayce Jackson-Davis (F) - Out"
+          "Jamison Battle (F) \u2014 Day-To-Day",
+          "Collin Murray-Boyles (F) \u2014 Day-To-Day",
+          "Kawhi Leonard (F) \u2014 Out",
+          "Trayce Jackson-Davis (F) \u2014 Out"
         ]
       },
       "away": {
@@ -202,13 +251,13 @@
         "win_prob": 89.1,
         "injury_penalty": 14.0,
         "injuries": [
-          "Luke Kornet (C) - Out",
-          "Tobias Harris (F) - Out",
-          "Dylan Harper (G) - Day-To-Day",
-          "Victor Wembanyama (F) - Day-To-Day",
-          "Jayden Quaintance (F) - Out",
-          "De'Aaron Fox (G) - Out",
-          "Keldon Johnson (F) - Out"
+          "Luke Kornet (C) \u2014 Out",
+          "Tobias Harris (F) \u2014 Out",
+          "Dylan Harper (G) \u2014 Day-To-Day",
+          "Victor Wembanyama (F) \u2014 Day-To-Day",
+          "Jayden Quaintance (F) \u2014 Out",
+          "De'Aaron Fox (G) \u2014 Out",
+          "Keldon Johnson (F) \u2014 Out"
         ]
       },
       "pick": "San Antonio Spurs",
@@ -218,13 +267,20 @@
       "sport": "NBA",
       "date": "2026-12-17T01:00Z",
       "status": "12/16 - 8:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "CHI -1.5",
+        "total": "O/U 236.5",
+        "home_ml": "-108",
+        "away_ml": "-110"
+      },
       "home": {
         "name": "Chicago Bulls",
         "record": "10-15",
         "win_prob": 78.5,
         "injury_penalty": 4.0,
         "injuries": [
-          "Caleb Wilson (F) - Out"
+          "Caleb Wilson (F) \u2014 Out"
         ]
       },
       "away": {
@@ -233,8 +289,8 @@
         "win_prob": 21.5,
         "injury_penalty": 8.0,
         "injuries": [
-          "Darryn Peterson (G) - Out",
-          "Josh Green (G) - Out"
+          "Darryn Peterson (G) \u2014 Out",
+          "Josh Green (G) \u2014 Out"
         ]
       },
       "pick": "Chicago Bulls",
@@ -244,19 +300,26 @@
       "sport": "NBA",
       "date": "2026-12-17T01:00Z",
       "status": "12/16 - 8:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "MIA -1.5",
+        "total": "O/U 228.5",
+        "home_ml": "-102",
+        "away_ml": "-116"
+      },
       "home": {
         "name": "Memphis Grizzlies",
         "record": "18-9",
         "win_prob": 33.0,
         "injury_penalty": 14.0,
         "injuries": [
-          "Quinten Post (C) - Day-To-Day",
-          "Karim Lopez (F) - Out",
-          "Lawson Lovering (C) - Day-To-Day",
-          "Ty Jerome (G) - Out",
-          "Cameron Boozer (F) - Out",
-          "GG Jackson (F) - Out",
-          "Richie Saunders (G) - Out"
+          "Quinten Post (C) \u2014 Day-To-Day",
+          "Karim Lopez (F) \u2014 Out",
+          "Lawson Lovering (C) \u2014 Day-To-Day",
+          "Ty Jerome (G) \u2014 Out",
+          "Cameron Boozer (F) \u2014 Out",
+          "GG Jackson (F) \u2014 Out",
+          "Richie Saunders (G) \u2014 Out"
         ]
       },
       "away": {
@@ -273,15 +336,22 @@
       "sport": "NBA",
       "date": "2026-12-17T01:00Z",
       "status": "12/16 - 8:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "NY -6.5",
+        "total": "O/U 224.5",
+        "home_ml": "+199",
+        "away_ml": "-242"
+      },
       "home": {
         "name": "New Orleans Pelicans",
         "record": "8-19",
         "win_prob": 25.1,
         "injury_penalty": 9.5,
         "injuries": [
-          "AJ Johnson (G) - Day-To-Day",
-          "Karlo Matkovic (F) - Out",
-          "Bennedict Mathurin (G) - Out"
+          "AJ Johnson (G) \u2014 Day-To-Day",
+          "Karlo Matkovic (F) \u2014 Out",
+          "Bennedict Mathurin (G) \u2014 Out"
         ]
       },
       "away": {
@@ -290,9 +360,9 @@
         "win_prob": 74.9,
         "injury_penalty": 12.0,
         "injuries": [
-          "Mohamed Diawara (F) - Out",
-          "Jordan Clarkson (G) - Out",
-          "Miles McBride (G) - Out"
+          "Mohamed Diawara (F) \u2014 Out",
+          "Jordan Clarkson (G) \u2014 Out",
+          "Miles McBride (G) \u2014 Out"
         ]
       },
       "pick": "New York Knicks",
@@ -302,17 +372,24 @@
       "sport": "NBA",
       "date": "2026-12-17T01:00Z",
       "status": "12/16 - 8:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "OKC -14.5",
+        "total": "O/U 224.5",
+        "home_ml": "-700",
+        "away_ml": "+503"
+      },
       "home": {
         "name": "Oklahoma City Thunder",
         "record": "13-12",
         "win_prob": 87.9,
         "injury_penalty": 14.0,
         "injuries": [
-          "Isaiah Hartenstein (C) - Day-To-Day",
-          "Jalen Williams (G) - Out",
-          "Thomas Sorber (C) - Out",
-          "Cason Wallace (G) - Out",
-          "Chet Holmgren (C) - Out"
+          "Isaiah Hartenstein (C) \u2014 Day-To-Day",
+          "Jalen Williams (G) \u2014 Out",
+          "Thomas Sorber (C) \u2014 Out",
+          "Cason Wallace (G) \u2014 Out",
+          "Chet Holmgren (C) \u2014 Out"
         ]
       },
       "away": {
@@ -321,7 +398,7 @@
         "win_prob": 12.1,
         "injury_penalty": 4.0,
         "injuries": [
-          "Ben Simmons (G) - Out"
+          "Ben Simmons (G) \u2014 Out"
         ]
       },
       "pick": "Oklahoma City Thunder",
@@ -331,13 +408,20 @@
       "sport": "NBA",
       "date": "2026-12-17T01:30Z",
       "status": "12/16 - 8:30 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "HOU -15.5",
+        "total": "O/U 230.5",
+        "home_ml": "-920",
+        "away_ml": "+620"
+      },
       "home": {
         "name": "Houston Rockets",
         "record": "19-7",
         "win_prob": 98.6,
         "injury_penalty": 1.5,
         "injuries": [
-          "Alperen Sengun (C) - Day-To-Day"
+          "Alperen Sengun (C) \u2014 Day-To-Day"
         ]
       },
       "away": {
@@ -346,11 +430,11 @@
         "win_prob": 1.4,
         "injury_penalty": 14.0,
         "injuries": [
-          "Nate Ament (F) - Out",
-          "Kyle Kuzma (F) - Day-To-Day",
-          "Kasparas Jakucionis (G) - Out",
-          "Jaime Jaquez Jr. (F) - Out",
-          "Myles Turner (C) - Out"
+          "Nate Ament (F) \u2014 Out",
+          "Kyle Kuzma (F) \u2014 Day-To-Day",
+          "Kasparas Jakucionis (G) \u2014 Out",
+          "Jaime Jaquez Jr. (F) \u2014 Out",
+          "Myles Turner (C) \u2014 Out"
         ]
       },
       "pick": "Houston Rockets",
@@ -360,18 +444,25 @@
       "sport": "NBA",
       "date": "2026-12-17T02:30Z",
       "status": "12/16 - 9:30 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "MIN -3.5",
+        "total": "O/U 223.5",
+        "home_ml": "-154",
+        "away_ml": "+130"
+      },
       "home": {
         "name": "Minnesota Timberwolves",
         "record": "20-7",
         "win_prob": 39.8,
         "injury_penalty": 14.0,
         "injuries": [
-          "Terrence Shannon Jr. (G) - Out",
-          "Bones Hyland (G) - Day-To-Day",
-          "Joan Beringer (F) - Out",
-          "Jaylen Clark (G) - Out",
-          "Donte DiVincenzo (G) - Out",
-          "Anthony Edwards (G) - Out"
+          "Terrence Shannon Jr. (G) \u2014 Out",
+          "Bones Hyland (G) \u2014 Day-To-Day",
+          "Joan Beringer (F) \u2014 Out",
+          "Jaylen Clark (G) \u2014 Out",
+          "Donte DiVincenzo (G) \u2014 Out",
+          "Anthony Edwards (G) \u2014 Out"
         ]
       },
       "away": {
@@ -380,8 +471,8 @@
         "win_prob": 60.2,
         "injury_penalty": 5.5,
         "injuries": [
-          "Bronny James (G) - Out",
-          "Luka Doncic (G) - Day-To-Day"
+          "Bronny James (G) \u2014 Out",
+          "Luka Doncic (G) \u2014 Day-To-Day"
         ]
       },
       "pick": "Los Angeles Lakers",
@@ -391,15 +482,22 @@
       "sport": "NHL",
       "date": "2026-12-17T00:30Z",
       "status": "12/16 - 7:30 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "PHI -155",
+        "total": "O/U 5.5",
+        "home_ml": "-155",
+        "away_ml": "+130"
+      },
       "home": {
         "name": "Philadelphia Flyers",
         "record": "12-17-6",
         "win_prob": 38.4,
         "injury_penalty": 9.5,
         "injuries": [
-          "Porter Martone (RW) - Day-To-Day",
-          "Dan Vladar (G) - Injured Reserve",
-          "Nikita Grebenkin (RW) - Injured Reserve"
+          "Porter Martone (RW) \u2014 Day-To-Day",
+          "Dan Vladar (G) \u2014 Injured Reserve",
+          "Nikita Grebenkin (RW) \u2014 Injured Reserve"
         ]
       },
       "away": {
@@ -408,15 +506,15 @@
         "win_prob": 61.6,
         "injury_penalty": 14.0,
         "injuries": [
-          "Eeli Tolvanen (RW) - Injured Reserve",
-          "Pavel Dorofeyev (RW) - Injured Reserve",
-          "Gabe Perreault (RW) - Injured Reserve",
-          "Oliver Bjorkstrand (RW) - Injured Reserve",
-          "Alberts Smits (D) - Injured Reserve",
-          "Joe Veleno (C) - Injured Reserve",
-          "Igor Shesterkin (G) - Injured Reserve",
-          "Aidan Thompson (C) - Injured Reserve",
-          "Adam Sykora (LW) - Injured Reserve"
+          "Eeli Tolvanen (RW) \u2014 Injured Reserve",
+          "Pavel Dorofeyev (RW) \u2014 Injured Reserve",
+          "Gabe Perreault (RW) \u2014 Injured Reserve",
+          "Oliver Bjorkstrand (RW) \u2014 Injured Reserve",
+          "Alberts Smits (D) \u2014 Injured Reserve",
+          "Joe Veleno (C) \u2014 Injured Reserve",
+          "Igor Shesterkin (G) \u2014 Injured Reserve",
+          "Aidan Thompson (C) \u2014 Injured Reserve",
+          "Adam Sykora (LW) \u2014 Injured Reserve"
         ]
       },
       "pick": "New York Rangers",
@@ -426,16 +524,23 @@
       "sport": "NHL",
       "date": "2026-12-17T02:00Z",
       "status": "12/16 - 9:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "COL -265",
+        "total": "O/U 6.5",
+        "home_ml": "-265",
+        "away_ml": "+215"
+      },
       "home": {
         "name": "Colorado Avalanche",
         "record": "20-9-4",
         "win_prob": 69.6,
         "injury_penalty": 14.0,
         "injuries": [
-          "Logan O'Connor (RW) - Out",
-          "Nathan MacKinnon (C) - Injured Reserve",
-          "Josh Manson (D) - Injured Reserve",
-          "Mackenzie Blackwood (G) - Out"
+          "Logan O'Connor (RW) \u2014 Out",
+          "Nathan MacKinnon (C) \u2014 Injured Reserve",
+          "Josh Manson (D) \u2014 Injured Reserve",
+          "Mackenzie Blackwood (G) \u2014 Out"
         ]
       },
       "away": {
@@ -444,10 +549,10 @@
         "win_prob": 30.4,
         "injury_penalty": 14.0,
         "injuries": [
-          "Ryan Pulock (D) - Out",
-          "Anthony Duclair (LW) - Injured Reserve",
-          "Kyle Palmieri (C) - Injured Reserve",
-          "Alexander Romanov (D) - Injured Reserve"
+          "Ryan Pulock (D) \u2014 Out",
+          "Anthony Duclair (LW) \u2014 Injured Reserve",
+          "Kyle Palmieri (C) \u2014 Injured Reserve",
+          "Alexander Romanov (D) \u2014 Injured Reserve"
         ]
       },
       "pick": "Colorado Avalanche",
@@ -457,14 +562,21 @@
       "sport": "NHL",
       "date": "2026-12-17T02:00Z",
       "status": "12/16 - 9:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "ANA -278",
+        "total": "O/U 6.5",
+        "home_ml": "-278",
+        "away_ml": "+225"
+      },
       "home": {
         "name": "Anaheim Ducks",
         "record": "16-16-3",
         "win_prob": 90.7,
         "injury_penalty": 8.0,
         "injuries": [
-          "Troy Terry (RW) - Out",
-          "Tim Washe (C) - Injured Reserve"
+          "Troy Terry (RW) \u2014 Out",
+          "Tim Washe (C) \u2014 Injured Reserve"
         ]
       },
       "away": {
@@ -473,12 +585,12 @@
         "win_prob": 9.3,
         "injury_penalty": 14.0,
         "injuries": [
-          "Jake DeBrusk (LW) - Injured Reserve",
-          "Zeev Buium (D) - Injured Reserve",
-          "Filip Chytil (C) - Injured Reserve",
-          "Guillaume Brisebois (D) - Injured Reserve",
-          "Mackenzie MacEachern (LW) - Injured Reserve",
-          "Thatcher Demko (G) - Injured Reserve"
+          "Jake DeBrusk (LW) \u2014 Injured Reserve",
+          "Zeev Buium (D) \u2014 Injured Reserve",
+          "Filip Chytil (C) \u2014 Injured Reserve",
+          "Guillaume Brisebois (D) \u2014 Injured Reserve",
+          "Mackenzie MacEachern (LW) \u2014 Injured Reserve",
+          "Thatcher Demko (G) \u2014 Injured Reserve"
         ]
       },
       "pick": "Anaheim Ducks",
@@ -488,14 +600,21 @@
       "sport": "NHL",
       "date": "2026-12-17T03:00Z",
       "status": "12/16 - 10:00 PM EST",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "VGK -238",
+        "total": "O/U 6.5",
+        "home_ml": "-238",
+        "away_ml": "+195"
+      },
       "home": {
         "name": "Vegas Golden Knights",
         "record": "19-8-7",
         "win_prob": 84.5,
         "injury_penalty": 5.5,
         "injuries": [
-          "Victor Olofsson (LW) - Day-To-Day",
-          "Brett Howden (C) - Injured Reserve"
+          "Victor Olofsson (LW) \u2014 Day-To-Day",
+          "Brett Howden (C) \u2014 Injured Reserve"
         ]
       },
       "away": {
@@ -504,8 +623,8 @@
         "win_prob": 15.5,
         "injury_penalty": 8.0,
         "injuries": [
-          "Igor Chernyshov (LW) - Injured Reserve",
-          "Quentin Musty (LW) - Injured Reserve"
+          "Igor Chernyshov (LW) \u2014 Injured Reserve",
+          "Quentin Musty (LW) \u2014 Injured Reserve"
         ]
       },
       "pick": "Vegas Golden Knights",

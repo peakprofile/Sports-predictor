@@ -74,6 +74,7 @@
             <div class="bar-away" style="width:${g.away.win_prob}%"></div>
             <div class="bar-home" style="width:${g.home.win_prob}%"></div>
           </div>
+          ${g.odds ? `<div class="meta"><span>${g.odds.spread} · ${g.odds.total}</span><span>ML ${g.odds.away_ml} / ${g.odds.home_ml}</span></div>` : ''}
           <div class="pick">
             <span>Pick: <strong>${g.pick}</strong></span>
             <span class="badge">${g.confidence}% conf.</span>
