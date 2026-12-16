@@ -61,41 +61,50 @@
     <button onclick="setView('ALL', this)">All Games</button>
   </div>
 
-  <div id="best-plays"></div>
-  <div id="games" style="display:none"></div>
+  <div id="games"></div>
 
   <script>
     let allGames = [];
+    let bestPlays = [];
+
     async function load() {
       const res = await fetch('data/predictions.json?t=' + Date.now());
       const data = await res.json();
       document.getElementById('updated').textContent = 'Updated: ' + data.updated_at;
       allGames = data.games || [];
-      renderBestPlays(data.best_plays || []);
-      render(allGames);
+      bestPlays = data.best_plays || [];
+      renderBestPlays(bestPlays);
     }
-    function renderBestPlays(plays) {
-      const el = document.getElementById('best-plays');
-      if (!plays.length) { el.innerHTML = ''; return; }
-      el.innerHTML = '<h1 style="font-size:1.05rem;margin:4px 0 12px">Best Plays</h1>' + plays.map(p => `
-        <div class="play-card ${p.is_top ? 'top-play' : ''}">
-          <div class="play-top"><span class="market-tag ${p.is_top ? 'top' : ''}">${p.sport} · ${p.market}</span><span>${p.status}</span></div>
-          <div class="play-pick">${p.pick}</div>
-          <div class="play-matchup">${p.matchup}</div>
-          <div class="play-footer"><span>${p.reason}</span><span class="edge-badge ${p.is_top ? 'positive' : ''}">${p.edge_label}</span></div>
-        </div>`).join('');
-    }
+
     function setView(view, btn) {
       document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      document.getElementById('best-plays').style.display = view === 'BEST' ? '' : 'none';
-      document.getElementById('games').style.display = view === 'ALL' ? '' : 'none';
+      if (view === 'BEST') renderBestPlays(bestPlays);
+      else renderGames(allGames);
     }
-    function filterSport(sport, btn) {
-      document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      render(sport === 'ALL' ? allGames : allGames.filter(g => g.sport === sport));
+
+    function renderBestPlays(plays) {
+      const el = document.getElementById('games');
+      if (!plays.length) {
+        el.innerHTML = '<div class="card">No strong edges on the board right now. Check back after the next update.</div>';
+        return;
+      }
+      el.innerHTML = plays.map(p => `
+        <div class="play-card ${p.is_top ? 'top-play' : ''}">
+          <div class="play-top">
+            <span><span class="market-tag ${p.is_top ? 'top' : ''}">${p.sport} · ${p.market}</span></span>
+            <span>${p.status}</span>
+          </div>
+          <div class="play-pick">${p.pick}</div>
+          <div class="play-matchup">${p.matchup}</div>
+          <div class="play-footer">
+            <span>${p.reason}</span>
+            <span class="edge-badge ${p.is_top ? 'positive' : ''}">${p.edge_label}</span>
+          </div>
+        </div>
+      `).join('');
     }
+
     function renderInjuries(team) {
       if (!team.injuries || !team.injuries.length) {
         return `<span class="inj-team">${team.name} (0% pen.)</span><div>No reported injuries</div>`;
@@ -103,30 +112,16 @@
       return `<span class="inj-team">${team.name} (-${team.injury_penalty}% pen.)</span>
         <ul class="inj-list">${team.injuries.map(i => `<li>${i}</li>`).join('')}</ul>`;
     }
-    function render(games) {
+
+    function renderGames(games) {
       const el = document.getElementById('games');
       if (!games.length) { el.innerHTML = '<div class="card">No games scheduled.</div>'; return; }
       el.innerHTML = games.map(g => {
         const odds = g.odds || { spread: 'N/A', total: 'N/A', home_ml: 'N/A', away_ml: 'N/A' };
-        const edge = g.edge || { team: null, edge_pct: null, implied_pct: null, is_value: false };
         const proj = g.projections || {};
-        const projHtml = proj.proj_total
-          ? `<div class="odds-row" style="margin-top:8px; margin-bottom:0;">
-               <span>Spread Pick: <strong>${proj.spread_pick || 'Pass'}</strong></span>
-               <span>Total Pick: <strong>${proj.total_pick || 'Pass'}</strong> <span style="opacity:.7">(${proj.proj_total})</span></span>
-             </div>`
-          : '';
         const totalInj = (g.away.injuries?.length || 0) + (g.home.injuries?.length || 0);
-
-        const edgeHtml = edge.edge_pct !== null
-          ? `<div class="edge-row">
-               <span>Best Edge: <strong>${edge.team}</strong> (Implied ${edge.implied_pct}%)</span>
-               <span class="edge-badge ${edge.is_value ? 'positive' : ''}">${edge.edge_pct > 0 ? '+' : ''}${edge.edge_pct}%${edge.is_value ? ' VALUE' : ''}</span>
-             </div>`
-          : '';
-
         return `
-        <div class="card ${edge.is_value ? 'value-card' : ''}">
+        <div class="card">
           <div class="meta"><span>${g.sport}</span><span>${g.status}</span></div>
           <div class="matchup">
             <span>${g.away.name} <span class="rec">(${g.away.record})</span></span>
@@ -136,33 +131,18 @@
             <span>${g.home.name} <span class="rec">(${g.home.record})</span></span>
             <span class="right-stats"><span class="ml">${odds.home_ml}</span><span>${g.home.win_prob}%</span></span>
           </div>
-          <div class="bar">
-            <div class="bar-away" style="width:${g.away.win_prob}%"></div>
-            <div class="bar-home" style="width:${g.home.win_prob}%"></div>
-          </div>
           <div class="odds-row">
-            <span>Spread: <strong>${odds.spread}</strong></span>
-            <span>Total: <strong>${odds.total}</strong></span>
+            <span>Spread: <strong>${proj.spread_pick || odds.spread}</strong></span>
+            <span>Total: <strong>${proj.total_pick || odds.total}</strong></span>
           </div>
-          <div class="pick">
-            <span>Pick: <strong>${g.pick}</strong></span>
-            <span class="badge">${g.confidence}% conf.</span>
-          </div>
-          ${edgeHtml}
-          ${projHtml}
           <details>
-            <summary>
-              <span>Injuries (${totalInj})</span>
-              <span>Tap to view ▾</span>
-            </summary>
-            <div class="inj-section">
-              ${renderInjuries(g.away)}
-              ${renderInjuries(g.home)}
-            </div>
+            <summary><span>Injuries (${totalInj})</span><span>Tap to view ▾</span></summary>
+            <div class="inj-section">${renderInjuries(g.away)}${renderInjuries(g.home)}</div>
           </details>
         </div>`;
       }).join('');
     }
+
     load();
   </script>
 </body>
