@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:38 UTC",
+  "updated_at": "2026-12-17 12:41 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -308,6 +308,7 @@
         "win_prob": 55.9,
         "injury_penalty": 22.0,
         "injuries": [
+          "Kyrie Irving (G) \u2014 Day-To-Day",
           "P.J. Washington (F) \u2014 Out",
           "Tobi Lawal (F) \u2014 Out",
           "Jett Howard (G) \u2014 Out",
@@ -701,10 +702,10 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.1,
+        "proj_home": 3.0,
         "proj_away": 2.5,
-        "proj_margin": 0.6,
-        "proj_total": 5.6,
+        "proj_margin": 0.5,
+        "proj_total": 5.5,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -713,28 +714,32 @@
       "home": {
         "name": "Philadelphia Flyers",
         "record": "13-17-6",
-        "win_prob": 56.9,
-        "injury_penalty": 4.0,
+        "win_prob": 54.0,
+        "injury_penalty": 8.0,
         "injuries": [
-          "Dan Vladar (G) \u2014 Injured Reserve"
+          "Dan Vladar (G) \u2014 Injured Reserve",
+          "Nikita Grebenkin (RW) \u2014 Injured Reserve"
         ]
       },
       "away": {
         "name": "New York Rangers",
         "record": "18-15-2",
-        "win_prob": 43.1,
+        "win_prob": 46.0,
         "injury_penalty": 22.0,
         "injuries": [
           "Eeli Tolvanen (RW) \u2014 Injured Reserve",
           "Pavel Dorofeyev (RW) \u2014 Injured Reserve",
           "Gabe Perreault (RW) \u2014 Injured Reserve",
+          "Oliver Bjorkstrand (RW) \u2014 Injured Reserve",
           "Alberts Smits (D) \u2014 Injured Reserve",
+          "Joe Veleno (C) \u2014 Injured Reserve",
+          "Igor Shesterkin (G) \u2014 Injured Reserve",
           "Aidan Thompson (C) \u2014 Injured Reserve",
           "Adam Sykora (LW) \u2014 Injured Reserve"
         ]
       },
       "pick": "Philadelphia Flyers",
-      "confidence": 56.9
+      "confidence": 54.0
     },
     {
       "sport": "NHL",
@@ -755,9 +760,9 @@
       },
       "projections": {
         "proj_home": 2.9,
-        "proj_away": 2.8,
-        "proj_margin": 0.1,
-        "proj_total": 5.7,
+        "proj_away": 2.7,
+        "proj_margin": 0.3,
+        "proj_total": 5.6,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -766,7 +771,7 @@
       "home": {
         "name": "Colorado Avalanche",
         "record": "21-9-4",
-        "win_prob": 55.2,
+        "win_prob": 58.1,
         "injury_penalty": 22.0,
         "injuries": [
           "Trent Miner (G) \u2014 Out",
@@ -779,16 +784,17 @@
       "away": {
         "name": "New York Islanders",
         "record": "15-12-7",
-        "win_prob": 44.8,
-        "injury_penalty": 12.0,
+        "win_prob": 41.9,
+        "injury_penalty": 16.0,
         "injuries": [
           "Ryan Pulock (D) \u2014 Out",
           "Anthony Duclair (LW) \u2014 Injured Reserve",
-          "Kyle Palmieri (C) \u2014 Injured Reserve"
+          "Kyle Palmieri (C) \u2014 Injured Reserve",
+          "Alexander Romanov (D) \u2014 Injured Reserve"
         ]
       },
       "pick": "Colorado Avalanche",
-      "confidence": 55.2
+      "confidence": 58.1
     },
     {
       "sport": "NHL",
@@ -840,7 +846,8 @@
           "Zeev Buium (D) \u2014 Injured Reserve",
           "Filip Chytil (C) \u2014 Injured Reserve",
           "Guillaume Brisebois (D) \u2014 Injured Reserve",
-          "Mackenzie MacEachern (LW) \u2014 Injured Reserve"
+          "Mackenzie MacEachern (LW) \u2014 Injured Reserve",
+          "Thatcher Demko (G) \u2014 Injured Reserve"
         ]
       },
       "pick": "Anaheim Ducks",
