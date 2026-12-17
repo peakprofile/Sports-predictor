@@ -518,6 +518,136 @@ def build_best_plays(games: list, max_plays: int = 8) -> list:
     return candidates[:max_plays]
 
 
+def calc_profit_units(odds_str: str, result: str) -> float:
+    """Calculates 1-unit flat-bet profit/loss from American odds string."""
+    if result == "PUSH":
+        return 0.0
+    if result == "LOSS":
+        return -1.0
+    try:
+        ml = float(str(odds_str).replace("+", ""))
+        if ml > 0:
+            return round(ml / 100.0, 2)
+        return round(100.0 / abs(ml), 2)
+    except Exception:
+        return 0.91  # Default to -110 payout if missing
+
+
+def grade_play(play: dict, final_scores: dict) -> str | None:
+    """
+    final_scores maps normalized matchup key -> (away_name, home_name, away_score, home_score).
+    Returns 'WIN', 'LOSS', 'PUSH', or None if the game isn't final yet.
+    """
+    matchup_key = play.get("matchup", "").lower()
+    if matchup_key not in final_scores:
+        return None
+
+    away_name, home_name, away_score, home_score = final_scores[matchup_key]
+    market = play.get("market")
+    pick_text = play.get("pick", "")
+
+    if market == "ML":
+        picked_home = home_name.lower() in pick_text.lower()
+        picked_away = away_name.lower() in pick_text.lower()
+        if not picked_home and not picked_away:
+            return None
+        if home_score == away_score:
+            return "PUSH"
+        won = (picked_home and home_score > away_score) or (picked_away and away_score > home_score)
+        return "WIN" if won else "LOSS"
+
+    if market == "SPREAD":
+        m = re.search(r"([+-]\d+(?:\.\d+)?)", pick_text.split("(")[0])
+        if not m:
+            return None
+        spread = float(m.group(1))
+        picked_home = home_name.lower() in pick_text.lower()
+        diff = (home_score - away_score) + spread if picked_home else (away_score - home_score) + spread
+        if diff > 0:
+            return "WIN"
+        elif diff < 0:
+            return "LOSS"
+        return "PUSH"
+
+    if market == "TOTAL":
+        m = re.search(r"(OVER|UNDER)\s+(\d+(?:\.\d+)?)", pick_text, re.IGNORECASE)
+        if not m:
+            return None
+        side = m.group(1).upper()
+        line = float(m.group(2))
+        total_pts = home_score + away_score
+        if total_pts == line:
+            return "PUSH"
+        if side == "OVER":
+            return "WIN" if total_pts > line else "LOSS"
+        return "WIN" if total_pts < line else "LOSS"
+
+    return None
+
+
+def update_history_and_pnl(today_str: str, locked_plays: list, final_scores: dict) -> dict:
+    """Loads history.json, records today's locked plays, grades finals, and computes P&L."""
+    history = []
+    if os.path.exists(HISTORY_PATH):
+        try:
+            with open(HISTORY_PATH, "r") as f:
+                history = json.load(f)
+        except Exception:
+            history = []
+
+    existing_ids = {h["id"] for h in history}
+
+    # 1. Add today's locked plays if not already in the ledger
+    for p in locked_plays:
+        play_id = f"{today_str}|{p['sport']}|{p['market']}|{p['matchup']}"
+        if play_id not in existing_ids:
+            m = re.search(r"\(([-+]\d+)\)", p.get("pick", ""))
+            odds_str = m.group(1) if m else "-110"
+            history.append({
+                "id": play_id,
+                "date": today_str,
+                "sport": p["sport"],
+                "market": p["market"],
+                "matchup": p["matchup"],
+                "pick": p["pick"],
+                "odds": odds_str,
+                "status": "PENDING",
+                "profit_units": 0.0,
+            })
+
+    # 2. Grade any pending plays that now have a final score
+    for entry in history:
+        if entry["status"] == "PENDING":
+            result = grade_play(entry, final_scores)
+            if result:
+                entry["status"] = result
+                entry["profit_units"] = calc_profit_units(entry["odds"], result)
+
+    with open(HISTORY_PATH, "w") as f:
+        json.dump(history, f, indent=2)
+
+    # 3. Compute summary stats
+    graded = [h for h in history if h["status"] in ("WIN", "LOSS", "PUSH")]
+    wins = sum(1 for h in graded if h["status"] == "WIN")
+    losses = sum(1 for h in graded if h["status"] == "LOSS")
+    pushes = sum(1 for h in graded if h["status"] == "PUSH")
+    units = round(sum(h["profit_units"] for h in graded), 2)
+    risked = wins + losses
+    win_pct = round((wins / risked) * 100, 1) if risked > 0 else 0.0
+    roi_pct = round((units / len(graded)) * 100, 1) if graded else 0.0
+
+    return {
+        "wins": wins,
+        "losses": losses,
+        "pushes": pushes,
+        "pending": sum(1 for h in history if h["status"] == "PENDING"),
+        "win_pct": win_pct,
+        "units": units,
+        "roi_pct": roi_pct,
+        "recent": list(reversed(history[-40:])),  # Latest 40 plays newest-first
+    }
+
+
 def build_predictions() -> dict:
     output = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
