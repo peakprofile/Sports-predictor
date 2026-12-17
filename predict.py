@@ -656,6 +656,23 @@ def build_predictions() -> dict:
 
     final_scores = {}
 
+    # Odds API credits are only spent on the run that locks the official
+    # card (first run at/after 9am Toronto with no lock yet for today).
+    # Every other run uses ESPN odds for display and grading, so a free
+    # 500-credit pool lasts the month instead of about a week.
+    now_toronto = datetime.now(ZoneInfo("America/Toronto"))
+    today_str = now_toronto.strftime("%Y-%m-%d")
+    lock_time_reached = now_toronto.hour >= 9
+    already_locked = False
+    if os.path.exists(LOCKED_PLAYS_PATH):
+        try:
+            with open(LOCKED_PLAYS_PATH, "r") as f:
+                saved = json.load(f)
+            already_locked = saved.get("date") == today_str and bool(saved.get("plays"))
+        except Exception:
+            already_locked = False
+    use_odds_api = lock_time_reached and not already_locked
+
     for sport, cfg in LEAGUES.items():
         try:
             scoreboard = fetch_json(cfg["scoreboard"])
@@ -663,7 +680,7 @@ def build_predictions() -> dict:
             print(f"Error fetching {sport} scoreboard: {e}")
             continue
 
-        live_odds = fetch_the_odds_api(sport)
+        live_odds = fetch_the_odds_api(sport) if use_odds_api else {}
         star_multipliers = fetch_star_multipliers(cfg)
         injuries_by_team = fetch_league_injuries(cfg["injuries"], star_multipliers)
         print(f"{sport}: loaded injuries for {len(injuries_by_team)} teams")
@@ -742,9 +759,6 @@ def build_predictions() -> dict:
                 "confidence": confidence,
             })
 
-    now_toronto = datetime.now(ZoneInfo("America/Toronto"))
-    today_str = now_toronto.strftime("%Y-%m-%d")
-    lock_time_reached = now_toronto.hour >= 9  # Official card locks at the 9am Toronto drop
     locked_data = None
 
     if os.path.exists(LOCKED_PLAYS_PATH):
