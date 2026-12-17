@@ -8,6 +8,7 @@ import urllib.request
 
 os.makedirs("data", exist_ok=True)
 LOCKED_PLAYS_PATH = "data/locked_plays.json"
+HISTORY_PATH = "data/history.json"
 
 LEAGUES = {
     "NBA": {
