@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 16:36 UTC",
+  "updated_at": "2026-12-17 18:35 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,43 +7,44 @@
       "status": "12/17 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Portland Trail Blazers -2.5",
+        "provider": "DraftKings",
+        "spread": "POR -2.5",
         "total": "O/U 227.5",
-        "home_ml": "+112",
-        "away_ml": "-132",
+        "home_ml": "+119",
+        "away_ml": "-141",
         "home_spread": 2.5,
-        "spread_odds": "-114",
-        "total_odds": "-108",
-        "home_spread_odds": "-114",
-        "away_spread_odds": "-106",
-        "over_odds": "-108",
-        "under_odds": "-112"
+        "spread_odds": "-111",
+        "total_odds": "-112",
+        "home_spread_odds": "-111",
+        "away_spread_odds": "-109",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Portland Trail Blazers",
-        "edge_pct": -1.2,
-        "implied_pct": 56.9,
+        "edge_pct": 1.8,
+        "implied_pct": 58.5,
         "is_value": false
       },
       "projections": {
-        "proj_home": 110.0,
+        "proj_home": 108.2,
         "proj_away": 108.7,
-        "proj_margin": 1.3,
-        "proj_total": 218.8,
+        "proj_margin": -0.6,
+        "proj_total": 216.9,
         "spread_pick": "Indiana Pacers +2.5",
-        "spread_edge": 3.8,
+        "spread_edge": 1.9,
         "total_pick": "UNDER 227.5",
-        "total_edge": -8.7
+        "total_edge": -10.6
       },
       "home": {
         "name": "Indiana Pacers",
         "record": "11-15",
-        "win_prob": 44.3,
-        "injury_penalty": 15.8,
+        "win_prob": 39.7,
+        "injury_penalty": 22.0,
         "injuries": [
-          "Tyrese Haliburton (G) \u2014 Day-To-Day",
           "Johnny Furphy (G) \u2014 Out",
+          "Tyrese Haliburton (G) \u2014 Out",
+          "T.J. McConnell (G) \u2014 Day-To-Day",
           "Quenton Jackson (G) \u2014 Out",
           "Ben Sheppard (G) \u2014 Out"
         ]
@@ -51,7 +52,7 @@
       "away": {
         "name": "Portland Trail Blazers",
         "record": "15-11",
-        "win_prob": 55.7,
+        "win_prob": 60.3,
         "injury_penalty": 20.0,
         "injuries": [
           "Yang Hansen (C) \u2014 Out",
@@ -62,7 +63,7 @@
         ]
       },
       "pick": "Portland Trail Blazers",
-      "confidence": 55.7
+      "confidence": 60.3
     },
     {
       "sport": "NBA",
@@ -70,43 +71,44 @@
       "status": "12/17 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Philadelphia 76ers -8.5",
-        "total": "O/U 225.5",
-        "home_ml": "-340",
-        "away_ml": "+275",
+        "provider": "DraftKings",
+        "spread": "PHI -8.5",
+        "total": "O/U 224.5",
+        "home_ml": "-336",
+        "away_ml": "+270",
         "home_spread": -8.5,
-        "spread_odds": "-105",
-        "total_odds": "-115",
-        "home_spread_odds": "-105",
-        "away_spread_odds": "-115",
-        "over_odds": "-115",
-        "under_odds": "-105"
+        "spread_odds": "-116",
+        "total_odds": "-114",
+        "home_spread_odds": "-116",
+        "away_spread_odds": "-104",
+        "over_odds": "-114",
+        "under_odds": "-106"
       },
       "edge": {
         "team": "Dallas Mavericks",
-        "edge_pct": 10.7,
-        "implied_pct": 26.7,
+        "edge_pct": 10.4,
+        "implied_pct": 27.0,
         "is_value": true
       },
       "projections": {
-        "proj_home": 114.6,
-        "proj_away": 108.9,
+        "proj_home": 114.2,
+        "proj_away": 108.5,
         "proj_margin": 5.7,
-        "proj_total": 223.6,
+        "proj_total": 222.7,
         "spread_pick": "Dallas Mavericks +8.5",
         "spread_edge": -2.8,
-        "total_pick": "UNDER 225.5",
-        "total_edge": -1.9
+        "total_pick": "UNDER 224.5",
+        "total_edge": -1.8
       },
       "home": {
         "name": "Philadelphia 76ers",
         "record": "18-9",
         "win_prob": 62.6,
-        "injury_penalty": 13.5,
+        "injury_penalty": 15.0,
         "injuries": [
-          "Jaylen Brown (G) \u2014 Out",
           "Labaron Philon Jr. (G) \u2014 Day-To-Day",
+          "Jabari Walker (F) \u2014 Day-To-Day",
+          "Jaylen Brown (G) \u2014 Out",
           "Dean Wade (F) \u2014 Out",
           "Ariel Hukporti (C) \u2014 Out"
         ]
@@ -115,11 +117,11 @@
         "name": "Dallas Mavericks",
         "record": "15-10",
         "win_prob": 37.4,
-        "injury_penalty": 20.5,
+        "injury_penalty": 22.0,
         "injuries": [
-          "Jett Howard (G) \u2014 Day-To-Day",
+          "Jett Howard (G) \u2014 Out",
+          "Kyrie Irving (G) \u2014 Out",
           "Tobi Lawal (F) \u2014 Day-To-Day",
-          "Kyrie Irving (G) \u2014 Day-To-Day",
           "P.J. Washington (F) \u2014 Out",
           "Sergio de Larrea (F) \u2014 Out",
           "Dereck Lively II (C) \u2014 Out",
@@ -135,23 +137,23 @@
       "status": "12/17 - 9:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Denver Nuggets -4.5",
-        "total": "O/U 233.5",
-        "home_ml": "-184",
-        "away_ml": "+154",
+        "provider": "DraftKings",
+        "spread": "DEN -4.5",
+        "total": "O/U 234.5",
+        "home_ml": "-178",
+        "away_ml": "+149",
         "home_spread": -4.5,
-        "spread_odds": "-110",
-        "total_odds": "-105",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "spread_odds": "-108",
+        "total_odds": "-110",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Atlanta Hawks",
-        "edge_pct": 0.8,
-        "implied_pct": 39.4,
+        "edge_pct": -0.0,
+        "implied_pct": 40.2,
         "is_value": false
       },
       "projections": {
@@ -161,8 +163,8 @@
         "proj_total": 223.9,
         "spread_pick": "Denver Nuggets -4.5",
         "spread_edge": 1.2,
-        "total_pick": "UNDER 233.5",
-        "total_edge": -9.6
+        "total_pick": "UNDER 234.5",
+        "total_edge": -10.6
       },
       "home": {
         "name": "Denver Nuggets",
@@ -199,7 +201,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Boston Bruins -1.5",
+        "spread": "BOS -135",
         "total": "O/U 6.5",
         "home_ml": "-135",
         "away_ml": "+114",
@@ -260,39 +262,39 @@
       "status": "12/17 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "BetRivers",
-        "spread": "Tampa Bay Lightning -1.5",
+        "provider": "DraftKings",
+        "spread": "TB -238",
         "total": "O/U 6.5",
-        "home_ml": "-250",
-        "away_ml": "+205",
+        "home_ml": "-238",
+        "away_ml": "+195",
         "home_spread": -1.5,
-        "spread_odds": "+102",
-        "total_odds": "-109",
-        "home_spread_odds": "+102",
-        "away_spread_odds": "-127",
-        "over_odds": "-109",
-        "under_odds": "-114"
+        "spread_odds": "+105",
+        "total_odds": "-110",
+        "home_spread_odds": "+105",
+        "away_spread_odds": "-125",
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Calgary Flames",
         "edge_pct": 11.0,
-        "implied_pct": 32.8,
+        "implied_pct": 33.9,
         "is_value": true
       },
       "projections": {
         "proj_home": 2.8,
-        "proj_away": 2.7,
+        "proj_away": 2.8,
         "proj_margin": 0.1,
-        "proj_total": 5.5,
+        "proj_total": 5.6,
         "spread_pick": "Calgary Flames +1.5",
         "spread_edge": -1.4,
         "total_pick": "UNDER 6.5",
-        "total_edge": -1.0
+        "total_edge": -0.9
       },
       "home": {
         "name": "Tampa Bay Lightning",
         "record": "18-11-4",
-        "win_prob": 56.2,
+        "win_prob": 55.1,
         "injury_penalty": 22.0,
         "injuries": [
           "Nikita Kucherov (RW) \u2014 Day-To-Day",
@@ -306,16 +308,15 @@
       "away": {
         "name": "Calgary Flames",
         "record": "14-18-3",
-        "win_prob": 43.8,
-        "injury_penalty": 9.5,
+        "win_prob": 44.9,
+        "injury_penalty": 8.0,
         "injuries": [
-          "Jonathan Huberdeau (LW) \u2014 Day-To-Day",
           "Brennan Othmann (LW) \u2014 Injured Reserve",
           "Kevin Bahl (D) \u2014 Injured Reserve"
         ]
       },
       "pick": "Tampa Bay Lightning",
-      "confidence": 56.2
+      "confidence": 55.1
     },
     {
       "sport": "NHL",
@@ -324,7 +325,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Pittsburgh Penguins -1.5",
+        "spread": "PIT -122",
         "total": "O/U 6.5",
         "home_ml": "-122",
         "away_ml": "+102",
@@ -383,7 +384,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Washington Capitals -1.5",
+        "spread": "WSH -198",
         "total": "O/U 6.5",
         "home_ml": "-198",
         "away_ml": "+164",
@@ -417,8 +418,8 @@
         "win_prob": 69.1,
         "injury_penalty": 8.0,
         "injuries": [
-          "Jakob Chychrun (D) \u2014 Injured Reserve",
-          "Jordan Kyrou (RW) \u2014 Injured Reserve"
+          "Boone Jenner (C) \u2014 Out",
+          "Jakob Chychrun (D) \u2014 Injured Reserve"
         ]
       },
       "away": {
@@ -443,7 +444,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Columbus Blue Jackets -1.5",
+        "spread": "CBJ -192",
         "total": "O/U 6.5",
         "home_ml": "-192",
         "away_ml": "+160",
@@ -499,7 +500,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "New Jersey Devils -1.5",
+        "spread": "NJ -230",
         "total": "O/U 6.5",
         "home_ml": "-230",
         "away_ml": "+190",
@@ -563,42 +564,42 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Edmonton Oilers -1.5",
+        "spread": "EDM -115",
         "total": "O/U 5.5",
-        "home_ml": "-110",
-        "away_ml": "-110",
+        "home_ml": "-115",
+        "away_ml": "-105",
         "home_spread": -1.5,
-        "spread_odds": "+235",
-        "total_odds": "-112",
-        "home_spread_odds": "+235",
-        "away_spread_odds": "-290",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "spread_odds": "+225",
+        "total_odds": "-118",
+        "home_spread_odds": "+225",
+        "away_spread_odds": "-278",
+        "over_odds": "-118",
+        "under_odds": "-102"
       },
       "edge": {
         "team": "Edmonton Oilers",
-        "edge_pct": 4.6,
-        "implied_pct": 52.4,
+        "edge_pct": 1.6,
+        "implied_pct": 53.5,
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.1,
+        "proj_home": 3.0,
         "proj_away": 2.8,
-        "proj_margin": 0.3,
-        "proj_total": 5.9,
+        "proj_margin": 0.2,
+        "proj_total": 5.8,
         "spread_pick": "Dallas Stars +1.5",
-        "spread_edge": -1.2,
+        "spread_edge": -1.3,
         "total_pick": "OVER 5.5",
-        "total_edge": 0.4
+        "total_edge": 0.3
       },
       "home": {
         "name": "Edmonton Oilers",
         "record": "24-8-4",
-        "win_prob": 57.0,
-        "injury_penalty": 17.5,
+        "win_prob": 55.1,
+        "injury_penalty": 20.0,
         "injuries": [
+          "Trent Frederic (C) \u2014 Out",
           "Frederik Andersen (G) \u2014 Injured Reserve",
-          "Trent Frederic (C) \u2014 Day-To-Day",
           "Mattias Janmark (C) \u2014 Injured Reserve",
           "Zach Hyman (LW) \u2014 Injured Reserve",
           "Filip Hallander (C) \u2014 Injured Reserve"
@@ -607,7 +608,7 @@
       "away": {
         "name": "Dallas Stars",
         "record": "20-10-2",
-        "win_prob": 43.0,
+        "win_prob": 44.9,
         "injury_penalty": 16.0,
         "injuries": [
           "Tyler Myers (D) \u2014 Out",
@@ -617,7 +618,7 @@
         ]
       },
       "pick": "Edmonton Oilers",
-      "confidence": 57.0
+      "confidence": 55.1
     },
     {
       "sport": "NHL",
@@ -626,17 +627,17 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Carolina Hurricanes -1.5",
+        "spread": "CAR -198",
         "total": "O/U 6.5",
         "home_ml": "+164",
         "away_ml": "-198",
         "home_spread": 1.5,
         "spread_odds": "-142",
-        "total_odds": "-102",
+        "total_odds": "-108",
         "home_spread_odds": "-142",
         "away_spread_odds": "+120",
-        "over_odds": "-102",
-        "under_odds": "-118"
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "Carolina Hurricanes",
