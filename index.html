@@ -70,7 +70,8 @@
     async function load() {
       const res = await fetch('data/predictions.json?t=' + Date.now());
       const data = await res.json();
-      document.getElementById('updated').textContent = 'Updated: ' + data.updated_at;
+      const lockText = data.best_plays_locked_at ? ` · Locked: ${data.best_plays_locked_at}` : '';
+      document.getElementById('updated').textContent = 'Updated: ' + data.updated_at + lockText;
       allGames = data.games || [];
       bestPlays = data.best_plays || [];
       renderBestPlays(bestPlays);
