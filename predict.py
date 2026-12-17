@@ -654,6 +654,8 @@ def build_predictions() -> dict:
         "games": [],
     }
 
+    final_scores = {}
+
     for sport, cfg in LEAGUES.items():
         try:
             scoreboard = fetch_json(cfg["scoreboard"])
