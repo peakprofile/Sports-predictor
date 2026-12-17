@@ -48,6 +48,17 @@
     .play-pick { font-size: 1.05rem; font-weight: 700; margin: 4px 0; color: var(--text); }
     .play-matchup { font-size: 0.8rem; color: var(--muted); margin-bottom: 8px; }
     .play-footer { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; padding-top: 8px; border-top: 1px solid var(--border); color: var(--muted); }
+    .pnl-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+    .pnl-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 8px; text-align: center; }
+    .pnl-val { font-size: 1.15rem; font-weight: 700; color: var(--text); }
+    .pnl-val.pos { color: var(--green); }
+    .pnl-val.neg { color: #f87171; }
+    .pnl-lbl { font-size: 0.68rem; color: var(--muted); margin-top: 3px; text-transform: uppercase; }
+    .res-tag { font-weight: 700; font-size: 0.72rem; padding: 2px 7px; border-radius: 6px; }
+    .res-WIN { background: rgba(34,197,94,0.18); color: var(--green); }
+    .res-LOSS { background: rgba(248,113,113,0.18); color: #f87171; }
+    .res-PUSH { background: rgba(148,163,184,0.2); color: var(--muted); }
+    .res-PENDING { background: rgba(56,189,248,0.15); color: var(--accent); }
   </style>
 </head>
 <body>
