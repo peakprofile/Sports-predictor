@@ -742,7 +742,9 @@ def build_predictions() -> dict:
                 "confidence": confidence,
             })
 
-    today_str = datetime.now(ZoneInfo("America/Toronto")).strftime("%Y-%m-%d")
+    now_toronto = datetime.now(ZoneInfo("America/Toronto"))
+    today_str = now_toronto.strftime("%Y-%m-%d")
+    lock_time_reached = now_toronto.hour >= 9  # Official card locks at the 9am Toronto drop
     locked_data = None
 
     if os.path.exists(LOCKED_PLAYS_PATH):
@@ -759,12 +761,13 @@ def build_predictions() -> dict:
         output["best_plays"] = locked_data["plays"]
         output["best_plays_locked_at"] = locked_data.get("locked_at")
     else:
-        # First run of the day: generate and lock today's best plays
+        # Generate today's best plays; lock them only from the 9am Toronto drop.
+        # Earlier runs show fresh plays for display without locking or recording them.
         fresh_plays = build_best_plays(output["games"], max_plays=8)
         locked_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
         output["best_plays"] = fresh_plays
-        output["best_plays_locked_at"] = locked_at
-        if fresh_plays:
+        output["best_plays_locked_at"] = locked_at if lock_time_reached else None
+        if fresh_plays and lock_time_reached:
             with open(LOCKED_PLAYS_PATH, "w") as f:
                 json.dump(
                     {"date": today_str, "locked_at": locked_at, "plays": fresh_plays},
@@ -777,7 +780,9 @@ def build_predictions() -> dict:
         with open(LOCKED_PLAYS_PATH, "w") as f:
             json.dump({"date": today_str, "locked_at": None, "plays": []}, f, indent=2)
 
-    output["pnl"] = update_history_and_pnl(today_str, output["best_plays"], final_scores)
+    # Only locked plays enter the history ledger; pre-9am display plays do not.
+    recorded_plays = output["best_plays"] if (locked_data or lock_time_reached) else []
+    output["pnl"] = update_history_and_pnl(today_str, recorded_plays, final_scores)
 
     with open("data/predictions.json", "w") as f:
         json.dump(output, f, indent=2)
