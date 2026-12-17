@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 04:39 UTC",
+  "updated_at": "2026-12-17 06:48 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -633,41 +633,34 @@
     {
       "sport": "NBA",
       "date": "2026-12-17T02:47Z",
-      "status": "11:35 - 4th",
+      "status": "Final",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Los Angeles Lakers -1.5",
-        "total": "O/U 242.5",
-        "home_ml": "+104",
-        "away_ml": "-132",
-        "home_spread": 1.5,
-        "spread_odds": "-102",
-        "total_odds": "-120",
-        "home_spread_odds": "-102",
-        "away_spread_odds": "-130",
-        "over_odds": "-120",
-        "under_odds": "-110"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Los Angeles Lakers",
-        "edge_pct": 2.3,
-        "implied_pct": 56.9,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
-        "proj_home": 113.3,
-        "proj_away": 115.3,
-        "proj_margin": -2.0,
-        "proj_total": 228.5,
-        "spread_pick": "Los Angeles Lakers -1.5",
-        "spread_edge": -0.5,
-        "total_pick": "UNDER 242.5",
-        "total_edge": -14.0
+        "proj_home": 112.8,
+        "proj_away": 115.4,
+        "proj_margin": -2.6,
+        "proj_total": 228.2,
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Minnesota Timberwolves",
-        "record": "20-7",
-        "win_prob": 40.8,
+        "record": "20-8",
+        "win_prob": 38.2,
         "injury_penalty": 22.0,
         "injuries": [
           "Bones Hyland (G) \u2014 Out",
@@ -679,8 +672,8 @@
       },
       "away": {
         "name": "Los Angeles Lakers",
-        "record": "19-6",
-        "win_prob": 59.2,
+        "record": "20-6",
+        "win_prob": 61.8,
         "injury_penalty": 8.0,
         "injuries": [
           "Cameron Carr (G) \u2014 Out",
@@ -688,7 +681,7 @@
         ]
       },
       "pick": "Los Angeles Lakers",
-      "confidence": 59.2
+      "confidence": 61.8
     },
     {
       "sport": "NHL",
@@ -708,10 +701,10 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.1,
+        "proj_home": 3.0,
         "proj_away": 2.5,
-        "proj_margin": 0.6,
-        "proj_total": 5.6,
+        "proj_margin": 0.5,
+        "proj_total": 5.5,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -720,67 +713,64 @@
       "home": {
         "name": "Philadelphia Flyers",
         "record": "13-17-6",
-        "win_prob": 56.9,
-        "injury_penalty": 4.0,
+        "win_prob": 54.0,
+        "injury_penalty": 8.0,
         "injuries": [
-          "Dan Vladar (G) \u2014 Injured Reserve"
+          "Dan Vladar (G) \u2014 Injured Reserve",
+          "Nikita Grebenkin (RW) \u2014 Injured Reserve"
         ]
       },
       "away": {
         "name": "New York Rangers",
         "record": "18-15-2",
-        "win_prob": 43.1,
+        "win_prob": 46.0,
         "injury_penalty": 22.0,
         "injuries": [
           "Eeli Tolvanen (RW) \u2014 Injured Reserve",
           "Pavel Dorofeyev (RW) \u2014 Injured Reserve",
           "Gabe Perreault (RW) \u2014 Injured Reserve",
+          "Oliver Bjorkstrand (RW) \u2014 Injured Reserve",
           "Alberts Smits (D) \u2014 Injured Reserve",
+          "Joe Veleno (C) \u2014 Injured Reserve",
+          "Igor Shesterkin (G) \u2014 Injured Reserve",
           "Aidan Thompson (C) \u2014 Injured Reserve",
           "Adam Sykora (LW) \u2014 Injured Reserve"
         ]
       },
       "pick": "Philadelphia Flyers",
-      "confidence": 56.9
+      "confidence": 54.0
     },
     {
       "sport": "NHL",
       "date": "2026-12-17T02:00Z",
-      "status": "2:49 - 3rd",
+      "status": "Final",
       "odds": {
-        "provider": "BetMGM",
-        "spread": "Colorado Avalanche -1.5",
-        "total": "O/U 7.5",
-        "home_ml": "-1000",
-        "away_ml": "+600",
-        "home_spread": -1.5,
-        "spread_odds": "+185",
-        "total_odds": "-190",
-        "home_spread_odds": "+185",
-        "away_spread_odds": "-250",
-        "over_odds": "-190",
-        "under_odds": "+140"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "New York Islanders",
-        "edge_pct": 32.9,
-        "implied_pct": 14.3,
-        "is_value": true
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
+        "is_value": false
       },
       "projections": {
         "proj_home": 2.9,
-        "proj_away": 2.8,
-        "proj_margin": 0.1,
-        "proj_total": 5.7,
-        "spread_pick": "New York Islanders +1.5",
-        "spread_edge": -1.4,
-        "total_pick": "UNDER 7.5",
-        "total_edge": -1.8
+        "proj_away": 2.7,
+        "proj_margin": 0.3,
+        "proj_total": 5.6,
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Colorado Avalanche",
-        "record": "20-9-4",
-        "win_prob": 52.8,
+        "record": "21-9-4",
+        "win_prob": 58.1,
         "injury_penalty": 22.0,
         "injuries": [
           "Trent Miner (G) \u2014 Out",
@@ -792,102 +782,91 @@
       },
       "away": {
         "name": "New York Islanders",
-        "record": "15-11-7",
-        "win_prob": 47.2,
-        "injury_penalty": 12.0,
+        "record": "15-12-7",
+        "win_prob": 41.9,
+        "injury_penalty": 16.0,
         "injuries": [
           "Ryan Pulock (D) \u2014 Out",
           "Anthony Duclair (LW) \u2014 Injured Reserve",
-          "Kyle Palmieri (C) \u2014 Injured Reserve"
+          "Kyle Palmieri (C) \u2014 Injured Reserve",
+          "Alexander Romanov (D) \u2014 Injured Reserve"
         ]
       },
       "pick": "Colorado Avalanche",
-      "confidence": 52.8
+      "confidence": 58.1
     },
     {
       "sport": "NHL",
       "date": "2026-12-17T02:00Z",
-      "status": "3:33 - 3rd",
+      "status": "Final",
       "odds": {
-        "provider": "BetMGM",
-        "spread": "Anaheim Ducks -1.5",
-        "total": "O/U 6.5",
-        "home_ml": "-1600",
-        "away_ml": "+825",
-        "home_spread": -1.5,
-        "spread_odds": "+100",
-        "total_odds": "+135",
-        "home_spread_odds": "+100",
-        "away_spread_odds": "-135",
-        "over_odds": "+135",
-        "under_odds": "-185"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Vancouver Canucks",
-        "edge_pct": 9.3,
-        "implied_pct": 10.8,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
         "proj_home": 3.1,
         "proj_away": 2.1,
         "proj_margin": 1.0,
-        "proj_total": 5.2,
-        "spread_pick": "Vancouver Canucks +1.5",
-        "spread_edge": -0.5,
-        "total_pick": "UNDER 6.5",
-        "total_edge": -1.3
+        "proj_total": 5.1,
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Anaheim Ducks",
-        "record": "16-16-3",
-        "win_prob": 79.9,
-        "injury_penalty": 8.0,
+        "record": "17-16-3",
+        "win_prob": 80.1,
+        "injury_penalty": 9.5,
         "injuries": [
+          "Jeff Malott (LW) \u2014 Day-To-Day",
           "Troy Terry (RW) \u2014 Out",
           "Tim Washe (C) \u2014 Injured Reserve"
         ]
       },
       "away": {
         "name": "Vancouver Canucks",
-        "record": "7-27-2",
-        "win_prob": 20.1,
+        "record": "7-28-2",
+        "win_prob": 19.9,
         "injury_penalty": 22.0,
         "injuries": [
-          "Elias Pettersson (C) \u2014 Day-To-Day",
           "Tom Willander (D) \u2014 Out",
+          "Elias Pettersson (C) \u2014 Day-To-Day",
           "Jake DeBrusk (LW) \u2014 Injured Reserve",
           "Zeev Buium (D) \u2014 Injured Reserve",
           "Filip Chytil (C) \u2014 Injured Reserve",
           "Guillaume Brisebois (D) \u2014 Injured Reserve",
-          "Mackenzie MacEachern (LW) \u2014 Injured Reserve"
+          "Mackenzie MacEachern (LW) \u2014 Injured Reserve",
+          "Thatcher Demko (G) \u2014 Injured Reserve"
         ]
       },
       "pick": "Anaheim Ducks",
-      "confidence": 79.9
+      "confidence": 80.1
     },
     {
       "sport": "NHL",
       "date": "2026-12-17T03:00Z",
-      "status": "3:51 - 2nd",
+      "status": "Final/SO",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "Vegas Golden Knights -1.5",
-        "total": "O/U 7.5",
-        "home_ml": "-500",
-        "away_ml": "+340",
-        "home_spread": -1.5,
-        "spread_odds": "-145",
-        "total_odds": "-154",
-        "home_spread_odds": "-145",
-        "away_spread_odds": "+114",
-        "over_odds": "-154",
-        "under_odds": "+120"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "San Jose Sharks",
-        "edge_pct": 8.8,
-        "implied_pct": 22.7,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
@@ -895,15 +874,15 @@
         "proj_away": 2.8,
         "proj_margin": 0.5,
         "proj_total": 6.1,
-        "spread_pick": "San Jose Sharks +1.5",
-        "spread_edge": -1.0,
-        "total_pick": "UNDER 7.5",
-        "total_edge": -1.4
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Vegas Golden Knights",
-        "record": "19-8-7",
-        "win_prob": 68.4,
+        "record": "19-8-8",
+        "win_prob": 67.5,
         "injury_penalty": 8.0,
         "injuries": [
           "Victor Olofsson (LW) \u2014 Out",
@@ -912,8 +891,8 @@
       },
       "away": {
         "name": "San Jose Sharks",
-        "record": "16-18-3",
-        "win_prob": 31.6,
+        "record": "17-18-3",
+        "win_prob": 32.5,
         "injury_penalty": 8.0,
         "injuries": [
           "Igor Chernyshov (LW) \u2014 Injured Reserve",
@@ -921,108 +900,19 @@
         ]
       },
       "pick": "Vegas Golden Knights",
-      "confidence": 68.4
+      "confidence": 67.5
     }
   ],
-  "best_plays": [
-    {
-      "sport": "NHL",
-      "matchup": "New York Islanders @ Colorado Avalanche",
-      "status": "2:49 - 3rd",
-      "market": "ML",
-      "pick": "New York Islanders (+600)",
-      "edge_label": "+32.9% edge",
-      "reason": "Model 47.2% vs implied 14.3%",
-      "score": 39.48,
-      "is_top": true
-    },
-    {
-      "sport": "NBA",
-      "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
-      "status": "11:35 - 4th",
-      "market": "TOTAL",
-      "pick": "UNDER 242.5 (-110)",
-      "edge_label": "+14.0 pts vs O/U",
-      "reason": "Line: O/U 242.5 \u00b7 Proj total 228.5",
-      "score": 25.2,
-      "is_top": true
-    },
-    {
-      "sport": "NHL",
-      "matchup": "New York Islanders @ Colorado Avalanche",
-      "status": "2:49 - 3rd",
-      "market": "TOTAL",
-      "pick": "UNDER 7.5 (+140)",
-      "edge_label": "+1.8 goals vs O/U",
-      "reason": "Line: O/U 7.5 \u00b7 Proj total 5.7",
-      "score": 14.4,
-      "is_top": true
-    },
-    {
-      "sport": "NHL",
-      "matchup": "New York Islanders @ Colorado Avalanche",
-      "status": "2:49 - 3rd",
-      "market": "SPREAD",
-      "pick": "New York Islanders +1.5 (-250)",
-      "edge_label": "+1.4 goals vs line",
-      "reason": "Line: Colorado Avalanche -1.5 \u00b7 Proj margin +0.1",
-      "score": 14.0,
-      "is_top": true
-    },
-    {
-      "sport": "NHL",
-      "matchup": "San Jose Sharks @ Vegas Golden Knights",
-      "status": "3:51 - 2nd",
-      "market": "TOTAL",
-      "pick": "UNDER 7.5 (+120)",
-      "edge_label": "+1.4 goals vs O/U",
-      "reason": "Line: O/U 7.5 \u00b7 Proj total 6.1",
-      "score": 11.2,
-      "is_top": true
-    },
-    {
-      "sport": "NHL",
-      "matchup": "Vancouver Canucks @ Anaheim Ducks",
-      "status": "3:33 - 3rd",
-      "market": "ML",
-      "pick": "Vancouver Canucks (+825)",
-      "edge_label": "+9.3% edge",
-      "reason": "Model 20.1% vs implied 10.8%",
-      "score": 11.16,
-      "is_top": true
-    },
-    {
-      "sport": "NHL",
-      "matchup": "San Jose Sharks @ Vegas Golden Knights",
-      "status": "3:51 - 2nd",
-      "market": "ML",
-      "pick": "San Jose Sharks (+340)",
-      "edge_label": "+8.8% edge",
-      "reason": "Model 31.5% vs implied 22.7%",
-      "score": 10.56,
-      "is_top": true
-    },
-    {
-      "sport": "NHL",
-      "matchup": "Vancouver Canucks @ Anaheim Ducks",
-      "status": "3:33 - 3rd",
-      "market": "TOTAL",
-      "pick": "UNDER 6.5 (-185)",
-      "edge_label": "+1.3 goals vs O/U",
-      "reason": "Line: O/U 6.5 \u00b7 Proj total 5.2",
-      "score": 10.4,
-      "is_top": true
-    }
-  ],
-  "best_plays_locked_at": "2026-12-17 04:39 UTC",
+  "best_plays": [],
+  "best_plays_locked_at": null,
   "pnl": {
-    "wins": 0,
-    "losses": 0,
+    "wins": 4,
+    "losses": 4,
     "pushes": 0,
-    "pending": 8,
-    "win_pct": 0.0,
-    "units": 0,
-    "roi_pct": 0.0,
+    "pending": 0,
+    "win_pct": 50.0,
+    "units": 2.05,
+    "roi_pct": 25.6,
     "recent": [
       {
         "id": "2026-12-16|NHL|TOTAL|Vancouver Canucks @ Anaheim Ducks",
@@ -1032,8 +922,8 @@
         "matchup": "Vancouver Canucks @ Anaheim Ducks",
         "pick": "UNDER 6.5 (-185)",
         "odds": "-185",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "WIN",
+        "profit_units": 0.54
       },
       {
         "id": "2026-12-16|NHL|ML|San Jose Sharks @ Vegas Golden Knights",
@@ -1043,8 +933,8 @@
         "matchup": "San Jose Sharks @ Vegas Golden Knights",
         "pick": "San Jose Sharks (+340)",
         "odds": "+340",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "WIN",
+        "profit_units": 3.4
       },
       {
         "id": "2026-12-16|NHL|ML|Vancouver Canucks @ Anaheim Ducks",
@@ -1054,8 +944,8 @@
         "matchup": "Vancouver Canucks @ Anaheim Ducks",
         "pick": "Vancouver Canucks (+825)",
         "odds": "+825",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "LOSS",
+        "profit_units": -1.0
       },
       {
         "id": "2026-12-16|NHL|TOTAL|San Jose Sharks @ Vegas Golden Knights",
@@ -1065,8 +955,8 @@
         "matchup": "San Jose Sharks @ Vegas Golden Knights",
         "pick": "UNDER 7.5 (+120)",
         "odds": "+120",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "WIN",
+        "profit_units": 1.2
       },
       {
         "id": "2026-12-16|NHL|SPREAD|New York Islanders @ Colorado Avalanche",
@@ -1076,8 +966,8 @@
         "matchup": "New York Islanders @ Colorado Avalanche",
         "pick": "New York Islanders +1.5 (-250)",
         "odds": "-250",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "LOSS",
+        "profit_units": -1.0
       },
       {
         "id": "2026-12-16|NHL|TOTAL|New York Islanders @ Colorado Avalanche",
@@ -1087,8 +977,8 @@
         "matchup": "New York Islanders @ Colorado Avalanche",
         "pick": "UNDER 7.5 (+140)",
         "odds": "+140",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "LOSS",
+        "profit_units": -1.0
       },
       {
         "id": "2026-12-16|NBA|TOTAL|Los Angeles Lakers @ Minnesota Timberwolves",
@@ -1098,8 +988,8 @@
         "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
         "pick": "UNDER 242.5 (-110)",
         "odds": "-110",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "WIN",
+        "profit_units": 0.91
       },
       {
         "id": "2026-12-16|NHL|ML|New York Islanders @ Colorado Avalanche",
@@ -1109,8 +999,8 @@
         "matchup": "New York Islanders @ Colorado Avalanche",
         "pick": "New York Islanders (+600)",
         "odds": "+600",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "LOSS",
+        "profit_units": -1.0
       }
     ]
   }
