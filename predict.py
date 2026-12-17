@@ -772,6 +772,11 @@ def build_predictions() -> dict:
                     indent=2,
                 )
 
+    if not os.path.exists(LOCKED_PLAYS_PATH):
+        # Ensure the file exists so the workflow git add never fails on a no-plays day
+        with open(LOCKED_PLAYS_PATH, "w") as f:
+            json.dump({"date": today_str, "locked_at": None, "plays": []}, f, indent=2)
+
     output["pnl"] = update_history_and_pnl(today_str, output["best_plays"], final_scores)
 
     with open("data/predictions.json", "w") as f:
