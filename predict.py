@@ -680,6 +680,16 @@ def build_predictions() -> dict:
             home_name = home["team"]["displayName"]
             away_name = away["team"]["displayName"]
 
+            state = comp.get("status", {}).get("type", {}).get("state", "")
+            if state == "post":
+                try:
+                    h_score = float(home.get("score", 0))
+                    a_score = float(away.get("score", 0))
+                    m_key = f"{away_name} @ {home_name}".lower()
+                    final_scores[m_key] = (away_name, home_name, a_score, h_score)
+                except Exception:
+                    pass
+
             home_rec = home.get("records", [{}])[0].get("summary", "0-0") if home.get("records") else "0-0"
             away_rec = away.get("records", [{}])[0].get("summary", "0-0") if away.get("records") else "0-0"
 
