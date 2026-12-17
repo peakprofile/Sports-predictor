@@ -598,7 +598,35 @@ def build_predictions() -> dict:
                 "confidence": confidence,
             })
 
-    output["best_plays"] = build_best_plays(output["games"], max_plays=8)
+    today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    locked_data = None
+
+    if os.path.exists(LOCKED_PLAYS_PATH):
+        try:
+            with open(LOCKED_PLAYS_PATH, "r") as f:
+                saved = json.load(f)
+            if saved.get("date") == today_str and saved.get("plays"):
+                locked_data = saved
+        except Exception:
+            locked_data = None
+
+    if locked_data:
+        # Keep today's locked picks unchanged on refresh
+        output["best_plays"] = locked_data["plays"]
+        output["best_plays_locked_at"] = locked_data.get("locked_at")
+    else:
+        # First run of the day: generate and lock today's best plays
+        fresh_plays = build_best_plays(output["games"], max_plays=8)
+        locked_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+        output["best_plays"] = fresh_plays
+        output["best_plays_locked_at"] = locked_at
+        if fresh_plays:
+            with open(LOCKED_PLAYS_PATH, "w") as f:
+                json.dump(
+                    {"date": today_str, "locked_at": locked_at, "plays": fresh_plays},
+                    f,
+                    indent=2,
+                )
 
     with open("data/predictions.json", "w") as f:
         json.dump(output, f, indent=2)
