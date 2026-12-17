@@ -1,178 +1,178 @@
 [
   {
-    "id": "2026-12-16|NBA|ML|San Antonio Spurs @ Toronto Raptors",
     "date": "2026-12-16",
-    "sport": "NBA",
+    "id": "2026-12-16|NBA|ML|San Antonio Spurs @ Toronto Raptors",
     "market": "ML",
     "matchup": "San Antonio Spurs @ Toronto Raptors",
-    "pick": "San Antonio Spurs (+145)",
     "odds": "+145",
-    "status": "WIN",
-    "profit_units": 1.45
+    "pick": "San Antonio Spurs (+145)",
+    "profit_units": 1.45,
+    "sport": "NBA",
+    "status": "WIN"
   },
   {
-    "id": "2026-12-16|NBA|TOTAL|Utah Jazz @ Chicago Bulls",
     "date": "2026-12-16",
-    "sport": "NBA",
+    "id": "2026-12-16|NBA|TOTAL|Utah Jazz @ Chicago Bulls",
     "market": "TOTAL",
     "matchup": "Utah Jazz @ Chicago Bulls",
-    "pick": "UNDER 237.5 (-113)",
     "odds": "-113",
-    "status": "WIN",
-    "profit_units": 0.88
+    "pick": "UNDER 237.5 (-113)",
+    "profit_units": 0.88,
+    "sport": "NBA",
+    "status": "WIN"
   },
   {
-    "id": "2026-12-16|NBA|ML|Golden State Warriors @ Indiana Pacers",
     "date": "2026-12-16",
-    "sport": "NBA",
+    "id": "2026-12-16|NBA|ML|Golden State Warriors @ Indiana Pacers",
     "market": "ML",
     "matchup": "Golden State Warriors @ Indiana Pacers",
-    "pick": "Golden State Warriors (+205)",
     "odds": "+205",
-    "status": "LOSS",
-    "profit_units": -1.0
+    "pick": "Golden State Warriors (+205)",
+    "profit_units": -1.0,
+    "sport": "NBA",
+    "status": "LOSS"
   },
   {
-    "id": "2026-12-16|NBA|SPREAD|Sacramento Kings @ Oklahoma City Thunder",
     "date": "2026-12-16",
-    "sport": "NBA",
+    "id": "2026-12-16|NBA|SPREAD|Sacramento Kings @ Oklahoma City Thunder",
     "market": "SPREAD",
     "matchup": "Sacramento Kings @ Oklahoma City Thunder",
-    "pick": "Sacramento Kings +14.5 (-116)",
     "odds": "-116",
-    "status": "WIN",
-    "profit_units": 0.86
+    "pick": "Sacramento Kings +14.5 (-116)",
+    "profit_units": 0.86,
+    "sport": "NBA",
+    "status": "WIN"
   },
   {
-    "id": "2026-12-16|NBA|SPREAD|Dallas Mavericks @ Brooklyn Nets",
     "date": "2026-12-16",
-    "sport": "NBA",
+    "id": "2026-12-16|NBA|SPREAD|Dallas Mavericks @ Brooklyn Nets",
     "market": "SPREAD",
     "matchup": "Dallas Mavericks @ Brooklyn Nets",
-    "pick": "Brooklyn Nets +4.5 (-105)",
     "odds": "-105",
-    "status": "LOSS",
-    "profit_units": -1.0
+    "pick": "Brooklyn Nets +4.5 (-105)",
+    "profit_units": -1.0,
+    "sport": "NBA",
+    "status": "LOSS"
   },
   {
-    "id": "2026-12-16|NBA|ML|Los Angeles Lakers @ Minnesota Timberwolves",
     "date": "2026-12-16",
-    "sport": "NBA",
+    "id": "2026-12-16|NBA|ML|Los Angeles Lakers @ Minnesota Timberwolves",
     "market": "ML",
     "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
-    "pick": "Los Angeles Lakers (+130)",
     "odds": "+130",
-    "status": "WIN",
-    "profit_units": 1.3
+    "pick": "Los Angeles Lakers (+130)",
+    "profit_units": 1.3,
+    "sport": "NBA",
+    "status": "WIN"
   },
   {
-    "id": "2026-12-16|NBA|TOTAL|Golden State Warriors @ Indiana Pacers",
     "date": "2026-12-16",
-    "sport": "NBA",
+    "id": "2026-12-16|NBA|TOTAL|Golden State Warriors @ Indiana Pacers",
     "market": "TOTAL",
     "matchup": "Golden State Warriors @ Indiana Pacers",
-    "pick": "UNDER 227.5 (-113)",
     "odds": "-113",
-    "status": "LOSS",
-    "profit_units": -1.0
+    "pick": "UNDER 227.5 (-113)",
+    "profit_units": -1.0,
+    "sport": "NBA",
+    "status": "LOSS"
   },
   {
-    "id": "2026-12-16|NBA|SPREAD|San Antonio Spurs @ Toronto Raptors",
     "date": "2026-12-16",
-    "sport": "NBA",
+    "id": "2026-12-16|NBA|SPREAD|San Antonio Spurs @ Toronto Raptors",
     "market": "SPREAD",
     "matchup": "San Antonio Spurs @ Toronto Raptors",
-    "pick": "San Antonio Spurs +4.5 (-114)",
     "odds": "-114",
-    "status": "WIN",
-    "profit_units": 0.88
+    "pick": "San Antonio Spurs +4.5 (-114)",
+    "profit_units": 0.88,
+    "sport": "NBA",
+    "status": "WIN"
   },
   {
-    "id": "2026-12-17|NHL|SPREAD|Los Angeles Kings @ Pittsburgh Penguins",
     "date": "2026-12-17",
-    "sport": "NHL",
+    "id": "2026-12-17|NHL|SPREAD|Los Angeles Kings @ Pittsburgh Penguins",
     "market": "SPREAD",
     "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
-    "pick": "Los Angeles Kings +1.5 (-245)",
     "odds": "-245",
-    "status": "PENDING",
-    "profit_units": 0.0
-  },
-  {
-    "id": "2026-12-17|NHL|ML|Los Angeles Kings @ Pittsburgh Penguins",
-    "date": "2026-12-17",
+    "pick": "Los Angeles Kings +1.5 (-245)",
+    "profit_units": 0.0,
     "sport": "NHL",
-    "market": "ML",
-    "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
-    "pick": "Los Angeles Kings (+102)",
-    "odds": "+102",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "PENDING"
   },
   {
-    "id": "2026-12-17|NBA|TOTAL|Atlanta Hawks @ Denver Nuggets",
     "date": "2026-12-17",
-    "sport": "NBA",
+    "id": "2026-12-17|NBA|TOTAL|Atlanta Hawks @ Denver Nuggets",
     "market": "TOTAL",
     "matchup": "Atlanta Hawks @ Denver Nuggets",
-    "pick": "UNDER 233.5 (-115)",
     "odds": "-115",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "pick": "UNDER 233.5 (-115)",
+    "profit_units": 0.0,
+    "sport": "NBA",
+    "status": "PENDING"
   },
   {
-    "id": "2026-12-17|NBA|TOTAL|Portland Trail Blazers @ Indiana Pacers",
     "date": "2026-12-17",
-    "sport": "NBA",
+    "id": "2026-12-17|NBA|TOTAL|Portland Trail Blazers @ Indiana Pacers",
     "market": "TOTAL",
     "matchup": "Portland Trail Blazers @ Indiana Pacers",
-    "pick": "UNDER 227.5 (-112)",
     "odds": "-112",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "pick": "UNDER 227.5 (-112)",
+    "profit_units": 0.0,
+    "sport": "NBA",
+    "status": "PENDING"
   },
   {
-    "id": "2026-12-17|NHL|SPREAD|Calgary Flames @ Tampa Bay Lightning",
     "date": "2026-12-17",
-    "sport": "NHL",
+    "id": "2026-12-17|NHL|SPREAD|Calgary Flames @ Tampa Bay Lightning",
     "market": "SPREAD",
     "matchup": "Calgary Flames @ Tampa Bay Lightning",
-    "pick": "Calgary Flames +1.5 (-127)",
     "odds": "-127",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "pick": "Calgary Flames +1.5 (-127)",
+    "profit_units": 0.0,
+    "sport": "NHL",
+    "status": "PENDING"
   },
   {
-    "id": "2026-12-17|NHL|ML|Calgary Flames @ Tampa Bay Lightning",
     "date": "2026-12-17",
-    "sport": "NHL",
+    "id": "2026-12-17|NHL|ML|Toronto Maple Leafs @ New Jersey Devils",
     "market": "ML",
-    "matchup": "Calgary Flames @ Tampa Bay Lightning",
-    "pick": "Calgary Flames (+205)",
-    "odds": "+205",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "matchup": "Toronto Maple Leafs @ New Jersey Devils",
+    "odds": "-205",
+    "pick": "New Jersey Devils (-205)",
+    "profit_units": 0.0,
+    "sport": "NHL",
+    "status": "PENDING"
   },
   {
-    "id": "2026-12-17|NHL|SPREAD|St. Louis Blues @ Boston Bruins",
     "date": "2026-12-17",
-    "sport": "NHL",
+    "id": "2026-12-17|NHL|SPREAD|St. Louis Blues @ Boston Bruins",
     "market": "SPREAD",
     "matchup": "St. Louis Blues @ Boston Bruins",
-    "pick": "St. Louis Blues +1.5 (-218)",
     "odds": "-218",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "pick": "St. Louis Blues +1.5 (-218)",
+    "profit_units": 0.0,
+    "sport": "NHL",
+    "status": "PENDING"
   },
   {
-    "id": "2026-12-17|NBA|ML|Dallas Mavericks @ Philadelphia 76ers",
     "date": "2026-12-17",
-    "sport": "NBA",
+    "id": "2026-12-17|NHL|SPREAD|Dallas Stars @ Edmonton Oilers",
+    "market": "SPREAD",
+    "matchup": "Dallas Stars @ Edmonton Oilers",
+    "odds": "-278",
+    "pick": "Dallas Stars +1.5 (-278)",
+    "profit_units": 0.0,
+    "sport": "NHL",
+    "status": "PENDING"
+  },
+  {
+    "date": "2026-12-17",
+    "id": "2026-12-17|NBA|ML|Dallas Mavericks @ Philadelphia 76ers",
     "market": "ML",
     "matchup": "Dallas Mavericks @ Philadelphia 76ers",
-    "pick": "Dallas Mavericks (+275)",
     "odds": "+275",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "pick": "Dallas Mavericks (+275)",
+    "profit_units": 0.0,
+    "sport": "NBA",
+    "status": "PENDING"
   }
 ]
