@@ -447,6 +447,16 @@ def build_best_plays(games: list, max_plays: int = 8) -> list:
         sport = g["sport"]
         matchup = f"{g['away']['name']} @ {g['home']['name']}"
         status = g.get("status", "Scheduled")
+        # Only pre-game plays qualify: never lock in-play or final games
+        # (their live prices would corrupt the official record).
+        state = g.get("state")
+        if state:
+            if state != "pre":
+                continue
+        elif "Final" in status or re.search(
+            r"-\s*(1st|2nd|3rd|4th|OT)\b|Halftime|End of", status
+        ):
+            continue
         odds = g.get("odds", {})
         edge = g.get("edge", {})
         proj = g.get("projections", {})
@@ -657,12 +667,14 @@ def build_predictions() -> dict:
     final_scores = {}
 
     # Odds API credits are only spent on the run that locks the official
-    # card (first run at/after 9am Toronto with no lock yet for today).
-    # Every other run uses ESPN odds for display and grading, so a free
-    # 500-credit pool lasts the month instead of about a week.
+    # card (first run in the 9am-1pm Toronto lock window with no lock yet
+    # for today). Every other run uses ESPN odds for display and grading,
+    # so a free 500-credit pool lasts the month instead of about a week.
+    # The window closes at 1pm so a late first run can never lock a card
+    # of games that are already in play.
     now_toronto = datetime.now(ZoneInfo("America/Toronto"))
     today_str = now_toronto.strftime("%Y-%m-%d")
-    lock_time_reached = now_toronto.hour >= 9
+    lock_time_reached = 9 <= now_toronto.hour < 13
     already_locked = False
     if os.path.exists(LOCKED_PLAYS_PATH):
         try:
@@ -738,6 +750,7 @@ def build_predictions() -> dict:
                 "sport": sport,
                 "date": event.get("date", ""),
                 "status": comp.get("status", {}).get("type", {}).get("shortDetail", "Scheduled"),
+                "state": state,
                 "odds": odds,
                 "edge": edge,
                 "projections": proj,
@@ -775,8 +788,9 @@ def build_predictions() -> dict:
         output["best_plays"] = locked_data["plays"]
         output["best_plays_locked_at"] = locked_data.get("locked_at")
     else:
-        # Generate today's best plays; lock them only from the 9am Toronto drop.
-        # Earlier runs show fresh plays for display without locking or recording them.
+        # Generate today's best plays; lock them only inside the 9am-1pm Toronto
+        # lock window. Runs outside it show fresh plays for display only,
+        # without locking or recording them.
         fresh_plays = build_best_plays(output["games"], max_plays=8)
         locked_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
         output["best_plays"] = fresh_plays
@@ -794,7 +808,8 @@ def build_predictions() -> dict:
         with open(LOCKED_PLAYS_PATH, "w") as f:
             json.dump({"date": today_str, "locked_at": None, "plays": []}, f, indent=2)
 
-    # Only locked plays enter the history ledger; pre-9am display plays do not.
+    # Only locked plays enter the history ledger; display-only plays outside
+    # the lock window do not.
     recorded_plays = output["best_plays"] if (locked_data or lock_time_reached) else []
     output["pnl"] = update_history_and_pnl(today_str, recorded_plays, final_scores)
 
