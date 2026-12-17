@@ -1,0 +1,90 @@
+[
+  {
+    "id": "2026-12-16|NHL|ML|New York Islanders @ Colorado Avalanche",
+    "date": "2026-12-16",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "New York Islanders @ Colorado Avalanche",
+    "pick": "New York Islanders (+600)",
+    "odds": "+600",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-16|NBA|TOTAL|Los Angeles Lakers @ Minnesota Timberwolves",
+    "date": "2026-12-16",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
+    "pick": "UNDER 242.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-16|NHL|TOTAL|New York Islanders @ Colorado Avalanche",
+    "date": "2026-12-16",
+    "sport": "NHL",
+    "market": "TOTAL",
+    "matchup": "New York Islanders @ Colorado Avalanche",
+    "pick": "UNDER 7.5 (+140)",
+    "odds": "+140",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-16|NHL|SPREAD|New York Islanders @ Colorado Avalanche",
+    "date": "2026-12-16",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "New York Islanders @ Colorado Avalanche",
+    "pick": "New York Islanders +1.5 (-250)",
+    "odds": "-250",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-16|NHL|TOTAL|San Jose Sharks @ Vegas Golden Knights",
+    "date": "2026-12-16",
+    "sport": "NHL",
+    "market": "TOTAL",
+    "matchup": "San Jose Sharks @ Vegas Golden Knights",
+    "pick": "UNDER 7.5 (+120)",
+    "odds": "+120",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-16|NHL|ML|Vancouver Canucks @ Anaheim Ducks",
+    "date": "2026-12-16",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Vancouver Canucks @ Anaheim Ducks",
+    "pick": "Vancouver Canucks (+825)",
+    "odds": "+825",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-16|NHL|ML|San Jose Sharks @ Vegas Golden Knights",
+    "date": "2026-12-16",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "San Jose Sharks @ Vegas Golden Knights",
+    "pick": "San Jose Sharks (+340)",
+    "odds": "+340",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-16|NHL|TOTAL|Vancouver Canucks @ Anaheim Ducks",
+    "date": "2026-12-16",
+    "sport": "NHL",
+    "market": "TOTAL",
+    "matchup": "Vancouver Canucks @ Anaheim Ducks",
+    "pick": "UNDER 6.5 (-185)",
+    "odds": "-185",
+    "status": "PENDING",
+    "profit_units": 0.0
+  }
+]
