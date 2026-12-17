@@ -1,194 +1,45 @@
 {
-  "updated_at": "2026-12-17 14:42 UTC",
+  "updated_at": "2026-12-17 16:36 UTC",
   "games": [
     {
       "sport": "NBA",
-      "date": "2026-12-17T00:00Z",
-      "status": "Final",
+      "date": "2026-12-18T00:00Z",
+      "status": "12/17 - 7:00 PM EST",
+      "state": "pre",
       "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
+        "provider": "FanDuel",
+        "spread": "Portland Trail Blazers -2.5",
+        "total": "O/U 227.5",
+        "home_ml": "+112",
+        "away_ml": "-132",
+        "home_spread": 2.5,
+        "spread_odds": "-114",
+        "total_odds": "-108",
+        "home_spread_odds": "-114",
+        "away_spread_odds": "-106",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 115.7,
-        "proj_away": 107.2,
-        "proj_margin": 8.4,
-        "proj_total": 222.9,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Boston Celtics",
-        "record": "19-8",
-        "win_prob": 77.1,
-        "injury_penalty": 12.0,
-        "injuries": [
-          "Payton Pritchard (G) \u2014 Out",
-          "Paul George (F) \u2014 Out",
-          "Derrick White (G) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "Washington Wizards",
-        "record": "9-18",
-        "win_prob": 22.9,
-        "injury_penalty": 12.0,
-        "injuries": [
-          "Tristan Vukcevic (F) \u2014 Out",
-          "Justin Champagnie (F) \u2014 Out",
-          "Jamir Watkins (G) \u2014 Out"
-        ]
-      },
-      "pick": "Boston Celtics",
-      "confidence": 77.1
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-17T00:00Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 111.9,
-        "proj_away": 105.1,
-        "proj_margin": 6.8,
-        "proj_total": 217.0,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Charlotte Hornets",
-        "record": "8-17",
-        "win_prob": 66.9,
-        "injury_penalty": 4.0,
-        "injuries": [
-          "Kon Knueppel (G) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "LA Clippers",
-        "record": "5-20",
-        "win_prob": 33.1,
-        "injury_penalty": 12.0,
-        "injuries": [
-          "Yanic Konan Niederhauser (C) \u2014 Out",
-          "Bradley Beal (G) \u2014 Out",
-          "Jordan Miller (G) \u2014 Out"
-        ]
-      },
-      "pick": "Charlotte Hornets",
-      "confidence": 66.9
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-17T00:00Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 110.6,
-        "proj_away": 108.1,
-        "proj_margin": 2.5,
-        "proj_total": 218.7,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Detroit Pistons",
-        "record": "15-11",
-        "win_prob": 56.7,
-        "injury_penalty": 22.0,
-        "injuries": [
-          "Isaiah Joe (G) \u2014 Out",
-          "Paul Reed (F) \u2014 Out",
-          "Javonte Green (G) \u2014 Out",
-          "Cade Cunningham (G) \u2014 Out",
-          "Taurean Prince (F) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "Phoenix Suns",
-        "record": "12-14",
-        "win_prob": 43.3,
-        "injury_penalty": 16.0,
-        "injuries": [
-          "Luke Kennard (G) \u2014 Out",
-          "Koa Peat (F) \u2014 Out",
-          "Collin Gillespie (G) \u2014 Out",
-          "Mark Williams (C) \u2014 Out"
-        ]
-      },
-      "pick": "Detroit Pistons",
-      "confidence": 56.7
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-17T00:00Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
+        "team": "Portland Trail Blazers",
+        "edge_pct": -1.2,
+        "implied_pct": 56.9,
         "is_value": false
       },
       "projections": {
         "proj_home": 110.0,
-        "proj_away": 107.5,
-        "proj_margin": 2.5,
-        "proj_total": 217.6,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
+        "proj_away": 108.7,
+        "proj_margin": 1.3,
+        "proj_total": 218.8,
+        "spread_pick": "Indiana Pacers +2.5",
+        "spread_edge": 3.8,
+        "total_pick": "UNDER 227.5",
+        "total_edge": -8.7
       },
       "home": {
         "name": "Indiana Pacers",
         "record": "11-15",
-        "win_prob": 48.7,
+        "win_prob": 44.3,
         "injury_penalty": 15.8,
         "injuries": [
           "Tyrese Haliburton (G) \u2014 Day-To-Day",
@@ -198,723 +49,821 @@
         ]
       },
       "away": {
-        "name": "Golden State Warriors",
-        "record": "14-12",
-        "win_prob": 51.3,
-        "injury_penalty": 22.0,
+        "name": "Portland Trail Blazers",
+        "record": "15-11",
+        "win_prob": 55.7,
+        "injury_penalty": 20.0,
         "injuries": [
-          "De'Anthony Melton (G) \u2014 Out",
-          "Stephen Curry (G) \u2014 Out",
-          "Moses Moody (G) \u2014 Out",
-          "Jimmy Butler III (F) \u2014 Out",
-          "Kristaps Porzingis (C) \u2014 Out"
+          "Yang Hansen (C) \u2014 Out",
+          "Jrue Holiday (G) \u2014 Out",
+          "Damian Lillard (G) \u2014 Out",
+          "Vit Krejci (G) \u2014 Out",
+          "Shaedon Sharpe (G) \u2014 Out"
         ]
       },
-      "pick": "Golden State Warriors",
-      "confidence": 51.3
+      "pick": "Portland Trail Blazers",
+      "confidence": 55.7
     },
     {
       "sport": "NBA",
-      "date": "2026-12-17T00:00Z",
-      "status": "Final",
+      "date": "2026-12-18T00:00Z",
+      "status": "12/17 - 7:00 PM EST",
+      "state": "pre",
       "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
+        "provider": "FanDuel",
+        "spread": "Philadelphia 76ers -8.5",
+        "total": "O/U 225.5",
+        "home_ml": "-340",
+        "away_ml": "+275",
+        "home_spread": -8.5,
+        "spread_odds": "-105",
+        "total_odds": "-115",
+        "home_spread_odds": "-105",
+        "away_spread_odds": "-115",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
+        "team": "Dallas Mavericks",
+        "edge_pct": 10.7,
+        "implied_pct": 26.7,
+        "is_value": true
       },
       "projections": {
-        "proj_home": 109.7,
-        "proj_away": 110.8,
-        "proj_margin": -1.1,
-        "proj_total": 220.5,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
+        "proj_home": 114.6,
+        "proj_away": 108.9,
+        "proj_margin": 5.7,
+        "proj_total": 223.6,
+        "spread_pick": "Dallas Mavericks +8.5",
+        "spread_edge": -2.8,
+        "total_pick": "UNDER 225.5",
+        "total_edge": -1.9
       },
       "home": {
-        "name": "Orlando Magic",
-        "record": "13-12",
-        "win_prob": 47.6,
-        "injury_penalty": 22.0,
+        "name": "Philadelphia 76ers",
+        "record": "18-9",
+        "win_prob": 62.6,
+        "injury_penalty": 13.5,
         "injuries": [
-          "Noah Penda (F) \u2014 Out",
-          "Jonathan Isaac (F) \u2014 Out",
-          "Paolo Banchero (F) \u2014 Out",
-          "Franz Wagner (F) \u2014 Out",
-          "Izaiyah Nelson (F) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "Cleveland Cavaliers",
-        "record": "11-16",
-        "win_prob": 52.4,
-        "injury_penalty": 4.0,
-        "injuries": [
-          "Nae'Qwan Tomlin (F) \u2014 Out"
-        ]
-      },
-      "pick": "Cleveland Cavaliers",
-      "confidence": 52.4
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-17T00:30Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 111.1,
-        "proj_away": 108.5,
-        "proj_margin": 2.6,
-        "proj_total": 219.6,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Brooklyn Nets",
-        "record": "9-17",
-        "win_prob": 44.1,
-        "injury_penalty": 8.0,
-        "injuries": [
-          "Moritz Wagner (C) \u2014 Out",
-          "Nolan Traore (G) \u2014 Out"
+          "Jaylen Brown (G) \u2014 Out",
+          "Labaron Philon Jr. (G) \u2014 Day-To-Day",
+          "Dean Wade (F) \u2014 Out",
+          "Ariel Hukporti (C) \u2014 Out"
         ]
       },
       "away": {
         "name": "Dallas Mavericks",
         "record": "15-10",
-        "win_prob": 55.9,
-        "injury_penalty": 22.0,
+        "win_prob": 37.4,
+        "injury_penalty": 20.5,
         "injuries": [
+          "Jett Howard (G) \u2014 Day-To-Day",
+          "Tobi Lawal (F) \u2014 Day-To-Day",
           "Kyrie Irving (G) \u2014 Day-To-Day",
           "P.J. Washington (F) \u2014 Out",
-          "Tobi Lawal (F) \u2014 Out",
-          "Jett Howard (G) \u2014 Out",
           "Sergio de Larrea (F) \u2014 Out",
           "Dereck Lively II (C) \u2014 Out",
           "Tarik Biberovic (F) \u2014 Out"
         ]
       },
-      "pick": "Dallas Mavericks",
-      "confidence": 55.9
+      "pick": "Philadelphia 76ers",
+      "confidence": 62.6
     },
     {
       "sport": "NBA",
-      "date": "2026-12-17T00:30Z",
-      "status": "Final",
+      "date": "2026-12-18T02:00Z",
+      "status": "12/17 - 9:00 PM EST",
+      "state": "pre",
       "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
+        "provider": "FanDuel",
+        "spread": "Denver Nuggets -4.5",
+        "total": "O/U 233.5",
+        "home_ml": "-184",
+        "away_ml": "+154",
+        "home_spread": -4.5,
+        "spread_odds": "-110",
+        "total_odds": "-105",
+        "home_spread_odds": "-110",
+        "away_spread_odds": "-110",
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
+        "team": "Atlanta Hawks",
+        "edge_pct": 0.8,
+        "implied_pct": 39.4,
         "is_value": false
       },
       "projections": {
-        "proj_home": 108.8,
-        "proj_away": 112.6,
-        "proj_margin": -3.9,
-        "proj_total": 221.4,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
+        "proj_home": 114.8,
+        "proj_away": 109.1,
+        "proj_margin": 5.7,
+        "proj_total": 223.9,
+        "spread_pick": "Denver Nuggets -4.5",
+        "spread_edge": 1.2,
+        "total_pick": "UNDER 233.5",
+        "total_edge": -9.6
       },
       "home": {
-        "name": "Toronto Raptors",
-        "record": "10-16",
-        "win_prob": 24.1,
-        "injury_penalty": 18.0,
+        "name": "Denver Nuggets",
+        "record": "14-10",
+        "win_prob": 59.9,
+        "injury_penalty": 8.5,
         "injuries": [
-          "Jamison Battle (F) \u2014 Out",
-          "Collin Murray-Boyles (F) \u2014 Out",
-          "Kawhi Leonard (F) \u2014 Out",
-          "Trayce Jackson-Davis (F) \u2014 Out"
+          "Rui Hachimura (F) \u2014 Day-To-Day",
+          "Derrick Jones Jr. (F) \u2014 Day-To-Day",
+          "Kris Dunn (G) \u2014 Day-To-Day",
+          "Spencer Jones (F) \u2014 Out"
         ]
       },
       "away": {
-        "name": "San Antonio Spurs",
-        "record": "23-5",
-        "win_prob": 75.9,
+        "name": "Atlanta Hawks",
+        "record": "15-10",
+        "win_prob": 40.1,
         "injury_penalty": 20.0,
         "injuries": [
-          "Luke Kornet (C) \u2014 Out",
-          "Tobias Harris (F) \u2014 Out",
-          "Jayden Quaintance (F) \u2014 Out",
-          "De'Aaron Fox (G) \u2014 Out",
-          "Keldon Johnson (F) \u2014 Out"
+          "Mouhamed Gueye (F) \u2014 Out",
+          "CJ McCollum (G) \u2014 Out",
+          "Jalen Johnson (F) \u2014 Out",
+          "Asa Newell (F) \u2014 Out",
+          "Henri Veesaar (C) \u2014 Out"
         ]
       },
-      "pick": "San Antonio Spurs",
-      "confidence": 75.9
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-17T01:00Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 113.6,
-        "proj_away": 107.1,
-        "proj_margin": 6.5,
-        "proj_total": 220.7,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Chicago Bulls",
-        "record": "11-15",
-        "win_prob": 67.8,
-        "injury_penalty": 4.0,
-        "injuries": [
-          "Caleb Wilson (F) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "Utah Jazz",
-        "record": "7-21",
-        "win_prob": 32.2,
-        "injury_penalty": 8.0,
-        "injuries": [
-          "Darryn Peterson (G) \u2014 Out",
-          "Josh Green (G) \u2014 Out"
-        ]
-      },
-      "pick": "Chicago Bulls",
-      "confidence": 67.8
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-17T01:00Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 112.3,
-        "proj_away": 116.0,
-        "proj_margin": -3.7,
-        "proj_total": 228.2,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Memphis Grizzlies",
-        "record": "19-9",
-        "win_prob": 38.2,
-        "injury_penalty": 22.0,
-        "injuries": [
-          "Quinten Post (C) \u2014 Out",
-          "Karim Lopez (F) \u2014 Out",
-          "Lawson Lovering (C) \u2014 Day-To-Day",
-          "Ty Jerome (G) \u2014 Out",
-          "Cameron Boozer (F) \u2014 Out",
-          "GG Jackson (F) \u2014 Out",
-          "Richie Saunders (G) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "Miami Heat",
-        "record": "17-9",
-        "win_prob": 61.8,
-        "injury_penalty": 0.0,
-        "injuries": []
-      },
-      "pick": "Miami Heat",
-      "confidence": 61.8
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-17T01:00Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 109.7,
-        "proj_away": 110.8,
-        "proj_margin": -1.1,
-        "proj_total": 220.5,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "New Orleans Pelicans",
-        "record": "8-20",
-        "win_prob": 34.8,
-        "injury_penalty": 9.5,
-        "injuries": [
-          "AJ Johnson (G) \u2014 Day-To-Day",
-          "Karlo Matkovic (F) \u2014 Out",
-          "Bennedict Mathurin (G) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "New York Knicks",
-        "record": "15-12",
-        "win_prob": 65.2,
-        "injury_penalty": 12.0,
-        "injuries": [
-          "Jordan Clarkson (G) \u2014 Out",
-          "Mohamed Diawara (F) \u2014 Out",
-          "Miles McBride (G) \u2014 Out"
-        ]
-      },
-      "pick": "New York Knicks",
-      "confidence": 65.2
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-17T01:00Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 110.2,
-        "proj_away": 106.2,
-        "proj_margin": 3.9,
-        "proj_total": 216.4,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Oklahoma City Thunder",
-        "record": "14-12",
-        "win_prob": 69.7,
-        "injury_penalty": 21.5,
-        "injuries": [
-          "Alex Caruso (G) \u2014 Day-To-Day",
-          "Isaiah Hartenstein (C) \u2014 Out",
-          "Jalen Williams (G) \u2014 Out",
-          "Thomas Sorber (C) \u2014 Out",
-          "Cason Wallace (G) \u2014 Out",
-          "Chet Holmgren (C) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "Sacramento Kings",
-        "record": "3-22",
-        "win_prob": 30.3,
-        "injury_penalty": 4.0,
-        "injuries": [
-          "Ben Simmons (G) \u2014 Out"
-        ]
-      },
-      "pick": "Oklahoma City Thunder",
-      "confidence": 69.7
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-17T01:30Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 119.9,
-        "proj_away": 102.4,
-        "proj_margin": 17.5,
-        "proj_total": 222.2,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Houston Rockets",
-        "record": "20-7",
-        "win_prob": 91.6,
-        "injury_penalty": 0.0,
-        "injuries": []
-      },
-      "away": {
-        "name": "Milwaukee Bucks",
-        "record": "5-23",
-        "win_prob": 8.4,
-        "injury_penalty": 20.0,
-        "injuries": [
-          "Kyle Kuzma (F) \u2014 Out",
-          "Nate Ament (F) \u2014 Out",
-          "Kasparas Jakucionis (G) \u2014 Out",
-          "Jaime Jaquez Jr. (F) \u2014 Out",
-          "Myles Turner (C) \u2014 Out"
-        ]
-      },
-      "pick": "Houston Rockets",
-      "confidence": 91.6
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-17T02:47Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 112.8,
-        "proj_away": 115.4,
-        "proj_margin": -2.6,
-        "proj_total": 228.2,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Minnesota Timberwolves",
-        "record": "20-8",
-        "win_prob": 38.2,
-        "injury_penalty": 22.0,
-        "injuries": [
-          "Bones Hyland (G) \u2014 Out",
-          "Terrence Shannon Jr. (G) \u2014 Out",
-          "Joan Beringer (F) \u2014 Out",
-          "Donte DiVincenzo (G) \u2014 Out",
-          "Anthony Edwards (G) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "Los Angeles Lakers",
-        "record": "20-6",
-        "win_prob": 61.8,
-        "injury_penalty": 8.0,
-        "injuries": [
-          "Cameron Carr (G) \u2014 Out",
-          "Bronny James (G) \u2014 Out"
-        ]
-      },
-      "pick": "Los Angeles Lakers",
-      "confidence": 61.8
+      "pick": "Denver Nuggets",
+      "confidence": 59.9
     },
     {
       "sport": "NHL",
-      "date": "2026-12-17T00:30Z",
-      "status": "Final",
+      "date": "2026-12-18T00:00Z",
+      "status": "12/17 - 7:00 PM EST",
+      "state": "pre",
       "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
+        "provider": "DraftKings",
+        "spread": "Boston Bruins -1.5",
+        "total": "O/U 6.5",
+        "home_ml": "-135",
+        "away_ml": "+114",
+        "home_spread": -1.5,
+        "spread_odds": "+180",
+        "total_odds": "-108",
+        "home_spread_odds": "+180",
+        "away_spread_odds": "-218",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 3.0,
-        "proj_away": 2.5,
-        "proj_margin": 0.5,
-        "proj_total": 5.5,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Philadelphia Flyers",
-        "record": "13-17-6",
-        "win_prob": 54.0,
-        "injury_penalty": 8.0,
-        "injuries": [
-          "Dan Vladar (G) \u2014 Injured Reserve",
-          "Nikita Grebenkin (RW) \u2014 Injured Reserve"
-        ]
-      },
-      "away": {
-        "name": "New York Rangers",
-        "record": "18-15-2",
-        "win_prob": 46.0,
-        "injury_penalty": 22.0,
-        "injuries": [
-          "Eeli Tolvanen (RW) \u2014 Injured Reserve",
-          "Pavel Dorofeyev (RW) \u2014 Injured Reserve",
-          "Gabe Perreault (RW) \u2014 Injured Reserve",
-          "Oliver Bjorkstrand (RW) \u2014 Injured Reserve",
-          "Alberts Smits (D) \u2014 Injured Reserve",
-          "Joe Veleno (C) \u2014 Injured Reserve",
-          "Igor Shesterkin (G) \u2014 Injured Reserve",
-          "Aidan Thompson (C) \u2014 Injured Reserve",
-          "Adam Sykora (LW) \u2014 Injured Reserve"
-        ]
-      },
-      "pick": "Philadelphia Flyers",
-      "confidence": 54.0
-    },
-    {
-      "sport": "NHL",
-      "date": "2026-12-17T02:00Z",
-      "status": "Final",
-      "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
-      },
-      "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
+        "team": "St. Louis Blues",
+        "edge_pct": -0.1,
+        "implied_pct": 46.7,
         "is_value": false
       },
       "projections": {
         "proj_home": 3.0,
         "proj_away": 2.7,
-        "proj_margin": 0.3,
+        "proj_margin": 0.2,
         "proj_total": 5.7,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
+        "spread_pick": "St. Louis Blues +1.5",
+        "spread_edge": -1.3,
+        "total_pick": "UNDER 6.5",
+        "total_edge": -0.8
       },
       "home": {
-        "name": "Colorado Avalanche",
-        "record": "21-9-4",
-        "win_prob": 60.3,
-        "injury_penalty": 19.0,
+        "name": "Boston Bruins",
+        "record": "19-13-1",
+        "win_prob": 53.4,
+        "injury_penalty": 16.0,
         "injuries": [
-          "Mackenzie Blackwood (G) \u2014 Day-To-Day",
-          "Trent Miner (G) \u2014 Out",
-          "Logan O'Connor (RW) \u2014 Out",
-          "Nathan MacKinnon (C) \u2014 Injured Reserve",
-          "Josh Manson (D) \u2014 Injured Reserve"
+          "David Pastrnak (RW) \u2014 Injured Reserve",
+          "Hampus Lindholm (D) \u2014 Out",
+          "Nikita Zadorov (D) \u2014 Injured Reserve",
+          "Elias Lindholm (C) \u2014 Injured Reserve"
         ]
       },
       "away": {
-        "name": "New York Islanders",
-        "record": "15-12-7",
-        "win_prob": 39.7,
-        "injury_penalty": 16.0,
+        "name": "St. Louis Blues",
+        "record": "17-14-4",
+        "win_prob": 46.6,
+        "injury_penalty": 13.5,
         "injuries": [
-          "Ryan Pulock (D) \u2014 Out",
-          "Anthony Duclair (LW) \u2014 Injured Reserve",
-          "Kyle Palmieri (C) \u2014 Injured Reserve",
-          "Alexander Romanov (D) \u2014 Injured Reserve"
+          "Robert Thomas (C) \u2014 Day-To-Day",
+          "Tyler Tucker (D) \u2014 Injured Reserve",
+          "Dillon Dube (C) \u2014 Injured Reserve",
+          "Torey Krug (D) \u2014 Injured Reserve"
         ]
       },
-      "pick": "Colorado Avalanche",
-      "confidence": 60.3
+      "pick": "Boston Bruins",
+      "confidence": 53.4
     },
     {
       "sport": "NHL",
-      "date": "2026-12-17T02:00Z",
-      "status": "Final",
+      "date": "2026-12-18T00:00Z",
+      "status": "12/17 - 7:00 PM EST",
+      "state": "pre",
       "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
+        "provider": "BetRivers",
+        "spread": "Tampa Bay Lightning -1.5",
+        "total": "O/U 6.5",
+        "home_ml": "-250",
+        "away_ml": "+205",
+        "home_spread": -1.5,
+        "spread_odds": "+102",
+        "total_odds": "-109",
+        "home_spread_odds": "+102",
+        "away_spread_odds": "-127",
+        "over_odds": "-109",
+        "under_odds": "-114"
       },
       "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
+        "team": "Calgary Flames",
+        "edge_pct": 11.0,
+        "implied_pct": 32.8,
+        "is_value": true
+      },
+      "projections": {
+        "proj_home": 2.8,
+        "proj_away": 2.7,
+        "proj_margin": 0.1,
+        "proj_total": 5.5,
+        "spread_pick": "Calgary Flames +1.5",
+        "spread_edge": -1.4,
+        "total_pick": "UNDER 6.5",
+        "total_edge": -1.0
+      },
+      "home": {
+        "name": "Tampa Bay Lightning",
+        "record": "18-11-4",
+        "win_prob": 56.2,
+        "injury_penalty": 22.0,
+        "injuries": [
+          "Nikita Kucherov (RW) \u2014 Day-To-Day",
+          "Andrei Vasilevskiy (G) \u2014 Out",
+          "Emil Lilleberg (D) \u2014 Injured Reserve",
+          "Brandon Hagel (LW) \u2014 Injured Reserve",
+          "Pontus Holmberg (RW) \u2014 Injured Reserve",
+          "Conor Geekie (C) \u2014 Injured Reserve"
+        ]
+      },
+      "away": {
+        "name": "Calgary Flames",
+        "record": "14-18-3",
+        "win_prob": 43.8,
+        "injury_penalty": 9.5,
+        "injuries": [
+          "Jonathan Huberdeau (LW) \u2014 Day-To-Day",
+          "Brennan Othmann (LW) \u2014 Injured Reserve",
+          "Kevin Bahl (D) \u2014 Injured Reserve"
+        ]
+      },
+      "pick": "Tampa Bay Lightning",
+      "confidence": 56.2
+    },
+    {
+      "sport": "NHL",
+      "date": "2026-12-18T00:00Z",
+      "status": "12/17 - 7:00 PM EST",
+      "state": "pre",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "Pittsburgh Penguins -1.5",
+        "total": "O/U 6.5",
+        "home_ml": "-122",
+        "away_ml": "+102",
+        "home_spread": -1.5,
+        "spread_odds": "+200",
+        "total_odds": "+102",
+        "home_spread_odds": "+200",
+        "away_spread_odds": "-245",
+        "over_odds": "+102",
+        "under_odds": "-122"
+      },
+      "edge": {
+        "team": "Los Angeles Kings",
+        "edge_pct": 15.5,
+        "implied_pct": 49.5,
+        "is_value": true
+      },
+      "projections": {
+        "proj_home": 2.6,
+        "proj_away": 3.0,
+        "proj_margin": -0.4,
+        "proj_total": 5.6,
+        "spread_pick": "Los Angeles Kings +1.5",
+        "spread_edge": -1.9,
+        "total_pick": "UNDER 6.5",
+        "total_edge": -0.9
+      },
+      "home": {
+        "name": "Pittsburgh Penguins",
+        "record": "14-18-2",
+        "win_prob": 35.0,
+        "injury_penalty": 22.0,
+        "injuries": [
+          "Blake Lizotte (C) \u2014 Out",
+          "Owen Pickering (D) \u2014 Out",
+          "Egor Chinakhov (RW) \u2014 Injured Reserve",
+          "Trevor van Riemsdyk (D) \u2014 Injured Reserve",
+          "Elmer Soderblom (LW) \u2014 Injured Reserve",
+          "Ryan Graves (D) \u2014 Injured Reserve"
+        ]
+      },
+      "away": {
+        "name": "Los Angeles Kings",
+        "record": "13-16-2",
+        "win_prob": 65.0,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Los Angeles Kings",
+      "confidence": 65.0
+    },
+    {
+      "sport": "NHL",
+      "date": "2026-12-18T00:00Z",
+      "status": "12/17 - 7:00 PM EST",
+      "state": "pre",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "Washington Capitals -1.5",
+        "total": "O/U 6.5",
+        "home_ml": "-198",
+        "away_ml": "+164",
+        "home_spread": -1.5,
+        "spread_odds": "+136",
+        "total_odds": "+105",
+        "home_spread_odds": "+136",
+        "away_spread_odds": "-162",
+        "over_odds": "+105",
+        "under_odds": "-125"
+      },
+      "edge": {
+        "team": "Washington Capitals",
+        "edge_pct": 2.6,
+        "implied_pct": 66.4,
+        "is_value": false
+      },
+      "projections": {
+        "proj_home": 3.2,
+        "proj_away": 2.5,
+        "proj_margin": 0.6,
+        "proj_total": 5.7,
+        "spread_pick": "Detroit Red Wings +1.5",
+        "spread_edge": -0.9,
+        "total_pick": "UNDER 6.5",
+        "total_edge": -0.8
+      },
+      "home": {
+        "name": "Washington Capitals",
+        "record": "18-13-0",
+        "win_prob": 69.1,
+        "injury_penalty": 8.0,
+        "injuries": [
+          "Jakob Chychrun (D) \u2014 Injured Reserve",
+          "Jordan Kyrou (RW) \u2014 Injured Reserve"
+        ]
+      },
+      "away": {
+        "name": "Detroit Red Wings",
+        "record": "11-17-5",
+        "win_prob": 30.9,
+        "injury_penalty": 13.5,
+        "injuries": [
+          "Sam Montembeault (G) \u2014 Injured Reserve",
+          "Michael Rasmussen (C) \u2014 Out",
+          "John Gibson (G) \u2014 Day-To-Day",
+          "Mason Appleton (C) \u2014 Injured Reserve"
+        ]
+      },
+      "pick": "Washington Capitals",
+      "confidence": 69.1
+    },
+    {
+      "sport": "NHL",
+      "date": "2026-12-18T00:00Z",
+      "status": "12/17 - 7:00 PM EST",
+      "state": "pre",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "Columbus Blue Jackets -1.5",
+        "total": "O/U 6.5",
+        "home_ml": "-192",
+        "away_ml": "+160",
+        "home_spread": -1.5,
+        "spread_odds": "+130",
+        "total_odds": "-102",
+        "home_spread_odds": "+130",
+        "away_spread_odds": "-155",
+        "over_odds": "-102",
+        "under_odds": "-118"
+      },
+      "edge": {
+        "team": "Seattle Kraken",
+        "edge_pct": 7.0,
+        "implied_pct": 38.5,
+        "is_value": false
+      },
+      "projections": {
+        "proj_home": 3.2,
+        "proj_away": 2.8,
+        "proj_margin": 0.5,
+        "proj_total": 6.0,
+        "spread_pick": "Seattle Kraken +1.5",
+        "spread_edge": -1.0,
+        "total_pick": "UNDER 6.5",
+        "total_edge": -0.5
+      },
+      "home": {
+        "name": "Columbus Blue Jackets",
+        "record": "14-17-1",
+        "win_prob": 54.6,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "away": {
+        "name": "Seattle Kraken",
+        "record": "15-13-4",
+        "win_prob": 45.4,
+        "injury_penalty": 12.0,
+        "injuries": [
+          "Mackie Samoskevich (RW) \u2014 Injured Reserve",
+          "Berkly Catton (C) \u2014 Injured Reserve",
+          "Jared McCann (LW) \u2014 Injured Reserve"
+        ]
+      },
+      "pick": "Columbus Blue Jackets",
+      "confidence": 54.6
+    },
+    {
+      "sport": "NHL",
+      "date": "2026-12-18T00:30Z",
+      "status": "12/17 - 7:30 PM EST",
+      "state": "pre",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "New Jersey Devils -1.5",
+        "total": "O/U 6.5",
+        "home_ml": "-230",
+        "away_ml": "+190",
+        "home_spread": -1.5,
+        "spread_odds": "+114",
+        "total_odds": "+102",
+        "home_spread_odds": "+114",
+        "away_spread_odds": "-135",
+        "over_odds": "+102",
+        "under_odds": "-122"
+      },
+      "edge": {
+        "team": "New Jersey Devils",
+        "edge_pct": 9.5,
+        "implied_pct": 69.7,
+        "is_value": false
+      },
+      "projections": {
+        "proj_home": 3.2,
+        "proj_away": 2.3,
+        "proj_margin": 0.9,
+        "proj_total": 5.6,
+        "spread_pick": "Toronto Maple Leafs +1.5",
+        "spread_edge": -0.6,
+        "total_pick": "UNDER 6.5",
+        "total_edge": -0.9
+      },
+      "home": {
+        "name": "New Jersey Devils",
+        "record": "25-9-0",
+        "win_prob": 79.2,
+        "injury_penalty": 12.0,
+        "injuries": [
+          "Brett Pesce (D) \u2014 Injured Reserve",
+          "Cody Glass (C) \u2014 Injured Reserve",
+          "Johnathan Kovacevic (D) \u2014 Injured Reserve"
+        ]
+      },
+      "away": {
+        "name": "Toronto Maple Leafs",
+        "record": "12-17-6",
+        "win_prob": 20.8,
+        "injury_penalty": 22.0,
+        "injuries": [
+          "Chris Tanev (D) \u2014 Injured Reserve",
+          "Miles Wood (LW) \u2014 Injured Reserve",
+          "Marshall Rifai (D) \u2014 Injured Reserve",
+          "Max Domi (C) \u2014 Injured Reserve",
+          "Cade Webber (D) \u2014 Injured Reserve",
+          "Elvis Merzlikins (G) \u2014 Injured Reserve",
+          "William Villeneuve (D) \u2014 Injured Reserve"
+        ]
+      },
+      "pick": "New Jersey Devils",
+      "confidence": 79.2
+    },
+    {
+      "sport": "NHL",
+      "date": "2026-12-18T01:00Z",
+      "status": "12/17 - 8:00 PM EST",
+      "state": "pre",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "Edmonton Oilers -1.5",
+        "total": "O/U 5.5",
+        "home_ml": "-110",
+        "away_ml": "-110",
+        "home_spread": -1.5,
+        "spread_odds": "+235",
+        "total_odds": "-112",
+        "home_spread_odds": "+235",
+        "away_spread_odds": "-290",
+        "over_odds": "-112",
+        "under_odds": "-108"
+      },
+      "edge": {
+        "team": "Edmonton Oilers",
+        "edge_pct": 4.6,
+        "implied_pct": 52.4,
         "is_value": false
       },
       "projections": {
         "proj_home": 3.1,
-        "proj_away": 2.1,
-        "proj_margin": 1.0,
-        "proj_total": 5.1,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
+        "proj_away": 2.8,
+        "proj_margin": 0.3,
+        "proj_total": 5.9,
+        "spread_pick": "Dallas Stars +1.5",
+        "spread_edge": -1.2,
+        "total_pick": "OVER 5.5",
+        "total_edge": 0.4
       },
       "home": {
-        "name": "Anaheim Ducks",
-        "record": "17-16-3",
-        "win_prob": 80.1,
-        "injury_penalty": 9.5,
+        "name": "Edmonton Oilers",
+        "record": "24-8-4",
+        "win_prob": 57.0,
+        "injury_penalty": 17.5,
         "injuries": [
-          "Jeff Malott (LW) \u2014 Day-To-Day",
-          "Troy Terry (RW) \u2014 Out",
-          "Tim Washe (C) \u2014 Injured Reserve"
+          "Frederik Andersen (G) \u2014 Injured Reserve",
+          "Trent Frederic (C) \u2014 Day-To-Day",
+          "Mattias Janmark (C) \u2014 Injured Reserve",
+          "Zach Hyman (LW) \u2014 Injured Reserve",
+          "Filip Hallander (C) \u2014 Injured Reserve"
         ]
       },
       "away": {
-        "name": "Vancouver Canucks",
-        "record": "7-28-2",
-        "win_prob": 19.9,
-        "injury_penalty": 22.0,
+        "name": "Dallas Stars",
+        "record": "20-10-2",
+        "win_prob": 43.0,
+        "injury_penalty": 16.0,
         "injuries": [
-          "Tom Willander (D) \u2014 Day-To-Day",
-          "Elias Pettersson (C) \u2014 Day-To-Day",
-          "Jake DeBrusk (LW) \u2014 Injured Reserve",
-          "Zeev Buium (D) \u2014 Injured Reserve",
-          "Filip Chytil (C) \u2014 Injured Reserve",
-          "Guillaume Brisebois (D) \u2014 Injured Reserve",
-          "Mackenzie MacEachern (LW) \u2014 Injured Reserve",
-          "Thatcher Demko (G) \u2014 Injured Reserve"
+          "Tyler Myers (D) \u2014 Out",
+          "Radek Faksa (C) \u2014 Injured Reserve",
+          "Matt Duchene (C) \u2014 Injured Reserve",
+          "Lian Bichsel (D) \u2014 Injured Reserve"
         ]
       },
-      "pick": "Anaheim Ducks",
-      "confidence": 80.1
+      "pick": "Edmonton Oilers",
+      "confidence": 57.0
     },
     {
       "sport": "NHL",
-      "date": "2026-12-17T03:00Z",
-      "status": "Final/SO",
+      "date": "2026-12-18T02:00Z",
+      "status": "12/17 - 9:00 PM EST",
+      "state": "pre",
       "odds": {
-        "provider": null,
-        "spread": "N/A",
-        "total": "N/A",
-        "home_ml": "N/A",
-        "away_ml": "N/A"
+        "provider": "DraftKings",
+        "spread": "Carolina Hurricanes -1.5",
+        "total": "O/U 6.5",
+        "home_ml": "+164",
+        "away_ml": "-198",
+        "home_spread": 1.5,
+        "spread_odds": "-142",
+        "total_odds": "-102",
+        "home_spread_odds": "-142",
+        "away_spread_odds": "+120",
+        "over_odds": "-102",
+        "under_odds": "-118"
       },
       "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
+        "team": "Carolina Hurricanes",
+        "edge_pct": 8.7,
+        "implied_pct": 66.4,
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.4,
-        "proj_away": 2.8,
-        "proj_margin": 0.6,
-        "proj_total": 6.2,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
+        "proj_home": 3.1,
+        "proj_away": 3.5,
+        "proj_margin": -0.4,
+        "proj_total": 6.6,
+        "spread_pick": "Utah Mammoth +1.5",
+        "spread_edge": 1.1,
+        "total_pick": "Lean OVER 6.5",
+        "total_edge": 0.1
       },
       "home": {
-        "name": "Vegas Golden Knights",
-        "record": "19-8-8",
-        "win_prob": 69.1,
-        "injury_penalty": 5.5,
+        "name": "Utah Mammoth",
+        "record": "19-13-4",
+        "win_prob": 24.9,
+        "injury_penalty": 12.0,
         "injuries": [
-          "Victor Olofsson (LW) \u2014 Day-To-Day",
-          "Brett Howden (C) \u2014 Injured Reserve"
+          "Mikhail Sergachev (D) \u2014 Injured Reserve",
+          "Michael Carcone (LW) \u2014 Injured Reserve",
+          "Maveric Lamoureux (D) \u2014 Injured Reserve"
         ]
       },
       "away": {
-        "name": "San Jose Sharks",
-        "record": "17-18-3",
-        "win_prob": 30.9,
-        "injury_penalty": 8.0,
-        "injuries": [
-          "Igor Chernyshov (LW) \u2014 Injured Reserve",
-          "Quentin Musty (LW) \u2014 Injured Reserve"
-        ]
+        "name": "Carolina Hurricanes",
+        "record": "26-4-3",
+        "win_prob": 75.1,
+        "injury_penalty": 0.0,
+        "injuries": []
       },
-      "pick": "Vegas Golden Knights",
-      "confidence": 69.1
+      "pick": "Carolina Hurricanes",
+      "confidence": 75.1
     }
   ],
-  "best_plays": [],
-  "best_plays_locked_at": null,
+  "best_plays": [
+    {
+      "sport": "NHL",
+      "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
+      "status": "12/17 - 7:00 PM EST",
+      "market": "SPREAD",
+      "pick": "Los Angeles Kings +1.5 (-245)",
+      "edge_label": "+1.9 goals vs line",
+      "reason": "Line: Pittsburgh Penguins -1.5 \u00b7 Proj margin -0.4",
+      "score": 19.0,
+      "is_top": true
+    },
+    {
+      "sport": "NHL",
+      "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
+      "status": "12/17 - 7:00 PM EST",
+      "market": "ML",
+      "pick": "Los Angeles Kings (+102)",
+      "edge_label": "+15.5% edge",
+      "reason": "Model 65.0% vs implied 49.5%",
+      "score": 18.6,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Atlanta Hawks @ Denver Nuggets",
+      "status": "12/17 - 9:00 PM EST",
+      "market": "TOTAL",
+      "pick": "UNDER 233.5 (-115)",
+      "edge_label": "+9.6 pts vs O/U",
+      "reason": "Line: O/U 233.5 \u00b7 Proj total 223.9",
+      "score": 17.28,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Portland Trail Blazers @ Indiana Pacers",
+      "status": "12/17 - 7:00 PM EST",
+      "market": "TOTAL",
+      "pick": "UNDER 227.5 (-112)",
+      "edge_label": "+8.7 pts vs O/U",
+      "reason": "Line: O/U 227.5 \u00b7 Proj total 218.8",
+      "score": 15.66,
+      "is_top": true
+    },
+    {
+      "sport": "NHL",
+      "matchup": "Calgary Flames @ Tampa Bay Lightning",
+      "status": "12/17 - 7:00 PM EST",
+      "market": "SPREAD",
+      "pick": "Calgary Flames +1.5 (-127)",
+      "edge_label": "+1.4 goals vs line",
+      "reason": "Line: Tampa Bay Lightning -1.5 \u00b7 Proj margin +0.1",
+      "score": 14.0,
+      "is_top": true
+    },
+    {
+      "sport": "NHL",
+      "matchup": "Calgary Flames @ Tampa Bay Lightning",
+      "status": "12/17 - 7:00 PM EST",
+      "market": "ML",
+      "pick": "Calgary Flames (+205)",
+      "edge_label": "+11.0% edge",
+      "reason": "Model 43.8% vs implied 32.8%",
+      "score": 13.2,
+      "is_top": true
+    },
+    {
+      "sport": "NHL",
+      "matchup": "St. Louis Blues @ Boston Bruins",
+      "status": "12/17 - 7:00 PM EST",
+      "market": "SPREAD",
+      "pick": "St. Louis Blues +1.5 (-218)",
+      "edge_label": "+1.3 goals vs line",
+      "reason": "Line: Boston Bruins -1.5 \u00b7 Proj margin +0.2",
+      "score": 13.0,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Dallas Mavericks @ Philadelphia 76ers",
+      "status": "12/17 - 7:00 PM EST",
+      "market": "ML",
+      "pick": "Dallas Mavericks (+275)",
+      "edge_label": "+10.7% edge",
+      "reason": "Model 37.4% vs implied 26.7%",
+      "score": 12.84,
+      "is_top": true
+    }
+  ],
+  "best_plays_locked_at": "2026-12-17 16:36 UTC",
   "pnl": {
     "wins": 5,
     "losses": 3,
     "pushes": 0,
-    "pending": 0,
+    "pending": 8,
     "win_pct": 62.5,
     "units": 2.37,
     "roi_pct": 29.6,
     "recent": [
+      {
+        "id": "2026-12-17|NBA|ML|Dallas Mavericks @ Philadelphia 76ers",
+        "date": "2026-12-17",
+        "sport": "NBA",
+        "market": "ML",
+        "matchup": "Dallas Mavericks @ Philadelphia 76ers",
+        "pick": "Dallas Mavericks (+275)",
+        "odds": "+275",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-17|NHL|SPREAD|St. Louis Blues @ Boston Bruins",
+        "date": "2026-12-17",
+        "sport": "NHL",
+        "market": "SPREAD",
+        "matchup": "St. Louis Blues @ Boston Bruins",
+        "pick": "St. Louis Blues +1.5 (-218)",
+        "odds": "-218",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-17|NHL|ML|Calgary Flames @ Tampa Bay Lightning",
+        "date": "2026-12-17",
+        "sport": "NHL",
+        "market": "ML",
+        "matchup": "Calgary Flames @ Tampa Bay Lightning",
+        "pick": "Calgary Flames (+205)",
+        "odds": "+205",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-17|NHL|SPREAD|Calgary Flames @ Tampa Bay Lightning",
+        "date": "2026-12-17",
+        "sport": "NHL",
+        "market": "SPREAD",
+        "matchup": "Calgary Flames @ Tampa Bay Lightning",
+        "pick": "Calgary Flames +1.5 (-127)",
+        "odds": "-127",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-17|NBA|TOTAL|Portland Trail Blazers @ Indiana Pacers",
+        "date": "2026-12-17",
+        "sport": "NBA",
+        "market": "TOTAL",
+        "matchup": "Portland Trail Blazers @ Indiana Pacers",
+        "pick": "UNDER 227.5 (-112)",
+        "odds": "-112",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-17|NBA|TOTAL|Atlanta Hawks @ Denver Nuggets",
+        "date": "2026-12-17",
+        "sport": "NBA",
+        "market": "TOTAL",
+        "matchup": "Atlanta Hawks @ Denver Nuggets",
+        "pick": "UNDER 233.5 (-115)",
+        "odds": "-115",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-17|NHL|ML|Los Angeles Kings @ Pittsburgh Penguins",
+        "date": "2026-12-17",
+        "sport": "NHL",
+        "market": "ML",
+        "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
+        "pick": "Los Angeles Kings (+102)",
+        "odds": "+102",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-17|NHL|SPREAD|Los Angeles Kings @ Pittsburgh Penguins",
+        "date": "2026-12-17",
+        "sport": "NHL",
+        "market": "SPREAD",
+        "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
+        "pick": "Los Angeles Kings +1.5 (-245)",
+        "odds": "-245",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
       {
         "id": "2026-12-16|NBA|SPREAD|San Antonio Spurs @ Toronto Raptors",
         "date": "2026-12-16",

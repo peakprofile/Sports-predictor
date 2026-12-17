@@ -86,5 +86,93 @@
     "odds": "-114",
     "status": "WIN",
     "profit_units": 0.88
+  },
+  {
+    "id": "2026-12-17|NHL|SPREAD|Los Angeles Kings @ Pittsburgh Penguins",
+    "date": "2026-12-17",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
+    "pick": "Los Angeles Kings +1.5 (-245)",
+    "odds": "-245",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-17|NHL|ML|Los Angeles Kings @ Pittsburgh Penguins",
+    "date": "2026-12-17",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
+    "pick": "Los Angeles Kings (+102)",
+    "odds": "+102",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-17|NBA|TOTAL|Atlanta Hawks @ Denver Nuggets",
+    "date": "2026-12-17",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Atlanta Hawks @ Denver Nuggets",
+    "pick": "UNDER 233.5 (-115)",
+    "odds": "-115",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-17|NBA|TOTAL|Portland Trail Blazers @ Indiana Pacers",
+    "date": "2026-12-17",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Portland Trail Blazers @ Indiana Pacers",
+    "pick": "UNDER 227.5 (-112)",
+    "odds": "-112",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-17|NHL|SPREAD|Calgary Flames @ Tampa Bay Lightning",
+    "date": "2026-12-17",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Calgary Flames @ Tampa Bay Lightning",
+    "pick": "Calgary Flames +1.5 (-127)",
+    "odds": "-127",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-17|NHL|ML|Calgary Flames @ Tampa Bay Lightning",
+    "date": "2026-12-17",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Calgary Flames @ Tampa Bay Lightning",
+    "pick": "Calgary Flames (+205)",
+    "odds": "+205",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-17|NHL|SPREAD|St. Louis Blues @ Boston Bruins",
+    "date": "2026-12-17",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "St. Louis Blues @ Boston Bruins",
+    "pick": "St. Louis Blues +1.5 (-218)",
+    "odds": "-218",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-17|NBA|ML|Dallas Mavericks @ Philadelphia 76ers",
+    "date": "2026-12-17",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Dallas Mavericks @ Philadelphia 76ers",
+    "pick": "Dallas Mavericks (+275)",
+    "odds": "+275",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
