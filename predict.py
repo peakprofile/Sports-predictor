@@ -2,6 +2,7 @@ import json
 import math
 import os
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 import re
 import urllib.request
 
@@ -598,7 +599,7 @@ def build_predictions() -> dict:
                 "confidence": confidence,
             })
 
-    today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today_str = datetime.now(ZoneInfo("America/Toronto")).strftime("%Y-%m-%d")
     locked_data = None
 
     if os.path.exists(LOCKED_PLAYS_PATH):
