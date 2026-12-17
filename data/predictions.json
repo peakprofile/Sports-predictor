@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 20:31 UTC",
+  "updated_at": "2026-12-17 22:29 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -8,22 +8,22 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "POR -2.5",
+        "spread": "POR -1.5",
         "total": "O/U 227.5",
-        "home_ml": "+113",
-        "away_ml": "-134",
-        "home_spread": 2.5,
-        "spread_odds": "-115",
-        "total_odds": "-112",
-        "home_spread_odds": "-115",
-        "away_spread_odds": "-105",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "home_ml": "+105",
+        "away_ml": "-124",
+        "home_spread": 1.5,
+        "spread_odds": "-106",
+        "total_odds": "-108",
+        "home_spread_odds": "-106",
+        "away_spread_odds": "-114",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "Portland Trail Blazers",
-        "edge_pct": 3.0,
-        "implied_pct": 57.3,
+        "edge_pct": 4.9,
+        "implied_pct": 55.4,
         "is_value": false
       },
       "projections": {
@@ -31,8 +31,8 @@
         "proj_away": 108.7,
         "proj_margin": -0.6,
         "proj_total": 216.9,
-        "spread_pick": "Indiana Pacers +2.5",
-        "spread_edge": 1.9,
+        "spread_pick": "Indiana Pacers +1.5",
+        "spread_edge": 0.9,
         "total_pick": "UNDER 227.5",
         "total_edge": -10.6
       },
@@ -72,42 +72,41 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "PHI -8.5",
-        "total": "O/U 224.5",
-        "home_ml": "-323",
-        "away_ml": "+260",
-        "home_spread": -8.5,
-        "spread_odds": "-108",
-        "total_odds": "-110",
-        "home_spread_odds": "-108",
-        "away_spread_odds": "-112",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "spread": "PHI -7.5",
+        "total": "O/U 223.5",
+        "home_ml": "-331",
+        "away_ml": "+266",
+        "home_spread": -7.5,
+        "spread_odds": "-116",
+        "total_odds": "-112",
+        "home_spread_odds": "-116",
+        "away_spread_odds": "-104",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Dallas Mavericks",
-        "edge_pct": 9.6,
-        "implied_pct": 27.8,
-        "is_value": false
+        "edge_pct": 10.8,
+        "implied_pct": 27.3,
+        "is_value": true
       },
       "projections": {
-        "proj_home": 114.2,
+        "proj_home": 113.9,
         "proj_away": 108.5,
-        "proj_margin": 5.7,
-        "proj_total": 222.7,
-        "spread_pick": "Dallas Mavericks +8.5",
-        "spread_edge": -2.8,
-        "total_pick": "UNDER 224.5",
-        "total_edge": -1.8
+        "proj_margin": 5.4,
+        "proj_total": 222.4,
+        "spread_pick": "Dallas Mavericks +7.5",
+        "spread_edge": -2.1,
+        "total_pick": "UNDER 223.5",
+        "total_edge": -1.1
       },
       "home": {
         "name": "Philadelphia 76ers",
         "record": "18-9",
-        "win_prob": 62.6,
-        "injury_penalty": 15.0,
+        "win_prob": 61.9,
+        "injury_penalty": 16.0,
         "injuries": [
-          "Labaron Philon Jr. (G) \u2014 Day-To-Day",
-          "Jabari Walker (F) \u2014 Day-To-Day",
+          "Jabari Walker (F) \u2014 Out",
           "Jaylen Brown (G) \u2014 Out",
           "Dean Wade (F) \u2014 Out",
           "Ariel Hukporti (C) \u2014 Out"
@@ -116,7 +115,7 @@
       "away": {
         "name": "Dallas Mavericks",
         "record": "15-10",
-        "win_prob": 37.4,
+        "win_prob": 38.1,
         "injury_penalty": 22.0,
         "injuries": [
           "Sergio de Larrea (F) \u2014 Out",
@@ -129,7 +128,7 @@
         ]
       },
       "pick": "Philadelphia 76ers",
-      "confidence": 62.6
+      "confidence": 61.9
     },
     {
       "sport": "NBA",
@@ -329,11 +328,11 @@
         "away_ml": "+102",
         "home_spread": -1.5,
         "spread_odds": "+200",
-        "total_odds": "+102",
+        "total_odds": "+100",
         "home_spread_odds": "+200",
         "away_spread_odds": "-245",
-        "over_odds": "+102",
-        "under_odds": "-122"
+        "over_odds": "+100",
+        "under_odds": "-120"
       },
       "edge": {
         "team": "Los Angeles Kings",
@@ -381,10 +380,10 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "WSH -180",
+        "spread": "WSH -175",
         "total": "O/U 6.5",
-        "home_ml": "-180",
-        "away_ml": "+150",
+        "home_ml": "-175",
+        "away_ml": "+145",
         "home_spread": -1.5,
         "spread_odds": "+140",
         "total_odds": "+105",
@@ -395,8 +394,8 @@
       },
       "edge": {
         "team": "Washington Capitals",
-        "edge_pct": 4.8,
-        "implied_pct": 64.3,
+        "edge_pct": 5.4,
+        "implied_pct": 63.6,
         "is_value": false
       },
       "projections": {
@@ -447,11 +446,11 @@
         "away_ml": "+160",
         "home_spread": -1.5,
         "spread_odds": "+130",
-        "total_odds": "-105",
+        "total_odds": "+100",
         "home_spread_odds": "+130",
         "away_spread_odds": "-155",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "over_odds": "+100",
+        "under_odds": "-120"
       },
       "edge": {
         "team": "Seattle Kraken",
@@ -501,10 +500,10 @@
         "home_ml": "-205",
         "away_ml": "+170",
         "home_spread": -1.5,
-        "spread_odds": "+114",
+        "spread_odds": "+120",
         "total_odds": "+105",
-        "home_spread_odds": "+114",
-        "away_spread_odds": "-135",
+        "home_spread_odds": "+120",
+        "away_spread_odds": "-142",
         "over_odds": "+105",
         "under_odds": "-125"
       },
@@ -563,10 +562,10 @@
         "home_ml": "-118",
         "away_ml": "-102",
         "home_spread": -1.5,
-        "spread_odds": "+225",
+        "spread_odds": "+215",
         "total_odds": "-122",
-        "home_spread_odds": "+225",
-        "away_spread_odds": "-278",
+        "home_spread_odds": "+215",
+        "away_spread_odds": "-265",
         "over_odds": "-122",
         "under_odds": "+102"
       },
@@ -592,9 +591,9 @@
         "win_prob": 55.1,
         "injury_penalty": 20.0,
         "injuries": [
-          "Trent Frederic (C) \u2014 Out",
-          "Frederik Andersen (G) \u2014 Injured Reserve",
+          "Trent Frederic (C) \u2014 Injured Reserve",
           "Mattias Janmark (C) \u2014 Injured Reserve",
+          "Frederik Andersen (G) \u2014 Injured Reserve",
           "Zach Hyman (LW) \u2014 Injured Reserve",
           "Filip Hallander (C) \u2014 Injured Reserve"
         ]
@@ -621,22 +620,22 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "CAR -198",
+        "spread": "CAR -192",
         "total": "O/U 6.5",
-        "home_ml": "+164",
-        "away_ml": "-198",
+        "home_ml": "+160",
+        "away_ml": "-192",
         "home_spread": 1.5,
-        "spread_odds": "-148",
+        "spread_odds": "-155",
         "total_odds": "-108",
-        "home_spread_odds": "-148",
-        "away_spread_odds": "+124",
+        "home_spread_odds": "-155",
+        "away_spread_odds": "+130",
         "over_odds": "-108",
         "under_odds": "-112"
       },
       "edge": {
         "team": "Carolina Hurricanes",
-        "edge_pct": 8.7,
-        "implied_pct": 66.4,
+        "edge_pct": 9.3,
+        "implied_pct": 65.8,
         "is_value": false
       },
       "projections": {
@@ -772,180 +771,180 @@
     "roi_pct": 29.6,
     "recent": [
       {
-        "id": "2026-12-17|NBA|ML|Dallas Mavericks @ Philadelphia 76ers",
         "date": "2026-12-17",
-        "sport": "NBA",
+        "id": "2026-12-17|NBA|ML|Dallas Mavericks @ Philadelphia 76ers",
         "market": "ML",
         "matchup": "Dallas Mavericks @ Philadelphia 76ers",
-        "pick": "Dallas Mavericks (+275)",
         "odds": "+275",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "pick": "Dallas Mavericks (+275)",
+        "profit_units": 0.0,
+        "sport": "NBA",
+        "status": "PENDING"
       },
       {
-        "id": "2026-12-17|NHL|SPREAD|St. Louis Blues @ Boston Bruins",
         "date": "2026-12-17",
+        "id": "2026-12-17|NHL|SPREAD|Dallas Stars @ Edmonton Oilers",
+        "market": "SPREAD",
+        "matchup": "Dallas Stars @ Edmonton Oilers",
+        "odds": "-278",
+        "pick": "Dallas Stars +1.5 (-278)",
+        "profit_units": 0.0,
         "sport": "NHL",
+        "status": "PENDING"
+      },
+      {
+        "date": "2026-12-17",
+        "id": "2026-12-17|NHL|SPREAD|St. Louis Blues @ Boston Bruins",
         "market": "SPREAD",
         "matchup": "St. Louis Blues @ Boston Bruins",
-        "pick": "St. Louis Blues +1.5 (-218)",
         "odds": "-218",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "pick": "St. Louis Blues +1.5 (-218)",
+        "profit_units": 0.0,
+        "sport": "NHL",
+        "status": "PENDING"
       },
       {
-        "id": "2026-12-17|NHL|ML|Calgary Flames @ Tampa Bay Lightning",
         "date": "2026-12-17",
-        "sport": "NHL",
+        "id": "2026-12-17|NHL|ML|Toronto Maple Leafs @ New Jersey Devils",
         "market": "ML",
-        "matchup": "Calgary Flames @ Tampa Bay Lightning",
-        "pick": "Calgary Flames (+205)",
-        "odds": "+205",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "matchup": "Toronto Maple Leafs @ New Jersey Devils",
+        "odds": "-205",
+        "pick": "New Jersey Devils (-205)",
+        "profit_units": 0.0,
+        "sport": "NHL",
+        "status": "PENDING"
       },
       {
-        "id": "2026-12-17|NHL|SPREAD|Calgary Flames @ Tampa Bay Lightning",
         "date": "2026-12-17",
-        "sport": "NHL",
+        "id": "2026-12-17|NHL|SPREAD|Calgary Flames @ Tampa Bay Lightning",
         "market": "SPREAD",
         "matchup": "Calgary Flames @ Tampa Bay Lightning",
-        "pick": "Calgary Flames +1.5 (-127)",
         "odds": "-127",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "pick": "Calgary Flames +1.5 (-127)",
+        "profit_units": 0.0,
+        "sport": "NHL",
+        "status": "PENDING"
       },
       {
-        "id": "2026-12-17|NBA|TOTAL|Portland Trail Blazers @ Indiana Pacers",
         "date": "2026-12-17",
-        "sport": "NBA",
+        "id": "2026-12-17|NBA|TOTAL|Portland Trail Blazers @ Indiana Pacers",
         "market": "TOTAL",
         "matchup": "Portland Trail Blazers @ Indiana Pacers",
-        "pick": "UNDER 227.5 (-112)",
         "odds": "-112",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "pick": "UNDER 227.5 (-112)",
+        "profit_units": 0.0,
+        "sport": "NBA",
+        "status": "PENDING"
       },
       {
-        "id": "2026-12-17|NBA|TOTAL|Atlanta Hawks @ Denver Nuggets",
         "date": "2026-12-17",
-        "sport": "NBA",
+        "id": "2026-12-17|NBA|TOTAL|Atlanta Hawks @ Denver Nuggets",
         "market": "TOTAL",
         "matchup": "Atlanta Hawks @ Denver Nuggets",
-        "pick": "UNDER 233.5 (-115)",
         "odds": "-115",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "pick": "UNDER 233.5 (-115)",
+        "profit_units": 0.0,
+        "sport": "NBA",
+        "status": "PENDING"
       },
       {
-        "id": "2026-12-17|NHL|ML|Los Angeles Kings @ Pittsburgh Penguins",
         "date": "2026-12-17",
-        "sport": "NHL",
-        "market": "ML",
-        "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
-        "pick": "Los Angeles Kings (+102)",
-        "odds": "+102",
-        "status": "PENDING",
-        "profit_units": 0.0
-      },
-      {
         "id": "2026-12-17|NHL|SPREAD|Los Angeles Kings @ Pittsburgh Penguins",
-        "date": "2026-12-17",
-        "sport": "NHL",
         "market": "SPREAD",
         "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
-        "pick": "Los Angeles Kings +1.5 (-245)",
         "odds": "-245",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "pick": "Los Angeles Kings +1.5 (-245)",
+        "profit_units": 0.0,
+        "sport": "NHL",
+        "status": "PENDING"
       },
       {
-        "id": "2026-12-16|NBA|SPREAD|San Antonio Spurs @ Toronto Raptors",
         "date": "2026-12-16",
-        "sport": "NBA",
+        "id": "2026-12-16|NBA|SPREAD|San Antonio Spurs @ Toronto Raptors",
         "market": "SPREAD",
         "matchup": "San Antonio Spurs @ Toronto Raptors",
-        "pick": "San Antonio Spurs +4.5 (-114)",
         "odds": "-114",
-        "status": "WIN",
-        "profit_units": 0.88
+        "pick": "San Antonio Spurs +4.5 (-114)",
+        "profit_units": 0.88,
+        "sport": "NBA",
+        "status": "WIN"
       },
       {
-        "id": "2026-12-16|NBA|TOTAL|Golden State Warriors @ Indiana Pacers",
         "date": "2026-12-16",
-        "sport": "NBA",
+        "id": "2026-12-16|NBA|TOTAL|Golden State Warriors @ Indiana Pacers",
         "market": "TOTAL",
         "matchup": "Golden State Warriors @ Indiana Pacers",
-        "pick": "UNDER 227.5 (-113)",
         "odds": "-113",
-        "status": "LOSS",
-        "profit_units": -1.0
+        "pick": "UNDER 227.5 (-113)",
+        "profit_units": -1.0,
+        "sport": "NBA",
+        "status": "LOSS"
       },
       {
-        "id": "2026-12-16|NBA|ML|Los Angeles Lakers @ Minnesota Timberwolves",
         "date": "2026-12-16",
-        "sport": "NBA",
+        "id": "2026-12-16|NBA|ML|Los Angeles Lakers @ Minnesota Timberwolves",
         "market": "ML",
         "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
-        "pick": "Los Angeles Lakers (+130)",
         "odds": "+130",
-        "status": "WIN",
-        "profit_units": 1.3
+        "pick": "Los Angeles Lakers (+130)",
+        "profit_units": 1.3,
+        "sport": "NBA",
+        "status": "WIN"
       },
       {
-        "id": "2026-12-16|NBA|SPREAD|Dallas Mavericks @ Brooklyn Nets",
         "date": "2026-12-16",
-        "sport": "NBA",
+        "id": "2026-12-16|NBA|SPREAD|Dallas Mavericks @ Brooklyn Nets",
         "market": "SPREAD",
         "matchup": "Dallas Mavericks @ Brooklyn Nets",
-        "pick": "Brooklyn Nets +4.5 (-105)",
         "odds": "-105",
-        "status": "LOSS",
-        "profit_units": -1.0
+        "pick": "Brooklyn Nets +4.5 (-105)",
+        "profit_units": -1.0,
+        "sport": "NBA",
+        "status": "LOSS"
       },
       {
-        "id": "2026-12-16|NBA|SPREAD|Sacramento Kings @ Oklahoma City Thunder",
         "date": "2026-12-16",
-        "sport": "NBA",
+        "id": "2026-12-16|NBA|SPREAD|Sacramento Kings @ Oklahoma City Thunder",
         "market": "SPREAD",
         "matchup": "Sacramento Kings @ Oklahoma City Thunder",
-        "pick": "Sacramento Kings +14.5 (-116)",
         "odds": "-116",
-        "status": "WIN",
-        "profit_units": 0.86
+        "pick": "Sacramento Kings +14.5 (-116)",
+        "profit_units": 0.86,
+        "sport": "NBA",
+        "status": "WIN"
       },
       {
-        "id": "2026-12-16|NBA|ML|Golden State Warriors @ Indiana Pacers",
         "date": "2026-12-16",
-        "sport": "NBA",
+        "id": "2026-12-16|NBA|ML|Golden State Warriors @ Indiana Pacers",
         "market": "ML",
         "matchup": "Golden State Warriors @ Indiana Pacers",
-        "pick": "Golden State Warriors (+205)",
         "odds": "+205",
-        "status": "LOSS",
-        "profit_units": -1.0
+        "pick": "Golden State Warriors (+205)",
+        "profit_units": -1.0,
+        "sport": "NBA",
+        "status": "LOSS"
       },
       {
-        "id": "2026-12-16|NBA|TOTAL|Utah Jazz @ Chicago Bulls",
         "date": "2026-12-16",
-        "sport": "NBA",
+        "id": "2026-12-16|NBA|TOTAL|Utah Jazz @ Chicago Bulls",
         "market": "TOTAL",
         "matchup": "Utah Jazz @ Chicago Bulls",
-        "pick": "UNDER 237.5 (-113)",
         "odds": "-113",
-        "status": "WIN",
-        "profit_units": 0.88
+        "pick": "UNDER 237.5 (-113)",
+        "profit_units": 0.88,
+        "sport": "NBA",
+        "status": "WIN"
       },
       {
-        "id": "2026-12-16|NBA|ML|San Antonio Spurs @ Toronto Raptors",
         "date": "2026-12-16",
-        "sport": "NBA",
+        "id": "2026-12-16|NBA|ML|San Antonio Spurs @ Toronto Raptors",
         "market": "ML",
         "matchup": "San Antonio Spurs @ Toronto Raptors",
-        "pick": "San Antonio Spurs (+145)",
         "odds": "+145",
-        "status": "WIN",
-        "profit_units": 1.45
+        "pick": "San Antonio Spurs (+145)",
+        "profit_units": 1.45,
+        "sport": "NBA",
+        "status": "WIN"
       }
     ]
   }
