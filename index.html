@@ -78,6 +78,7 @@
   <script>
     let allGames = [];
     let bestPlays = [];
+    let pnlData = null;
 
     async function load() {
       const res = await fetch('data/predictions.json?t=' + Date.now());
@@ -86,6 +87,7 @@
       document.getElementById('updated').textContent = 'Updated: ' + data.updated_at + lockText;
       allGames = data.games || [];
       bestPlays = data.best_plays || [];
+      pnlData = data.pnl || null;
       renderBestPlays(bestPlays);
     }
 
@@ -93,7 +95,34 @@
       document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       if (view === 'BEST') renderBestPlays(bestPlays);
+      else if (view === 'PNL') renderPnL(pnlData);
       else renderGames(allGames);
+    }
+
+    function renderPnL(pnl) {
+      const el = document.getElementById('games');
+      if (!pnl) { el.innerHTML = '<div class="card">No history recorded yet.</div>'; return; }
+      const uClass = pnl.units > 0 ? 'pos' : pnl.units < 0 ? 'neg' : '';
+      const uText = (pnl.units > 0 ? '+' : '') + pnl.units.toFixed(2) + 'u';
+      const rows = (pnl.recent || []).map(h => `
+        <div class="card" style="padding:10px 12px; margin-bottom:8px;">
+          <div class="play-top">
+            <span>${h.date} · ${h.sport} · ${h.market}</span>
+            <span class="res-tag res-${h.status}">${h.status}${h.status === 'WIN' || h.status === 'LOSS' ? ` (${h.profit_units > 0 ? '+' : ''}${h.profit_units}u)` : ''}</span>
+          </div>
+          <div style="font-weight:700; font-size:0.92rem; margin:2px 0;">${h.pick}</div>
+          <div style="font-size:0.75rem; color:var(--muted);">${h.matchup}</div>
+        </div>
+      `).join('');
+
+      el.innerHTML = `
+        <div class="pnl-grid">
+          <div class="pnl-box"><div class="pnl-val">${pnl.wins}-${pnl.losses}-${pnl.pushes}</div><div class="pnl-lbl">Record (W-L-P)</div></div>
+          <div class="pnl-box"><div class="pnl-val ${uClass}">${uText}</div><div class="pnl-lbl">Net P&L</div></div>
+          <div class="pnl-box"><div class="pnl-val ${uClass}">${pnl.roi_pct}%</div><div class="pnl-lbl">ROI</div></div>
+        </div>
+        ${rows || '<div class="card">Locked plays will appear here once graded.</div>'}
+      `;
     }
 
     function renderBestPlays(plays) {
