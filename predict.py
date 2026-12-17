@@ -523,9 +523,22 @@ def build_best_plays(games: list, max_plays: int = 8) -> list:
                 "is_top": norm_score >= 5.0,
             })
 
-    # Sort strongest edge first and keep only the top plays
+    # Sort strongest edge first, then keep at most ONE play per game:
+    # ML + spread on the same team is the same bet twice, so a single
+    # result must never cost (or win) two slots on the card. The next
+    # strongest play from another game fills the freed slot instead.
     candidates.sort(key=lambda x: x["score"], reverse=True)
-    return candidates[:max_plays]
+    selected = []
+    seen_games = set()
+    for play in candidates:
+        game_key = (play["sport"], play["matchup"])
+        if game_key in seen_games:
+            continue
+        seen_games.add(game_key)
+        selected.append(play)
+        if len(selected) >= max_plays:
+            break
+    return selected
 
 
 def calc_profit_units(odds_str: str, result: str) -> float:
