@@ -772,6 +772,8 @@ def build_predictions() -> dict:
                     indent=2,
                 )
 
+    output["pnl"] = update_history_and_pnl(today_str, output["best_plays"], final_scores)
+
     with open("data/predictions.json", "w") as f:
         json.dump(output, f, indent=2)
     print(f"Saved {len(output['games'])} predictions.")
