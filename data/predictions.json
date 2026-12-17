@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 12:41 UTC",
+  "updated_at": "2026-12-17 14:35 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -759,10 +759,10 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 2.9,
+        "proj_home": 3.0,
         "proj_away": 2.7,
         "proj_margin": 0.3,
-        "proj_total": 5.6,
+        "proj_total": 5.7,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -771,20 +771,20 @@
       "home": {
         "name": "Colorado Avalanche",
         "record": "21-9-4",
-        "win_prob": 58.1,
-        "injury_penalty": 22.0,
+        "win_prob": 60.3,
+        "injury_penalty": 19.0,
         "injuries": [
+          "Mackenzie Blackwood (G) \u2014 Day-To-Day",
           "Trent Miner (G) \u2014 Out",
           "Logan O'Connor (RW) \u2014 Out",
           "Nathan MacKinnon (C) \u2014 Injured Reserve",
-          "Josh Manson (D) \u2014 Injured Reserve",
-          "Mackenzie Blackwood (G) \u2014 Out"
+          "Josh Manson (D) \u2014 Injured Reserve"
         ]
       },
       "away": {
         "name": "New York Islanders",
         "record": "15-12-7",
-        "win_prob": 41.9,
+        "win_prob": 39.7,
         "injury_penalty": 16.0,
         "injuries": [
           "Ryan Pulock (D) \u2014 Out",
@@ -794,7 +794,7 @@
         ]
       },
       "pick": "Colorado Avalanche",
-      "confidence": 58.1
+      "confidence": 60.3
     },
     {
       "sport": "NHL",
@@ -840,7 +840,7 @@
         "win_prob": 19.9,
         "injury_penalty": 22.0,
         "injuries": [
-          "Tom Willander (D) \u2014 Out",
+          "Tom Willander (D) \u2014 Day-To-Day",
           "Elias Pettersson (C) \u2014 Day-To-Day",
           "Jake DeBrusk (LW) \u2014 Injured Reserve",
           "Zeev Buium (D) \u2014 Injured Reserve",
@@ -871,10 +871,10 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.3,
+        "proj_home": 3.4,
         "proj_away": 2.8,
-        "proj_margin": 0.5,
-        "proj_total": 6.1,
+        "proj_margin": 0.6,
+        "proj_total": 6.2,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -883,17 +883,17 @@
       "home": {
         "name": "Vegas Golden Knights",
         "record": "19-8-8",
-        "win_prob": 67.5,
-        "injury_penalty": 8.0,
+        "win_prob": 69.1,
+        "injury_penalty": 5.5,
         "injuries": [
-          "Victor Olofsson (LW) \u2014 Out",
+          "Victor Olofsson (LW) \u2014 Day-To-Day",
           "Brett Howden (C) \u2014 Injured Reserve"
         ]
       },
       "away": {
         "name": "San Jose Sharks",
         "record": "17-18-3",
-        "win_prob": 32.5,
+        "win_prob": 30.9,
         "injury_penalty": 8.0,
         "injuries": [
           "Igor Chernyshov (LW) \u2014 Injured Reserve",
@@ -901,11 +901,11 @@
         ]
       },
       "pick": "Vegas Golden Knights",
-      "confidence": 67.5
+      "confidence": 69.1
     }
   ],
   "best_plays": [],
-  "best_plays_locked_at": null,
+  "best_plays_locked_at": "2026-12-17 14:35 UTC",
   "pnl": {
     "wins": 4,
     "losses": 4,
