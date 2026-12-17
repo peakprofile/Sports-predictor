@@ -1,7 +1,7 @@
 import json
 import math
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 import re
 import urllib.request
@@ -658,6 +658,29 @@ def update_history_and_pnl(today_str: str, locked_plays: list, final_scores: dic
     }
 
 
+def collect_final_scores(events: list, final_scores: dict) -> None:
+    """Record final scores from ESPN events into final_scores (for grading)."""
+    for event in events:
+        comp = event.get("competitions", [{}])[0]
+        competitors = comp.get("competitors", [])
+        if len(competitors) != 2:
+            continue
+        home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
+        away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
+        state = comp.get("status", {}).get("type", {}).get("state", "")
+        if state != "post":
+            continue
+        try:
+            home_name = home["team"]["displayName"]
+            away_name = away["team"]["displayName"]
+            h_score = float(home.get("score", 0))
+            a_score = float(away.get("score", 0))
+            m_key = f"{away_name} @ {home_name}".lower()
+            final_scores[m_key] = (away_name, home_name, a_score, h_score)
+        except Exception:
+            pass
+
+
 def build_predictions() -> dict:
     output = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
@@ -685,12 +708,29 @@ def build_predictions() -> dict:
             already_locked = False
     use_odds_api = lock_time_reached and not already_locked
 
+    # ESPN's undated scoreboard defaults to the previous night's slate in
+    # the morning, which left All Games showing last night's finals and
+    # starved the 9am lock of pre-game games. Pin the fetch to today's
+    # Toronto date; also pull yesterday's slate so last night's locked
+    # plays still grade from final scores.
+    yesterday_str = (now_toronto - timedelta(days=1)).strftime("%Y-%m-%d")
+
     for sport, cfg in LEAGUES.items():
         try:
-            scoreboard = fetch_json(cfg["scoreboard"])
+            scoreboard = fetch_json(
+                f"{cfg['scoreboard']}?dates={today_str.replace('-', '')}"
+            )
         except Exception as e:
             print(f"Error fetching {sport} scoreboard: {e}")
             continue
+
+        try:
+            yesterday_board = fetch_json(
+                f"{cfg['scoreboard']}?dates={yesterday_str.replace('-', '')}"
+            )
+            collect_final_scores(yesterday_board.get("events", []), final_scores)
+        except Exception as e:
+            print(f"Error fetching {sport} yesterday scoreboard (grading only): {e}")
 
         live_odds = fetch_the_odds_api(sport) if use_odds_api else {}
         star_multipliers = fetch_star_multipliers(cfg)
