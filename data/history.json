@@ -116,9 +116,9 @@
     "matchup": "Portland Trail Blazers @ Indiana Pacers",
     "odds": "-112",
     "pick": "UNDER 227.5 (-112)",
-    "profit_units": 0.0,
+    "profit_units": 0.89,
     "sport": "NBA",
-    "status": "PENDING"
+    "status": "WIN"
   },
   {
     "date": "2026-12-17",
@@ -149,9 +149,9 @@
     "matchup": "St. Louis Blues @ Boston Bruins",
     "odds": "-218",
     "pick": "St. Louis Blues +1.5 (-218)",
-    "profit_units": 0.0,
+    "profit_units": 0.46,
     "sport": "NHL",
-    "status": "PENDING"
+    "status": "WIN"
   },
   {
     "date": "2026-12-17",
@@ -171,8 +171,8 @@
     "matchup": "Dallas Mavericks @ Philadelphia 76ers",
     "odds": "+275",
     "pick": "Dallas Mavericks (+275)",
-    "profit_units": 0.0,
+    "profit_units": -1.0,
     "sport": "NBA",
-    "status": "PENDING"
+    "status": "LOSS"
   }
 ]
