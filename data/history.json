@@ -94,9 +94,9 @@
     "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
     "odds": "-245",
     "pick": "Los Angeles Kings +1.5 (-245)",
-    "profit_units": 0.0,
+    "profit_units": 0.41,
     "sport": "NHL",
-    "status": "PENDING"
+    "status": "WIN"
   },
   {
     "date": "2026-12-17",
@@ -105,9 +105,9 @@
     "matchup": "Atlanta Hawks @ Denver Nuggets",
     "odds": "-115",
     "pick": "UNDER 233.5 (-115)",
-    "profit_units": 0.0,
+    "profit_units": -1.0,
     "sport": "NBA",
-    "status": "PENDING"
+    "status": "LOSS"
   },
   {
     "date": "2026-12-17",
@@ -127,9 +127,9 @@
     "matchup": "Calgary Flames @ Tampa Bay Lightning",
     "odds": "-127",
     "pick": "Calgary Flames +1.5 (-127)",
-    "profit_units": 0.0,
+    "profit_units": 0.79,
     "sport": "NHL",
-    "status": "PENDING"
+    "status": "WIN"
   },
   {
     "date": "2026-12-17",
@@ -138,9 +138,9 @@
     "matchup": "Toronto Maple Leafs @ New Jersey Devils",
     "odds": "-205",
     "pick": "New Jersey Devils (-205)",
-    "profit_units": 0.0,
+    "profit_units": 0.49,
     "sport": "NHL",
-    "status": "PENDING"
+    "status": "WIN"
   },
   {
     "date": "2026-12-17",
@@ -160,9 +160,9 @@
     "matchup": "Dallas Stars @ Edmonton Oilers",
     "odds": "-278",
     "pick": "Dallas Stars +1.5 (-278)",
-    "profit_units": 0.0,
+    "profit_units": -1.0,
     "sport": "NHL",
-    "status": "PENDING"
+    "status": "LOSS"
   },
   {
     "date": "2026-12-17",
