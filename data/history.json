@@ -174,5 +174,93 @@
     "profit_units": -1.0,
     "sport": "NBA",
     "status": "LOSS"
+  },
+  {
+    "id": "2026-12-18|NBA|TOTAL|Sacramento Kings @ New Orleans Pelicans",
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Sacramento Kings @ New Orleans Pelicans",
+    "pick": "UNDER 233.5 (-114)",
+    "odds": "-114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-18|NHL|ML|Seattle Kraken @ Pittsburgh Penguins",
+    "date": "2026-12-18",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Seattle Kraken @ Pittsburgh Penguins",
+    "pick": "Seattle Kraken (+154)",
+    "odds": "+154",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-18|NBA|TOTAL|Phoenix Suns @ Milwaukee Bucks",
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Phoenix Suns @ Milwaukee Bucks",
+    "pick": "UNDER 227.5 (-115)",
+    "odds": "-115",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-18|NHL|ML|Carolina Hurricanes @ Colorado Avalanche",
+    "date": "2026-12-18",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Carolina Hurricanes @ Colorado Avalanche",
+    "pick": "Carolina Hurricanes (-120)",
+    "odds": "-120",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-18|NBA|SPREAD|Orlando Magic @ Brooklyn Nets",
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "Orlando Magic @ Brooklyn Nets",
+    "pick": "Brooklyn Nets +4.5 (-114)",
+    "odds": "-114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-18|NHL|ML|Nashville Predators @ New York Rangers",
+    "date": "2026-12-18",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Nashville Predators @ New York Rangers",
+    "pick": "Nashville Predators (-115)",
+    "odds": "-115",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-18|NBA|ML|Los Angeles Lakers @ Minnesota Timberwolves",
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
+    "pick": "Los Angeles Lakers (+116)",
+    "odds": "+116",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-18|NBA|SPREAD|Oklahoma City Thunder @ Charlotte Hornets",
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "Oklahoma City Thunder @ Charlotte Hornets",
+    "pick": "Charlotte Hornets +4.5 (-118)",
+    "odds": "-118",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
