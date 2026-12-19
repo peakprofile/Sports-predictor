@@ -262,5 +262,93 @@
     "odds": "-118",
     "status": "WIN",
     "profit_units": 0.85
+  },
+  {
+    "id": "2026-12-19|NBA|ML|Los Angeles Lakers @ Denver Nuggets",
+    "date": "2026-12-19",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Los Angeles Lakers @ Denver Nuggets",
+    "pick": "Los Angeles Lakers (+176)",
+    "odds": "+176",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-19|NBA|SPREAD|Portland Trail Blazers @ Charlotte Hornets",
+    "date": "2026-12-19",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "Portland Trail Blazers @ Charlotte Hornets",
+    "pick": "Charlotte Hornets +4.5 (-106)",
+    "odds": "-106",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-19|NHL|ML|San Jose Sharks @ Vancouver Canucks",
+    "date": "2026-12-19",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "San Jose Sharks @ Vancouver Canucks",
+    "pick": "San Jose Sharks (-162)",
+    "odds": "-162",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-19|NHL|SPREAD|Dallas Stars @ Winnipeg Jets",
+    "date": "2026-12-19",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Dallas Stars @ Winnipeg Jets",
+    "pick": "Winnipeg Jets +1.5 (-218)",
+    "odds": "-218",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-19|NBA|SPREAD|Chicago Bulls @ Dallas Mavericks",
+    "date": "2026-12-19",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "Chicago Bulls @ Dallas Mavericks",
+    "pick": "Chicago Bulls +5.5 (-114)",
+    "odds": "-114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-19|NHL|SPREAD|Utah Mammoth @ Edmonton Oilers",
+    "date": "2026-12-19",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Utah Mammoth @ Edmonton Oilers",
+    "pick": "Utah Mammoth +1.5 (-245)",
+    "odds": "-245",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-19|NHL|SPREAD|Tampa Bay Lightning @ Toronto Maple Leafs",
+    "date": "2026-12-19",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Tampa Bay Lightning @ Toronto Maple Leafs",
+    "pick": "Toronto Maple Leafs +1.5 (-218)",
+    "odds": "-218",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-19|NHL|SPREAD|St. Louis Blues @ Washington Capitals",
+    "date": "2026-12-19",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "St. Louis Blues @ Washington Capitals",
+    "pick": "St. Louis Blues +1.5 (-175)",
+    "odds": "-175",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
