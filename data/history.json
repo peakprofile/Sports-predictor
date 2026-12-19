@@ -183,8 +183,8 @@
     "matchup": "Sacramento Kings @ New Orleans Pelicans",
     "pick": "UNDER 233.5 (-114)",
     "odds": "-114",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-18|NHL|ML|Seattle Kraken @ Pittsburgh Penguins",
@@ -194,8 +194,8 @@
     "matchup": "Seattle Kraken @ Pittsburgh Penguins",
     "pick": "Seattle Kraken (+154)",
     "odds": "+154",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-18|NBA|TOTAL|Phoenix Suns @ Milwaukee Bucks",
@@ -205,8 +205,8 @@
     "matchup": "Phoenix Suns @ Milwaukee Bucks",
     "pick": "UNDER 227.5 (-115)",
     "odds": "-115",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-18|NHL|ML|Carolina Hurricanes @ Colorado Avalanche",
@@ -227,8 +227,8 @@
     "matchup": "Orlando Magic @ Brooklyn Nets",
     "pick": "Brooklyn Nets +4.5 (-114)",
     "odds": "-114",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.88
   },
   {
     "id": "2026-12-18|NHL|ML|Nashville Predators @ New York Rangers",
@@ -238,8 +238,8 @@
     "matchup": "Nashville Predators @ New York Rangers",
     "pick": "Nashville Predators (-115)",
     "odds": "-115",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.87
   },
   {
     "id": "2026-12-18|NBA|ML|Los Angeles Lakers @ Minnesota Timberwolves",
@@ -249,8 +249,8 @@
     "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
     "pick": "Los Angeles Lakers (+116)",
     "odds": "+116",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 1.16
   },
   {
     "id": "2026-12-18|NBA|SPREAD|Oklahoma City Thunder @ Charlotte Hornets",
