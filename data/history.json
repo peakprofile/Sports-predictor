@@ -326,8 +326,8 @@
     "matchup": "Utah Mammoth @ Edmonton Oilers",
     "pick": "Utah Mammoth +1.5 (-245)",
     "odds": "-245",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.41
   },
   {
     "id": "2026-12-19|NHL|SPREAD|Tampa Bay Lightning @ Toronto Maple Leafs",
