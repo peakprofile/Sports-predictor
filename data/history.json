@@ -282,8 +282,8 @@
     "matchup": "Portland Trail Blazers @ Charlotte Hornets",
     "pick": "Charlotte Hornets +4.5 (-106)",
     "odds": "-106",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-19|NHL|ML|San Jose Sharks @ Vancouver Canucks",
