@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 14:35 UTC",
+  "updated_at": "2026-12-20 14:43 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,23 +7,23 @@
       "status": "12/20 - 3:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Brooklyn Nets -3.5",
+        "provider": "Draft Kings",
+        "spread": "BKN -3.5",
         "total": "O/U 223.5",
-        "home_ml": "-146",
-        "away_ml": "+124",
+        "home_ml": "-148",
+        "away_ml": "+125",
         "home_spread": -3.5,
-        "spread_odds": "-106",
-        "total_odds": "-110",
-        "home_spread_odds": "-106",
-        "away_spread_odds": "-114",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "spread_odds": "-103",
+        "total_odds": "-115",
+        "home_spread_odds": "-103",
+        "away_spread_odds": "-118",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Brooklyn Nets",
-        "edge_pct": 0.2,
-        "implied_pct": 59.3,
+        "edge_pct": -0.1,
+        "implied_pct": 59.7,
         "is_value": false
       },
       "projections": {
@@ -67,23 +67,23 @@
       "status": "12/20 - 3:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Houston Rockets -7.5",
+        "provider": "Draft Kings",
+        "spread": "HOU -8.5",
         "total": "O/U 223.5",
         "home_ml": "+235",
-        "away_ml": "-290",
-        "home_spread": 7.5,
-        "spread_odds": "-110",
-        "total_odds": "-108",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-108",
-        "under_odds": "-112"
+        "away_ml": "-288",
+        "home_spread": 8.5,
+        "spread_odds": "-115",
+        "total_odds": "-107",
+        "home_spread_odds": "-115",
+        "away_spread_odds": "-105",
+        "over_odds": "-107",
+        "under_odds": "-113"
       },
       "edge": {
         "team": "Houston Rockets",
-        "edge_pct": 6.8,
-        "implied_pct": 74.4,
+        "edge_pct": 7.0,
+        "implied_pct": 74.2,
         "is_value": false
       },
       "projections": {
@@ -91,8 +91,8 @@
         "proj_away": 116.3,
         "proj_margin": -8.4,
         "proj_total": 224.2,
-        "spread_pick": "Houston Rockets -7.5",
-        "spread_edge": -0.9,
+        "spread_pick": "Lean Toronto Raptors",
+        "spread_edge": 0.1,
         "total_pick": "Lean OVER 223.5",
         "total_edge": 0.7
       },
@@ -129,23 +129,23 @@
       "status": "12/20 - 4:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Memphis Grizzlies -4.5",
-        "total": "O/U 221.5",
-        "home_ml": "-180",
-        "away_ml": "+152",
+        "provider": "Draft Kings",
+        "spread": "MEM -4.5",
+        "total": "O/U 220.5",
+        "home_ml": "-191",
+        "away_ml": "+160",
         "home_spread": -4.5,
-        "spread_odds": "-110",
-        "total_odds": "-104",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-104",
-        "under_odds": "-118"
+        "spread_odds": "-118",
+        "total_odds": "-115",
+        "home_spread_odds": "-118",
+        "away_spread_odds": "-102",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Phoenix Suns",
-        "edge_pct": -1.7,
-        "implied_pct": 39.7,
+        "edge_pct": -0.5,
+        "implied_pct": 38.5,
         "is_value": false
       },
       "projections": {
@@ -155,8 +155,8 @@
         "proj_total": 219.8,
         "spread_pick": "Phoenix Suns +4.5",
         "spread_edge": -0.6,
-        "total_pick": "UNDER 221.5",
-        "total_edge": -1.7
+        "total_pick": "Lean UNDER 220.5",
+        "total_edge": -0.7
       },
       "home": {
         "name": "Memphis Grizzlies",
@@ -195,23 +195,23 @@
       "status": "12/20 - 6:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Cleveland Cavaliers -7.5",
-        "total": "O/U 238.5",
-        "home_ml": "-290",
-        "away_ml": "+235",
+        "provider": "Draft Kings",
+        "spread": "CLE -7.5",
+        "total": "O/U 236.5",
+        "home_ml": "-276",
+        "away_ml": "+226",
         "home_spread": -7.5,
-        "spread_odds": "-108",
-        "total_odds": "-108",
-        "home_spread_odds": "-108",
-        "away_spread_odds": "-112",
-        "over_odds": "-108",
-        "under_odds": "-112"
+        "spread_odds": "-106",
+        "total_odds": "-112",
+        "home_spread_odds": "-106",
+        "away_spread_odds": "-114",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Utah Jazz",
-        "edge_pct": 3.8,
-        "implied_pct": 29.9,
+        "edge_pct": 3.0,
+        "implied_pct": 30.7,
         "is_value": false
       },
       "projections": {
@@ -221,8 +221,8 @@
         "proj_total": 220.0,
         "spread_pick": "Utah Jazz +7.5",
         "spread_edge": -1.4,
-        "total_pick": "UNDER 238.5",
-        "total_edge": -18.5
+        "total_pick": "UNDER 236.5",
+        "total_edge": -16.5
       },
       "home": {
         "name": "Cleveland Cavaliers",
@@ -252,23 +252,23 @@
       "status": "12/20 - 6:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Miami Heat -13.5",
-        "total": "O/U 233.5",
-        "home_ml": "-700",
-        "away_ml": "+500",
+        "provider": "Draft Kings",
+        "spread": "MIA -13.5",
+        "total": "O/U 232.5",
+        "home_ml": "-660",
+        "away_ml": "+480",
         "home_spread": -13.5,
-        "spread_odds": "-108",
-        "total_odds": "-104",
-        "home_spread_odds": "-108",
-        "away_spread_odds": "-112",
-        "over_odds": "-104",
-        "under_odds": "-118"
+        "spread_odds": "-115",
+        "total_odds": "-111",
+        "home_spread_odds": "-115",
+        "away_spread_odds": "-105",
+        "over_odds": "-111",
+        "under_odds": "-109"
       },
       "edge": {
         "team": "Miami Heat",
-        "edge_pct": -2.0,
-        "implied_pct": 87.5,
+        "edge_pct": -1.4,
+        "implied_pct": 86.8,
         "is_value": false
       },
       "projections": {
@@ -278,8 +278,8 @@
         "proj_total": 223.1,
         "spread_pick": "Sacramento Kings +13.5",
         "spread_edge": -1.5,
-        "total_pick": "UNDER 233.5",
-        "total_edge": -10.4
+        "total_pick": "UNDER 232.5",
+        "total_edge": -9.4
       },
       "home": {
         "name": "Miami Heat",
@@ -310,23 +310,23 @@
       "status": "12/20 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Oklahoma City Thunder -1.5",
-        "total": "O/U 224.5",
-        "home_ml": "-110",
-        "away_ml": "-106",
+        "provider": "Draft Kings",
+        "spread": "OKC -1.5",
+        "total": "O/U 225.5",
+        "home_ml": "-106",
+        "away_ml": "-112",
         "home_spread": 1.5,
-        "spread_odds": "-118",
-        "total_odds": "-110",
-        "home_spread_odds": "-118",
-        "away_spread_odds": "-104",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "spread_odds": "-121",
+        "total_odds": "-105",
+        "home_spread_odds": "-121",
+        "away_spread_odds": "+100",
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Atlanta Hawks",
-        "edge_pct": 8.4,
-        "implied_pct": 52.4,
+        "edge_pct": 9.3,
+        "implied_pct": 51.5,
         "is_value": false
       },
       "projections": {
@@ -336,8 +336,8 @@
         "proj_total": 218.7,
         "spread_pick": "Atlanta Hawks +1.5",
         "spread_edge": 5.8,
-        "total_pick": "UNDER 224.5",
-        "total_edge": -5.8
+        "total_pick": "UNDER 225.5",
+        "total_edge": -6.8
       },
       "home": {
         "name": "Atlanta Hawks",
@@ -377,23 +377,23 @@
       "status": "12/20 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "San Antonio Spurs -10.5",
-        "total": "O/U 226.5",
-        "home_ml": "+350",
-        "away_ml": "-450",
+        "provider": "Draft Kings",
+        "spread": "SA -10.5",
+        "total": "O/U 225.5",
+        "home_ml": "+318",
+        "away_ml": "-404",
         "home_spread": 10.5,
-        "spread_odds": "-115",
-        "total_odds": "-105",
-        "home_spread_odds": "-115",
-        "away_spread_odds": "-105",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "spread_odds": "-117",
+        "total_odds": "-115",
+        "home_spread_odds": "-117",
+        "away_spread_odds": "-104",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
-        "team": "New Orleans Pelicans",
-        "edge_pct": -1.5,
-        "implied_pct": 22.2,
+        "team": "San Antonio Spurs",
+        "edge_pct": -0.9,
+        "implied_pct": 80.2,
         "is_value": false
       },
       "projections": {
@@ -403,8 +403,8 @@
         "proj_total": 222.1,
         "spread_pick": "New Orleans Pelicans +10.5",
         "spread_edge": 5.8,
-        "total_pick": "UNDER 226.5",
-        "total_edge": -4.4
+        "total_pick": "UNDER 225.5",
+        "total_edge": -3.4
       },
       "home": {
         "name": "New Orleans Pelicans",
@@ -440,23 +440,23 @@
       "status": "12/20 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Boston Celtics -7.5",
+        "provider": "Draft Kings",
+        "spread": "BOS -7.5",
         "total": "O/U 213.5",
-        "home_ml": "-300",
-        "away_ml": "+245",
+        "home_ml": "-296",
+        "away_ml": "+241",
         "home_spread": -7.5,
         "spread_odds": "-110",
-        "total_odds": "-110",
+        "total_odds": "-112",
         "home_spread_odds": "-110",
         "away_spread_odds": "-110",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Boston Celtics",
-        "edge_pct": -0.4,
-        "implied_pct": 75.0,
+        "edge_pct": -0.1,
+        "implied_pct": 74.7,
         "is_value": false
       },
       "projections": {
@@ -500,23 +500,23 @@
       "status": "12/20 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Golden State Warriors -5.5",
+        "provider": "Draft Kings",
+        "spread": "GS -5.5",
         "total": "O/U 232.5",
-        "home_ml": "+180",
-        "away_ml": "-215",
+        "home_ml": "+170",
+        "away_ml": "-204",
         "home_spread": 5.5,
-        "spread_odds": "-106",
-        "total_odds": "-110",
-        "home_spread_odds": "-106",
-        "away_spread_odds": "-114",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "spread_odds": "-109",
+        "total_odds": "-108",
+        "home_spread_odds": "-109",
+        "away_spread_odds": "-111",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
-        "team": "Milwaukee Bucks",
-        "edge_pct": -1.0,
-        "implied_pct": 35.7,
+        "team": "Golden State Warriors",
+        "edge_pct": -1.8,
+        "implied_pct": 67.1,
         "is_value": false
       },
       "projections": {
@@ -565,16 +565,16 @@
       "status": "12/20 - 10:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Indiana Pacers -5.5",
+        "provider": "Draft Kings",
+        "spread": "IND -5.5",
         "total": "O/U 224.5",
         "home_ml": "+168",
-        "away_ml": "-200",
+        "away_ml": "-202",
         "home_spread": 5.5,
-        "spread_odds": "-110",
+        "spread_odds": "-116",
         "total_odds": "-105",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
+        "home_spread_odds": "-116",
+        "away_spread_odds": "-105",
         "over_odds": "-105",
         "under_odds": "-115"
       },
@@ -627,37 +627,30 @@
     {
       "sport": "NHL",
       "date": "2026-12-20T13:00Z",
-      "status": "8:16 - 2nd",
+      "status": "4:40 - 2nd",
       "state": "in",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Ottawa Senators -2.5",
-        "total": "O/U 4.5",
-        "home_ml": "+1060",
-        "away_ml": "-3500",
-        "home_spread": 2.5,
-        "spread_odds": "+132",
-        "total_odds": "-182",
-        "home_spread_odds": "+132",
-        "away_spread_odds": "-174",
-        "over_odds": "-182",
-        "under_odds": "+138"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Chicago Blackhawks",
-        "edge_pct": 16.2,
-        "implied_pct": 8.6,
-        "is_value": true
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
+        "is_value": false
       },
       "projections": {
         "proj_home": 2.7,
         "proj_away": 3.1,
         "proj_margin": -0.4,
         "proj_total": 5.7,
-        "spread_pick": "Chicago Blackhawks +2.5",
-        "spread_edge": 2.1,
-        "total_pick": "OVER 4.5",
-        "total_edge": 1.2
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Chicago Blackhawks",
@@ -690,8 +683,8 @@
       "status": "12/20 - 1:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "Boston Bruins -1.5",
+        "provider": "Draft Kings",
+        "spread": "BOS -110",
         "total": "O/U 6.5",
         "home_ml": "-110",
         "away_ml": "-110",
@@ -749,8 +742,8 @@
       "status": "12/20 - 5:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "Tampa Bay Lightning -1.5",
+        "provider": "Draft Kings",
+        "spread": "TB -122",
         "total": "O/U 6.5",
         "home_ml": "+102",
         "away_ml": "-122",
@@ -812,23 +805,23 @@
       "status": "12/20 - 5:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "BetRivers",
-        "spread": "Dallas Stars -1.5",
+        "provider": "Draft Kings",
+        "spread": "DAL -125",
         "total": "O/U 5.5",
-        "home_ml": "+107",
-        "away_ml": "-127",
+        "home_ml": "+105",
+        "away_ml": "-125",
         "home_spread": 1.5,
-        "spread_odds": "-265",
+        "spread_odds": "-245",
         "total_odds": "-120",
-        "home_spread_odds": "-265",
+        "home_spread_odds": "-245",
         "away_spread_odds": "+200",
         "over_odds": "-120",
-        "under_odds": "-105"
+        "under_odds": "+100"
       },
       "edge": {
         "team": "Winnipeg Jets",
-        "edge_pct": 8.4,
-        "implied_pct": 48.3,
+        "edge_pct": 7.9,
+        "implied_pct": 48.8,
         "is_value": false
       },
       "projections": {
@@ -876,8 +869,8 @@
       "status": "12/20 - 6:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "Buffalo Sabres -1.5",
+        "provider": "Draft Kings",
+        "spread": "BUF -162",
         "total": "O/U 6.5",
         "home_ml": "-162",
         "away_ml": "+136",
@@ -934,8 +927,8 @@
       "status": "12/20 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "New Jersey Devils -1.5",
+        "provider": "Draft Kings",
+        "spread": "NJ -162",
         "total": "O/U 6.5",
         "home_ml": "-162",
         "away_ml": "+136",
@@ -990,8 +983,8 @@
       "status": "12/20 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "New York Islanders -1.5",
+        "provider": "Draft Kings",
+        "spread": "NYI -125",
         "total": "O/U 5.5",
         "home_ml": "-125",
         "away_ml": "+105",
@@ -1053,8 +1046,8 @@
       "status": "12/20 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "Edmonton Oilers -1.5",
+        "provider": "Draft Kings",
+        "spread": "EDM -142",
         "total": "O/U 6.5",
         "home_ml": "-142",
         "away_ml": "+120",
@@ -1116,8 +1109,8 @@
       "status": "12/20 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "Colorado Avalanche -1.5",
+        "provider": "Draft Kings",
+        "spread": "COL -325",
         "total": "O/U 6.5",
         "home_ml": "-325",
         "away_ml": "+260",
