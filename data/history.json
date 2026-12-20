@@ -414,8 +414,8 @@
     "matchup": "Dallas Stars @ Winnipeg Jets",
     "pick": "Winnipeg Jets +1.5 (-265)",
     "odds": "-265",
-    "status": "WIN",
-    "profit_units": 0.38
+    "status": "PENDING",
+    "profit_units": 0.0
   },
   {
     "id": "2026-12-20|NBA|TOTAL|Sacramento Kings @ Miami Heat",

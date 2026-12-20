@@ -558,10 +558,13 @@ def calc_profit_units(odds_str: str, result: str) -> float:
 
 def grade_play(play: dict, final_scores: dict) -> str | None:
     """
-    final_scores maps normalized matchup key -> (away_name, home_name, away_score, home_score).
+    final_scores maps 'YYYY-MM-DD|normalized matchup' -> (away_name, home_name,
+    away_score, home_score). The date is part of the key so a pending play can
+    never grade against a previous day's final between the same teams (e.g. a
+    home-and-home series on consecutive nights).
     Returns 'WIN', 'LOSS', 'PUSH', or None if the game isn't final yet.
     """
-    matchup_key = play.get("matchup", "").lower()
+    matchup_key = f"{play.get('date', '')}|{play.get('matchup', '').lower()}"
     if matchup_key not in final_scores:
         return None
 
@@ -671,8 +674,12 @@ def update_history_and_pnl(today_str: str, locked_plays: list, final_scores: dic
     }
 
 
-def collect_final_scores(events: list, final_scores: dict) -> None:
-    """Record final scores from ESPN events into final_scores (for grading)."""
+def collect_final_scores(events: list, final_scores: dict, date_str: str) -> None:
+    """Record final scores from ESPN events into final_scores (for grading).
+
+    Keys are 'date|matchup' using the Toronto scoreboard date the events were
+    fetched for, matching the date stamped on locked plays.
+    """
     for event in events:
         comp = event.get("competitions", [{}])[0]
         competitors = comp.get("competitors", [])
@@ -688,7 +695,7 @@ def collect_final_scores(events: list, final_scores: dict) -> None:
             away_name = away["team"]["displayName"]
             h_score = float(home.get("score", 0))
             a_score = float(away.get("score", 0))
-            m_key = f"{away_name} @ {home_name}".lower()
+            m_key = f"{date_str}|{away_name} @ {home_name}".lower()
             final_scores[m_key] = (away_name, home_name, a_score, h_score)
         except Exception:
             pass
@@ -741,7 +748,7 @@ def build_predictions() -> dict:
             yesterday_board = fetch_json(
                 f"{cfg['scoreboard']}?dates={yesterday_str.replace('-', '')}"
             )
-            collect_final_scores(yesterday_board.get("events", []), final_scores)
+            collect_final_scores(yesterday_board.get("events", []), final_scores, yesterday_str)
         except Exception as e:
             print(f"Error fetching {sport} yesterday scoreboard (grading only): {e}")
 
@@ -767,7 +774,7 @@ def build_predictions() -> dict:
                 try:
                     h_score = float(home.get("score", 0))
                     a_score = float(away.get("score", 0))
-                    m_key = f"{away_name} @ {home_name}".lower()
+                    m_key = f"{today_str}|{away_name} @ {home_name}".lower()
                     final_scores[m_key] = (away_name, home_name, a_score, h_score)
                 except Exception:
                     pass
