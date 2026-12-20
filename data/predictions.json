@@ -1257,13 +1257,13 @@
   ],
   "best_plays_locked_at": "2026-12-20 14:35 UTC",
   "pnl": {
-    "wins": 21,
+    "wins": 20,
     "losses": 12,
     "pushes": 0,
-    "pending": 7,
-    "win_pct": 63.6,
-    "units": 5.2,
-    "roi_pct": 15.8,
+    "pending": 8,
+    "win_pct": 62.5,
+    "units": 4.82,
+    "roi_pct": 15.1,
     "recent": [
       {
         "id": "2026-12-20|NHL|SPREAD|Tampa Bay Lightning @ Detroit Red Wings",
@@ -1295,8 +1295,8 @@
         "matchup": "Dallas Stars @ Winnipeg Jets",
         "pick": "Winnipeg Jets +1.5 (-265)",
         "odds": "-265",
-        "status": "WIN",
-        "profit_units": 0.38
+        "status": "PENDING",
+        "profit_units": 0.0
       },
       {
         "id": "2026-12-20|NHL|ML|Seattle Kraken @ Colorado Avalanche",
