@@ -271,8 +271,8 @@
     "matchup": "Los Angeles Lakers @ Denver Nuggets",
     "pick": "Los Angeles Lakers (+176)",
     "odds": "+176",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 1.76
   },
   {
     "id": "2026-12-19|NBA|SPREAD|Portland Trail Blazers @ Charlotte Hornets",
@@ -293,8 +293,8 @@
     "matchup": "San Jose Sharks @ Vancouver Canucks",
     "pick": "San Jose Sharks (-162)",
     "odds": "-162",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.62
   },
   {
     "id": "2026-12-19|NHL|SPREAD|Dallas Stars @ Winnipeg Jets",
