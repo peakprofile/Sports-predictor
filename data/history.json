@@ -304,8 +304,8 @@
     "matchup": "Dallas Stars @ Winnipeg Jets",
     "pick": "Winnipeg Jets +1.5 (-218)",
     "odds": "-218",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.46
   },
   {
     "id": "2026-12-19|NBA|SPREAD|Chicago Bulls @ Dallas Mavericks",
@@ -315,8 +315,8 @@
     "matchup": "Chicago Bulls @ Dallas Mavericks",
     "pick": "Chicago Bulls +5.5 (-114)",
     "odds": "-114",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-19|NHL|SPREAD|Utah Mammoth @ Edmonton Oilers",
@@ -337,8 +337,8 @@
     "matchup": "Tampa Bay Lightning @ Toronto Maple Leafs",
     "pick": "Toronto Maple Leafs +1.5 (-218)",
     "odds": "-218",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-19|NHL|SPREAD|St. Louis Blues @ Washington Capitals",
@@ -348,7 +348,7 @@
     "matchup": "St. Louis Blues @ Washington Capitals",
     "pick": "St. Louis Blues +1.5 (-175)",
     "odds": "-175",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.57
   }
 ]
