@@ -350,5 +350,93 @@
     "odds": "-175",
     "status": "WIN",
     "profit_units": 0.57
+  },
+  {
+    "id": "2026-12-20|NBA|TOTAL|Utah Jazz @ Cleveland Cavaliers",
+    "date": "2026-12-20",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Utah Jazz @ Cleveland Cavaliers",
+    "pick": "UNDER 238.5 (-112)",
+    "odds": "-112",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-20|NBA|TOTAL|Golden State Warriors @ Milwaukee Bucks",
+    "date": "2026-12-20",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Golden State Warriors @ Milwaukee Bucks",
+    "pick": "UNDER 232.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-20|NBA|TOTAL|Detroit Pistons @ Boston Celtics",
+    "date": "2026-12-20",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Detroit Pistons @ Boston Celtics",
+    "pick": "OVER 213.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-20|NBA|TOTAL|Indiana Pacers @ LA Clippers",
+    "date": "2026-12-20",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Indiana Pacers @ LA Clippers",
+    "pick": "UNDER 224.5 (-115)",
+    "odds": "-115",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-20|NHL|ML|Seattle Kraken @ Colorado Avalanche",
+    "date": "2026-12-20",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Seattle Kraken @ Colorado Avalanche",
+    "pick": "Seattle Kraken (+260)",
+    "odds": "+260",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-20|NHL|SPREAD|Dallas Stars @ Winnipeg Jets",
+    "date": "2026-12-20",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Dallas Stars @ Winnipeg Jets",
+    "pick": "Winnipeg Jets +1.5 (-265)",
+    "odds": "-265",
+    "status": "WIN",
+    "profit_units": 0.38
+  },
+  {
+    "id": "2026-12-20|NBA|TOTAL|Sacramento Kings @ Miami Heat",
+    "date": "2026-12-20",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Sacramento Kings @ Miami Heat",
+    "pick": "UNDER 233.5 (-118)",
+    "odds": "-118",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-20|NHL|SPREAD|Tampa Bay Lightning @ Detroit Red Wings",
+    "date": "2026-12-20",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Tampa Bay Lightning @ Detroit Red Wings",
+    "pick": "Detroit Red Wings +1.5 (-238)",
+    "odds": "-238",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
