@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 10:46 UTC",
+  "updated_at": "2026-12-21 12:50 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -14,11 +14,11 @@
         "away_ml": "-140",
         "home_spread": 2.5,
         "spread_odds": "-111",
-        "total_odds": "-107",
+        "total_odds": "-113",
         "home_spread_odds": "-111",
         "away_spread_odds": "-109",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "over_odds": "-113",
+        "under_odds": "-107"
       },
       "edge": {
         "team": "Philadelphia 76ers",
@@ -69,8 +69,8 @@
         "provider": "Draft Kings",
         "spread": "CLE -2.5",
         "total": "O/U 219.5",
-        "home_ml": "-134",
-        "away_ml": "+113",
+        "home_ml": "-130",
+        "away_ml": "+110",
         "home_spread": -2.5,
         "spread_odds": "-106",
         "total_odds": "-112",
@@ -81,8 +81,8 @@
       },
       "edge": {
         "team": "Cleveland Cavaliers",
-        "edge_pct": -0.3,
-        "implied_pct": 57.3,
+        "edge_pct": 0.4,
+        "implied_pct": 56.5,
         "is_value": false
       },
       "projections": {
@@ -128,21 +128,21 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "ORL -11.5",
-        "total": "O/U 217.5",
-        "home_ml": "-524",
-        "away_ml": "+397",
+        "total": "O/U 218.5",
+        "home_ml": "-491",
+        "away_ml": "+376",
         "home_spread": -11.5,
         "spread_odds": "-104",
-        "total_odds": "-110",
+        "total_odds": "-106",
         "home_spread_odds": "-104",
         "away_spread_odds": "-117",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "over_odds": "-106",
+        "under_odds": "-114"
       },
       "edge": {
         "team": "Sacramento Kings",
-        "edge_pct": 11.0,
-        "implied_pct": 20.1,
+        "edge_pct": 10.1,
+        "implied_pct": 21.0,
         "is_value": true
       },
       "projections": {
@@ -152,8 +152,8 @@
         "proj_total": 215.2,
         "spread_pick": "Sacramento Kings +11.5",
         "spread_edge": -7.3,
-        "total_pick": "UNDER 217.5",
-        "total_edge": -2.3
+        "total_pick": "UNDER 218.5",
+        "total_edge": -3.3
       },
       "home": {
         "name": "Orlando Magic",
@@ -190,21 +190,21 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "POR -6.5",
-        "total": "O/U 221.5",
-        "home_ml": "+214",
-        "away_ml": "-261",
+        "total": "O/U 220.5",
+        "home_ml": "+200",
+        "away_ml": "-242",
         "home_spread": 6.5,
         "spread_odds": "-107",
-        "total_odds": "-107",
+        "total_odds": "-112",
         "home_spread_odds": "-107",
         "away_spread_odds": "-113",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Brooklyn Nets",
-        "edge_pct": 9.2,
-        "implied_pct": 31.8,
+        "edge_pct": 7.8,
+        "implied_pct": 33.3,
         "is_value": false
       },
       "projections": {
@@ -214,8 +214,8 @@
         "proj_total": 223.7,
         "spread_pick": "Brooklyn Nets +6.5",
         "spread_edge": 7.8,
-        "total_pick": "OVER 221.5",
-        "total_edge": 2.2
+        "total_pick": "OVER 220.5",
+        "total_edge": 3.2
       },
       "home": {
         "name": "Brooklyn Nets",
@@ -312,10 +312,10 @@
         "home_ml": "-337",
         "away_ml": "+271",
         "home_spread": -9.5,
-        "spread_odds": "-104",
+        "spread_odds": "-108",
         "total_odds": "-110",
-        "home_spread_odds": "-104",
-        "away_spread_odds": "-117",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
         "over_odds": "-110",
         "under_odds": "-110"
       },
@@ -370,22 +370,22 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "MEM -3.5",
+        "spread": "MEM -4.5",
         "total": "O/U 228.5",
-        "home_ml": "+152",
-        "away_ml": "-182",
-        "home_spread": 3.5,
-        "spread_odds": "-104",
-        "total_odds": "-115",
-        "home_spread_odds": "-104",
-        "away_spread_odds": "-117",
-        "over_odds": "-115",
-        "under_odds": "-105"
+        "home_ml": "+158",
+        "away_ml": "-189",
+        "home_spread": 4.5,
+        "spread_odds": "-111",
+        "total_odds": "-112",
+        "home_spread_odds": "-111",
+        "away_spread_odds": "-109",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Memphis Grizzlies",
-        "edge_pct": 3.2,
-        "implied_pct": 64.5,
+        "edge_pct": 2.3,
+        "implied_pct": 65.4,
         "is_value": false
       },
       "projections": {
@@ -393,8 +393,8 @@
         "proj_away": 109.0,
         "proj_margin": -0.8,
         "proj_total": 217.2,
-        "spread_pick": "New Orleans Pelicans +3.5",
-        "spread_edge": 2.7,
+        "spread_pick": "New Orleans Pelicans +4.5",
+        "spread_edge": 3.7,
         "total_pick": "UNDER 228.5",
         "total_edge": -11.3
       },
@@ -435,22 +435,22 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "SA -14.5",
+        "spread": "SA -15.5",
         "total": "O/U 223.5",
-        "home_ml": "-970",
-        "away_ml": "+640",
-        "home_spread": -14.5,
-        "spread_odds": "-115",
-        "total_odds": "-112",
-        "home_spread_odds": "-115",
-        "away_spread_odds": "-105",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "home_ml": "-950",
+        "away_ml": "+630",
+        "home_spread": -15.5,
+        "spread_odds": "-104",
+        "total_odds": "-108",
+        "home_spread_odds": "-104",
+        "away_spread_odds": "-116",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "San Antonio Spurs",
-        "edge_pct": -0.2,
-        "implied_pct": 90.7,
+        "edge_pct": -0.1,
+        "implied_pct": 90.5,
         "is_value": false
       },
       "projections": {
@@ -458,8 +458,8 @@
         "proj_away": 102.2,
         "proj_margin": 15.0,
         "proj_total": 219.4,
-        "spread_pick": "San Antonio Spurs -14.5",
-        "spread_edge": 0.5,
+        "spread_pick": "Milwaukee Bucks +15.5",
+        "spread_edge": -0.5,
         "total_pick": "UNDER 223.5",
         "total_edge": -4.1
       },
@@ -498,16 +498,16 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "LAL -10.5",
-        "total": "O/U 228.5",
+        "total": "O/U 229.5",
         "home_ml": "-394",
         "away_ml": "+311",
         "home_spread": -10.5,
         "spread_odds": "-104",
-        "total_odds": "-114",
+        "total_odds": "-108",
         "home_spread_odds": "-104",
-        "away_spread_odds": "-117",
-        "over_odds": "-114",
-        "under_odds": "-106"
+        "away_spread_odds": "-116",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "Los Angeles Lakers",
@@ -522,8 +522,8 @@
         "proj_total": 225.4,
         "spread_pick": "Los Angeles Lakers -10.5",
         "spread_edge": 3.4,
-        "total_pick": "UNDER 228.5",
-        "total_edge": -3.1
+        "total_pick": "UNDER 229.5",
+        "total_edge": -4.1
       },
       "home": {
         "name": "Los Angeles Lakers",
@@ -559,20 +559,20 @@
         "provider": "Draft Kings",
         "spread": "DEN -8.5",
         "total": "O/U 230.5",
-        "home_ml": "+261",
-        "away_ml": "-323",
+        "home_ml": "+269",
+        "away_ml": "-335",
         "home_spread": 8.5,
-        "spread_odds": "-110",
-        "total_odds": "-107",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "spread_odds": "-105",
+        "total_odds": "-115",
+        "home_spread_odds": "-105",
+        "away_spread_odds": "-115",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Denver Nuggets",
-        "edge_pct": 3.2,
-        "implied_pct": 76.4,
+        "edge_pct": 2.6,
+        "implied_pct": 77.0,
         "is_value": false
       },
       "projections": {
@@ -678,10 +678,10 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "FLA -205",
+        "spread": "FLA -198",
         "total": "O/U 6.5",
-        "home_ml": "-205",
-        "away_ml": "+170",
+        "home_ml": "-198",
+        "away_ml": "+164",
         "home_spread": -1.5,
         "spread_odds": "+130",
         "total_odds": "+100",
@@ -692,8 +692,8 @@
       },
       "edge": {
         "team": "Florida Panthers",
-        "edge_pct": -1.2,
-        "implied_pct": 67.2,
+        "edge_pct": -0.4,
+        "implied_pct": 66.4,
         "is_value": false
       },
       "projections": {
@@ -906,7 +906,7 @@
       "matchup": "Philadelphia 76ers @ Charlotte Hornets",
       "status": "12/21 - 7:00 PM EST",
       "market": "TOTAL",
-      "pick": "OVER 212.5 (-107)",
+      "pick": "OVER 212.5 (-113)",
       "edge_label": "+12.7 pts vs O/U",
       "reason": "Line: O/U 212.5 \u00b7 Proj total 225.2",
       "score": 22.86,
@@ -917,7 +917,7 @@
       "matchup": "Denver Nuggets @ LA Clippers",
       "status": "12/21 - 10:30 PM EST",
       "market": "TOTAL",
-      "pick": "UNDER 230.5 (-113)",
+      "pick": "UNDER 230.5 (-105)",
       "edge_label": "+11.9 pts vs O/U",
       "reason": "Line: O/U 230.5 \u00b7 Proj total 218.6",
       "score": 21.42,
@@ -928,7 +928,7 @@
       "matchup": "Memphis Grizzlies @ New Orleans Pelicans",
       "status": "12/21 - 8:00 PM EST",
       "market": "TOTAL",
-      "pick": "UNDER 228.5 (-105)",
+      "pick": "UNDER 228.5 (-108)",
       "edge_label": "+11.3 pts vs O/U",
       "reason": "Line: O/U 228.5 \u00b7 Proj total 217.2",
       "score": 20.34,
