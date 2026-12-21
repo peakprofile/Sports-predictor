@@ -370,8 +370,8 @@
     "matchup": "Golden State Warriors @ Milwaukee Bucks",
     "pick": "UNDER 232.5 (-110)",
     "odds": "-110",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.91
   },
   {
     "id": "2026-12-20|NBA|TOTAL|Detroit Pistons @ Boston Celtics",
@@ -381,8 +381,8 @@
     "matchup": "Detroit Pistons @ Boston Celtics",
     "pick": "OVER 213.5 (-110)",
     "odds": "-110",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.91
   },
   {
     "id": "2026-12-20|NBA|TOTAL|Indiana Pacers @ LA Clippers",
@@ -403,8 +403,8 @@
     "matchup": "Seattle Kraken @ Colorado Avalanche",
     "pick": "Seattle Kraken (+260)",
     "odds": "+260",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-20|NHL|SPREAD|Dallas Stars @ Winnipeg Jets",
