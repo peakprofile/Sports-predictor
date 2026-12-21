@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:39 UTC",
+  "updated_at": "2026-12-21 20:33 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,18 +7,18 @@
       "status": "12/21 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "PHI -1.5",
-        "total": "O/U 214.5",
+        "total": "O/U 213.5",
         "home_ml": "+104",
         "away_ml": "-124",
         "home_spread": 1.5,
         "spread_odds": "-107",
-        "total_odds": "-107",
+        "total_odds": "-106",
         "home_spread_odds": "-107",
         "away_spread_odds": "-113",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "over_odds": "-106",
+        "under_odds": "-114"
       },
       "edge": {
         "team": "Philadelphia 76ers",
@@ -33,8 +33,8 @@
         "proj_total": 224.4,
         "spread_pick": "Charlotte Hornets +1.5",
         "spread_edge": 1.3,
-        "total_pick": "OVER 214.5",
-        "total_edge": 9.9
+        "total_pick": "OVER 213.5",
+        "total_edge": 10.9
       },
       "home": {
         "name": "Charlotte Hornets",
@@ -66,18 +66,18 @@
       "status": "12/21 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "CLE -1.5",
-        "total": "O/U 219.5",
+        "total": "O/U 218.5",
         "home_ml": "-121",
         "away_ml": "+102",
         "home_spread": -1.5,
         "spread_odds": "-110",
-        "total_odds": "-112",
+        "total_odds": "-115",
         "home_spread_odds": "-110",
         "away_spread_odds": "-110",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Cleveland Cavaliers",
@@ -92,8 +92,8 @@
         "proj_total": 220.4,
         "spread_pick": "Cleveland Cavaliers -1.5",
         "spread_edge": 4.0,
-        "total_pick": "Lean OVER 219.5",
-        "total_edge": 0.9
+        "total_pick": "OVER 218.5",
+        "total_edge": 1.9
       },
       "home": {
         "name": "Cleveland Cavaliers",
@@ -127,18 +127,18 @@
       "status": "12/21 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "ORL -11.5",
-        "total": "O/U 216.5",
+        "total": "O/U 217.5",
         "home_ml": "-537",
         "away_ml": "+406",
         "home_spread": -11.5,
         "spread_odds": "-116",
-        "total_odds": "-110",
+        "total_odds": "-105",
         "home_spread_odds": "-116",
         "away_spread_odds": "-104",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Sacramento Kings",
@@ -153,8 +153,8 @@
         "proj_total": 215.2,
         "spread_pick": "Sacramento Kings +11.5",
         "spread_edge": -7.3,
-        "total_pick": "UNDER 216.5",
-        "total_edge": -1.3
+        "total_pick": "UNDER 217.5",
+        "total_edge": -2.3
       },
       "home": {
         "name": "Orlando Magic",
@@ -189,23 +189,23 @@
       "status": "12/21 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "POR -8.5",
-        "total": "O/U 218.5",
-        "home_ml": "OFF",
-        "away_ml": "OFF",
-        "home_spread": 8.5,
-        "spread_odds": "OFF",
-        "total_odds": "OFF",
-        "home_spread_odds": "OFF",
-        "away_spread_odds": "OFF",
-        "over_odds": "OFF",
-        "under_odds": "OFF"
+        "provider": "Draft Kings",
+        "spread": "POR -9.5",
+        "total": "O/U 219.5",
+        "home_ml": "+277",
+        "away_ml": "-346",
+        "home_spread": 9.5,
+        "spread_odds": "-114",
+        "total_odds": "-106",
+        "home_spread_odds": "-114",
+        "away_spread_odds": "-106",
+        "over_odds": "-106",
+        "under_odds": "-114"
       },
       "edge": {
-        "team": null,
-        "edge_pct": null,
-        "implied_pct": null,
+        "team": "Brooklyn Nets",
+        "edge_pct": 6.9,
+        "implied_pct": 26.5,
         "is_value": false
       },
       "projections": {
@@ -213,10 +213,10 @@
         "proj_away": 111.2,
         "proj_margin": -2.0,
         "proj_total": 220.4,
-        "spread_pick": "Brooklyn Nets +8.5",
-        "spread_edge": 6.5,
-        "total_pick": "OVER 218.5",
-        "total_edge": 1.9
+        "spread_pick": "Brooklyn Nets +9.5",
+        "spread_edge": 7.5,
+        "total_pick": "Lean OVER 219.5",
+        "total_edge": 0.9
       },
       "home": {
         "name": "Brooklyn Nets",
@@ -252,18 +252,18 @@
       "status": "12/21 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "MIA -7.5",
-        "total": "O/U 236.5",
+        "total": "O/U 235.5",
         "home_ml": "-279",
         "away_ml": "+228",
         "home_spread": -7.5,
-        "spread_odds": "-110",
-        "total_odds": "-108",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-108",
-        "under_odds": "-112"
+        "spread_odds": "-114",
+        "total_odds": "-110",
+        "home_spread_odds": "-114",
+        "away_spread_odds": "-106",
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Miami Heat",
@@ -278,8 +278,8 @@
         "proj_total": 227.5,
         "spread_pick": "Miami Heat -7.5",
         "spread_edge": 1.8,
-        "total_pick": "UNDER 236.5",
-        "total_edge": -9.0
+        "total_pick": "UNDER 235.5",
+        "total_edge": -8.0
       },
       "home": {
         "name": "Miami Heat",
@@ -311,39 +311,39 @@
       "status": "12/21 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "MIN -8.5",
         "total": "O/U 221.5",
-        "home_ml": "-326",
-        "away_ml": "+263",
+        "home_ml": "-338",
+        "away_ml": "+272",
         "home_spread": -8.5,
-        "spread_odds": "-112",
+        "spread_odds": "-114",
         "total_odds": "-110",
-        "home_spread_odds": "-112",
-        "away_spread_odds": "-108",
+        "home_spread_odds": "-114",
+        "away_spread_odds": "-106",
         "over_odds": "-110",
         "under_odds": "-110"
       },
       "edge": {
         "team": "Phoenix Suns",
-        "edge_pct": 12.1,
-        "implied_pct": 27.5,
+        "edge_pct": 11.0,
+        "implied_pct": 26.9,
         "is_value": true
       },
       "projections": {
         "proj_home": 112.4,
-        "proj_away": 109.5,
-        "proj_margin": 3.0,
-        "proj_total": 221.9,
+        "proj_away": 108.7,
+        "proj_margin": 3.7,
+        "proj_total": 221.1,
         "spread_pick": "Phoenix Suns +8.5",
-        "spread_edge": -5.5,
-        "total_pick": "Lean OVER 221.5",
-        "total_edge": 0.4
+        "spread_edge": -4.8,
+        "total_pick": "Lean UNDER 221.5",
+        "total_edge": -0.4
       },
       "home": {
         "name": "Minnesota Timberwolves",
         "record": "20-9",
-        "win_prob": 60.3,
+        "win_prob": 62.1,
         "injury_penalty": 22.0,
         "injuries": [
           "Bones Hyland (G) \u2014 Out",
@@ -356,17 +356,17 @@
       "away": {
         "name": "Phoenix Suns",
         "record": "14-14",
-        "win_prob": 39.7,
-        "injury_penalty": 13.5,
+        "win_prob": 37.9,
+        "injury_penalty": 16.0,
         "injuries": [
-          "Dillon Brooks (F) \u2014 Day-To-Day",
           "Koa Peat (F) \u2014 Out",
           "Collin Gillespie (G) \u2014 Out",
+          "Dillon Brooks (F) \u2014 Out",
           "Mark Williams (C) \u2014 Out"
         ]
       },
       "pick": "Minnesota Timberwolves",
-      "confidence": 60.3
+      "confidence": 62.1
     },
     {
       "sport": "NBA",
@@ -374,23 +374,23 @@
       "status": "12/21 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "MEM -4.5",
-        "total": "O/U 225.5",
-        "home_ml": "+160",
-        "away_ml": "-191",
+        "total": "O/U 226.5",
+        "home_ml": "+155",
+        "away_ml": "-185",
         "home_spread": 4.5,
-        "spread_odds": "-106",
+        "spread_odds": "-108",
         "total_odds": "-114",
-        "home_spread_odds": "-106",
-        "away_spread_odds": "-114",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
         "over_odds": "-114",
         "under_odds": "-106"
       },
       "edge": {
         "team": "Memphis Grizzlies",
-        "edge_pct": 0.4,
-        "implied_pct": 65.6,
+        "edge_pct": 1.1,
+        "implied_pct": 64.9,
         "is_value": false
       },
       "projections": {
@@ -400,8 +400,8 @@
         "proj_total": 218.0,
         "spread_pick": "New Orleans Pelicans +4.5",
         "spread_edge": 4.4,
-        "total_pick": "UNDER 225.5",
-        "total_edge": -7.5
+        "total_pick": "UNDER 226.5",
+        "total_edge": -8.5
       },
       "home": {
         "name": "New Orleans Pelicans",
@@ -424,6 +424,7 @@
           "Cameron Boozer (F) \u2014 Out",
           "Karim Lopez (F) \u2014 Out",
           "Quinten Post (C) \u2014 Out",
+          "Isaiah Stewart (C) \u2014 Day-To-Day",
           "Lawson Lovering (C) \u2014 Day-To-Day",
           "Ty Jerome (G) \u2014 Out",
           "GG Jackson (F) \u2014 Out",
@@ -439,39 +440,39 @@
       "status": "12/21 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "SA -9.5",
-        "total": "O/U 223.5",
-        "home_ml": "-361",
-        "away_ml": "+288",
-        "home_spread": -9.5,
-        "spread_odds": "-108",
-        "total_odds": "-107",
-        "home_spread_odds": "-108",
-        "away_spread_odds": "-112",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "provider": "Draft Kings",
+        "spread": "SA -10.5",
+        "total": "O/U 224.5",
+        "home_ml": "-467",
+        "away_ml": "+360",
+        "home_spread": -10.5,
+        "spread_odds": "-115",
+        "total_odds": "-106",
+        "home_spread_odds": "-115",
+        "away_spread_odds": "-105",
+        "over_odds": "-106",
+        "under_odds": "-114"
       },
       "edge": {
         "team": "San Antonio Spurs",
-        "edge_pct": 7.4,
-        "implied_pct": 78.3,
+        "edge_pct": 5.1,
+        "implied_pct": 82.4,
         "is_value": false
       },
       "projections": {
         "proj_home": 114.2,
-        "proj_away": 103.7,
-        "proj_margin": 10.5,
-        "proj_total": 217.9,
-        "spread_pick": "San Antonio Spurs -9.5",
-        "spread_edge": 1.0,
-        "total_pick": "UNDER 223.5",
-        "total_edge": -5.6
+        "proj_away": 102.2,
+        "proj_margin": 12.0,
+        "proj_total": 216.4,
+        "spread_pick": "San Antonio Spurs -10.5",
+        "spread_edge": 1.5,
+        "total_pick": "UNDER 224.5",
+        "total_edge": -8.1
       },
       "home": {
         "name": "San Antonio Spurs",
         "record": "24-6",
-        "win_prob": 85.8,
+        "win_prob": 87.5,
         "injury_penalty": 22.0,
         "injuries": [
           "Devin Vassell (G) \u2014 Out",
@@ -484,18 +485,18 @@
       "away": {
         "name": "Milwaukee Bucks",
         "record": "5-25",
-        "win_prob": 14.2,
-        "injury_penalty": 15.0,
+        "win_prob": 12.5,
+        "injury_penalty": 20.0,
         "injuries": [
-          "Caris LeVert (G) \u2014 Day-To-Day",
-          "Tyler Herro (G) \u2014 Day-To-Day",
-          "Nate Ament (F) \u2014 Out",
+          "Caris LeVert (G) \u2014 Out",
+          "Kyle Kuzma (F) \u2014 Out",
           "Jaime Jaquez Jr. (F) \u2014 Out",
+          "Tyler Herro (G) \u2014 Out",
           "Myles Turner (C) \u2014 Out"
         ]
       },
       "pick": "San Antonio Spurs",
-      "confidence": 85.8
+      "confidence": 87.5
     },
     {
       "sport": "NBA",
@@ -503,18 +504,18 @@
       "status": "12/21 - 10:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "LAL -9.5",
+        "provider": "Draft Kings",
+        "spread": "LAL -10.5",
         "total": "O/U 230.5",
         "home_ml": "-406",
         "away_ml": "+319",
-        "home_spread": -9.5,
-        "spread_odds": "-114",
-        "total_odds": "-108",
-        "home_spread_odds": "-114",
-        "away_spread_odds": "-106",
-        "over_odds": "-108",
-        "under_odds": "-112"
+        "home_spread": -10.5,
+        "spread_odds": "-104",
+        "total_odds": "-112",
+        "home_spread_odds": "-104",
+        "away_spread_odds": "-116",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Los Angeles Lakers",
@@ -527,8 +528,8 @@
         "proj_away": 106.5,
         "proj_margin": 13.2,
         "proj_total": 226.2,
-        "spread_pick": "Los Angeles Lakers -9.5",
-        "spread_edge": 3.7,
+        "spread_pick": "Los Angeles Lakers -10.5",
+        "spread_edge": 2.7,
         "total_pick": "UNDER 230.5",
         "total_edge": -4.3
       },
@@ -563,18 +564,18 @@
       "status": "12/21 - 10:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "DEN -9.5",
+        "provider": "Draft Kings",
+        "spread": "DEN -10.5",
         "total": "O/U 234.5",
         "home_ml": "+320",
         "away_ml": "-407",
-        "home_spread": 9.5,
-        "spread_odds": "-105",
-        "total_odds": "-107",
-        "home_spread_odds": "-105",
-        "away_spread_odds": "-115",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "home_spread": 10.5,
+        "spread_odds": "-116",
+        "total_odds": "-110",
+        "home_spread_odds": "-116",
+        "away_spread_odds": "-105",
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Denver Nuggets",
@@ -587,8 +588,8 @@
         "proj_away": 112.9,
         "proj_margin": -7.2,
         "proj_total": 218.6,
-        "spread_pick": "LA Clippers +9.5",
-        "spread_edge": 2.3,
+        "spread_pick": "LA Clippers +10.5",
+        "spread_edge": 3.3,
         "total_pick": "UNDER 234.5",
         "total_edge": -15.9
       },
@@ -620,48 +621,39 @@
     {
       "sport": "NHL",
       "date": "2026-12-21T19:00Z",
-      "status": "12/21 - 2:00 PM EST",
-      "state": "pre",
+      "status": "1:02 - 2nd",
+      "state": "in",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "WSH -155",
-        "total": "O/U 6.5",
-        "home_ml": "+130",
-        "away_ml": "-155",
-        "home_spread": 1.5,
-        "spread_odds": "-198",
-        "total_odds": "-105",
-        "home_spread_odds": "-198",
-        "away_spread_odds": "+164",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Washington Capitals",
-        "edge_pct": 8.6,
-        "implied_pct": 60.8,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
-        "proj_home": 2.5,
+        "proj_home": 2.6,
         "proj_away": 2.9,
         "proj_margin": -0.3,
-        "proj_total": 5.4,
-        "spread_pick": "Toronto Maple Leafs +1.5",
-        "spread_edge": 1.2,
-        "total_pick": "UNDER 6.5",
-        "total_edge": -1.1
+        "proj_total": 5.5,
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Toronto Maple Leafs",
         "record": "12-19-6",
-        "win_prob": 30.6,
-        "injury_penalty": 22.0,
+        "win_prob": 31.9,
+        "injury_penalty": 20.0,
         "injuries": [
           "Chris Tanev (D) \u2014 Injured Reserve",
-          "Miles Wood (LW) \u2014 Injured Reserve",
           "Marshall Rifai (D) \u2014 Injured Reserve",
-          "Max Domi (C) \u2014 Injured Reserve",
           "Cade Webber (D) \u2014 Injured Reserve",
           "Elvis Merzlikins (G) \u2014 Injured Reserve",
           "William Villeneuve (D) \u2014 Injured Reserve"
@@ -670,7 +662,7 @@
       "away": {
         "name": "Washington Capitals",
         "record": "18-15-0",
-        "win_prob": 69.4,
+        "win_prob": 68.1,
         "injury_penalty": 8.0,
         "injuries": [
           "Boone Jenner (C) \u2014 Injured Reserve",
@@ -678,7 +670,7 @@
         ]
       },
       "pick": "Washington Capitals",
-      "confidence": 69.4
+      "confidence": 68.1
     },
     {
       "sport": "NHL",
@@ -686,7 +678,7 @@
       "status": "12/21 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "FLA -218",
         "total": "O/U 6.5",
         "home_ml": "-218",
@@ -706,32 +698,29 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.4,
-        "proj_away": 2.9,
+        "proj_home": 3.5,
+        "proj_away": 3.0,
         "proj_margin": 0.5,
-        "proj_total": 6.3,
+        "proj_total": 6.5,
         "spread_pick": "St. Louis Blues +1.5",
         "spread_edge": -1.0,
-        "total_pick": "Lean UNDER 6.5",
-        "total_edge": -0.2
+        "total_pick": "Lean OVER 6.5",
+        "total_edge": 0.0
       },
       "home": {
         "name": "Florida Panthers",
         "record": "21-10-5",
         "win_prob": 62.2,
-        "injury_penalty": 4.0,
-        "injuries": [
-          "Jonah Gadjovich (LW) \u2014 Injured Reserve"
-        ]
+        "injury_penalty": 0.0,
+        "injuries": []
       },
       "away": {
         "name": "St. Louis Blues",
         "record": "19-14-4",
         "win_prob": 37.8,
-        "injury_penalty": 8.0,
+        "injury_penalty": 4.0,
         "injuries": [
-          "Dillon Dube (C) \u2014 Injured Reserve",
-          "Torey Krug (D) \u2014 Injured Reserve"
+          "Dillon Dube (C) \u2014 Injured Reserve"
         ]
       },
       "pick": "Florida Panthers",
@@ -743,7 +732,7 @@
       "status": "12/21 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "CBJ -112",
         "total": "O/U 5.5",
         "home_ml": "-108",
@@ -758,40 +747,39 @@
       },
       "edge": {
         "team": "Columbus Blue Jackets",
-        "edge_pct": 5.4,
+        "edge_pct": 2.5,
         "implied_pct": 52.8,
         "is_value": false
       },
       "projections": {
-        "proj_home": 2.9,
+        "proj_home": 3.0,
         "proj_away": 3.0,
-        "proj_margin": -0.1,
-        "proj_total": 6.0,
+        "proj_margin": 0.0,
+        "proj_total": 6.1,
         "spread_pick": "Philadelphia Flyers +1.5",
-        "spread_edge": 1.4,
+        "spread_edge": 1.5,
         "total_pick": "OVER 5.5",
-        "total_edge": 0.5
+        "total_edge": 0.6
       },
       "home": {
         "name": "Philadelphia Flyers",
         "record": "15-17-6",
-        "win_prob": 41.7,
-        "injury_penalty": 12.0,
+        "win_prob": 44.7,
+        "injury_penalty": 8.0,
         "injuries": [
           "Owen Tippett (RW) \u2014 Out",
-          "Dan Vladar (G) \u2014 Injured Reserve",
-          "Nikita Grebenkin (RW) \u2014 Injured Reserve"
+          "Dan Vladar (G) \u2014 Injured Reserve"
         ]
       },
       "away": {
         "name": "Columbus Blue Jackets",
         "record": "16-17-1",
-        "win_prob": 58.3,
+        "win_prob": 55.3,
         "injury_penalty": 0.0,
         "injuries": []
       },
       "pick": "Columbus Blue Jackets",
-      "confidence": 58.3
+      "confidence": 55.3
     },
     {
       "sport": "NHL",
@@ -799,7 +787,7 @@
       "status": "12/21 - 9:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "UTAH -290",
         "total": "O/U 6.5",
         "home_ml": "+235",
@@ -814,7 +802,7 @@
       },
       "edge": {
         "team": "Utah Mammoth",
-        "edge_pct": 7.6,
+        "edge_pct": 7.4,
         "implied_pct": 74.4,
         "is_value": false
       },
@@ -831,22 +819,21 @@
       "home": {
         "name": "Vancouver Canucks",
         "record": "7-29-2",
-        "win_prob": 18.1,
-        "injury_penalty": 22.0,
+        "win_prob": 18.3,
+        "injury_penalty": 21.5,
         "injuries": [
           "Elias Pettersson (C) \u2014 Day-To-Day",
           "Jake DeBrusk (LW) \u2014 Injured Reserve",
           "Zeev Buium (D) \u2014 Injured Reserve",
           "Filip Chytil (C) \u2014 Injured Reserve",
           "Guillaume Brisebois (D) \u2014 Injured Reserve",
-          "Mackenzie MacEachern (LW) \u2014 Injured Reserve",
-          "Thatcher Demko (G) \u2014 Injured Reserve"
+          "Mackenzie MacEachern (LW) \u2014 Injured Reserve"
         ]
       },
       "away": {
         "name": "Utah Mammoth",
         "record": "20-13-5",
-        "win_prob": 81.9,
+        "win_prob": 81.7,
         "injury_penalty": 10.2,
         "injuries": [
           "Logan Cooley (C) \u2014 Day-To-Day",
@@ -855,7 +842,7 @@
         ]
       },
       "pick": "Utah Mammoth",
-      "confidence": 81.9
+      "confidence": 81.7
     },
     {
       "sport": "NHL",
@@ -863,7 +850,7 @@
       "status": "12/21 - 10:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "CAR -162",
         "total": "O/U 6.5",
         "home_ml": "+136",
