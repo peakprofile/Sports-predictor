@@ -359,8 +359,8 @@
     "matchup": "Utah Jazz @ Cleveland Cavaliers",
     "pick": "UNDER 238.5 (-112)",
     "odds": "-112",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.89
   },
   {
     "id": "2026-12-20|NBA|TOTAL|Golden State Warriors @ Milwaukee Bucks",
@@ -425,8 +425,8 @@
     "matchup": "Sacramento Kings @ Miami Heat",
     "pick": "UNDER 233.5 (-118)",
     "odds": "-118",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.85
   },
   {
     "id": "2026-12-20|NHL|SPREAD|Tampa Bay Lightning @ Detroit Red Wings",
