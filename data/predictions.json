@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 08:53 UTC",
+  "updated_at": "2026-12-21 10:46 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -9,14 +9,14 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "PHI -2.5",
-        "total": "O/U 213.5",
+        "total": "O/U 212.5",
         "home_ml": "+118",
         "away_ml": "-140",
         "home_spread": 2.5,
-        "spread_odds": "-112",
+        "spread_odds": "-111",
         "total_odds": "-107",
-        "home_spread_odds": "-112",
-        "away_spread_odds": "-108",
+        "home_spread_odds": "-111",
+        "away_spread_odds": "-109",
         "over_odds": "-107",
         "under_odds": "-113"
       },
@@ -33,8 +33,8 @@
         "proj_total": 225.2,
         "spread_pick": "Charlotte Hornets +2.5",
         "spread_edge": 1.6,
-        "total_pick": "OVER 213.5",
-        "total_edge": 11.7
+        "total_pick": "OVER 212.5",
+        "total_edge": 12.7
       },
       "home": {
         "name": "Charlotte Hornets",
@@ -127,17 +127,17 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "ORL -10.5",
-        "total": "O/U 218.5",
+        "spread": "ORL -11.5",
+        "total": "O/U 217.5",
         "home_ml": "-524",
         "away_ml": "+397",
-        "home_spread": -10.5,
-        "spread_odds": "-115",
-        "total_odds": "-105",
-        "home_spread_odds": "-115",
-        "away_spread_odds": "-105",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "home_spread": -11.5,
+        "spread_odds": "-104",
+        "total_odds": "-110",
+        "home_spread_odds": "-104",
+        "away_spread_odds": "-117",
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Sacramento Kings",
@@ -150,10 +150,10 @@
         "proj_away": 105.5,
         "proj_margin": 4.2,
         "proj_total": 215.2,
-        "spread_pick": "Sacramento Kings +10.5",
-        "spread_edge": -6.3,
-        "total_pick": "UNDER 218.5",
-        "total_edge": -3.3
+        "spread_pick": "Sacramento Kings +11.5",
+        "spread_edge": -7.3,
+        "total_pick": "UNDER 217.5",
+        "total_edge": -2.3
       },
       "home": {
         "name": "Orlando Magic",
@@ -249,7 +249,7 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "MIA -7.5",
-        "total": "O/U 234.5",
+        "total": "O/U 235.5",
         "home_ml": "-303",
         "away_ml": "+246",
         "home_spread": -7.5,
@@ -273,8 +273,8 @@
         "proj_total": 226.7,
         "spread_pick": "Miami Heat -7.5",
         "spread_edge": 1.1,
-        "total_pick": "UNDER 234.5",
-        "total_edge": -7.8
+        "total_pick": "UNDER 235.5",
+        "total_edge": -8.8
       },
       "home": {
         "name": "Miami Heat",
@@ -372,20 +372,20 @@
         "provider": "Draft Kings",
         "spread": "MEM -3.5",
         "total": "O/U 228.5",
-        "home_ml": "+149",
-        "away_ml": "-177",
+        "home_ml": "+152",
+        "away_ml": "-182",
         "home_spread": 3.5,
-        "spread_odds": "-106",
-        "total_odds": "-105",
-        "home_spread_odds": "-106",
-        "away_spread_odds": "-114",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "spread_odds": "-104",
+        "total_odds": "-115",
+        "home_spread_odds": "-104",
+        "away_spread_odds": "-117",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Memphis Grizzlies",
-        "edge_pct": 3.8,
-        "implied_pct": 63.9,
+        "edge_pct": 3.2,
+        "implied_pct": 64.5,
         "is_value": false
       },
       "projections": {
@@ -435,17 +435,17 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "SA -15.5",
-        "total": "O/U 224.5",
+        "spread": "SA -14.5",
+        "total": "O/U 223.5",
         "home_ml": "-970",
         "away_ml": "+640",
-        "home_spread": -15.5,
-        "spread_odds": "-108",
-        "total_odds": "-113",
-        "home_spread_odds": "-108",
-        "away_spread_odds": "-112",
-        "over_odds": "-113",
-        "under_odds": "-107"
+        "home_spread": -14.5,
+        "spread_odds": "-115",
+        "total_odds": "-112",
+        "home_spread_odds": "-115",
+        "away_spread_odds": "-105",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "San Antonio Spurs",
@@ -458,10 +458,10 @@
         "proj_away": 102.2,
         "proj_margin": 15.0,
         "proj_total": 219.4,
-        "spread_pick": "Milwaukee Bucks +15.5",
-        "spread_edge": -0.5,
-        "total_pick": "UNDER 224.5",
-        "total_edge": -5.1
+        "spread_pick": "San Antonio Spurs -14.5",
+        "spread_edge": 0.5,
+        "total_pick": "UNDER 223.5",
+        "total_edge": -4.1
       },
       "home": {
         "name": "San Antonio Spurs",
@@ -498,7 +498,7 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "LAL -10.5",
-        "total": "O/U 229.5",
+        "total": "O/U 228.5",
         "home_ml": "-394",
         "away_ml": "+311",
         "home_spread": -10.5,
@@ -522,8 +522,8 @@
         "proj_total": 225.4,
         "spread_pick": "Los Angeles Lakers -10.5",
         "spread_edge": 3.4,
-        "total_pick": "UNDER 229.5",
-        "total_edge": -4.1
+        "total_pick": "UNDER 228.5",
+        "total_edge": -3.1
       },
       "home": {
         "name": "Los Angeles Lakers",
@@ -903,6 +903,17 @@
   "best_plays": [
     {
       "sport": "NBA",
+      "matchup": "Philadelphia 76ers @ Charlotte Hornets",
+      "status": "12/21 - 7:00 PM EST",
+      "market": "TOTAL",
+      "pick": "OVER 212.5 (-107)",
+      "edge_label": "+12.7 pts vs O/U",
+      "reason": "Line: O/U 212.5 \u00b7 Proj total 225.2",
+      "score": 22.86,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
       "matchup": "Denver Nuggets @ LA Clippers",
       "status": "12/21 - 10:30 PM EST",
       "market": "TOTAL",
@@ -914,21 +925,10 @@
     },
     {
       "sport": "NBA",
-      "matchup": "Philadelphia 76ers @ Charlotte Hornets",
-      "status": "12/21 - 7:00 PM EST",
-      "market": "TOTAL",
-      "pick": "OVER 213.5 (-107)",
-      "edge_label": "+11.7 pts vs O/U",
-      "reason": "Line: O/U 213.5 \u00b7 Proj total 225.2",
-      "score": 21.06,
-      "is_top": true
-    },
-    {
-      "sport": "NBA",
       "matchup": "Memphis Grizzlies @ New Orleans Pelicans",
       "status": "12/21 - 8:00 PM EST",
       "market": "TOTAL",
-      "pick": "UNDER 228.5 (-115)",
+      "pick": "UNDER 228.5 (-105)",
       "edge_label": "+11.3 pts vs O/U",
       "reason": "Line: O/U 228.5 \u00b7 Proj total 217.2",
       "score": 20.34,
@@ -950,10 +950,21 @@
       "matchup": "Sacramento Kings @ Orlando Magic",
       "status": "12/21 - 7:00 PM EST",
       "market": "SPREAD",
-      "pick": "Sacramento Kings +10.5 (-105)",
-      "edge_label": "+6.3 pts vs line",
-      "reason": "Line: ORL -10.5 \u00b7 Proj margin +4.2",
-      "score": 15.75,
+      "pick": "Sacramento Kings +11.5 (-117)",
+      "edge_label": "+7.3 pts vs line",
+      "reason": "Line: ORL -11.5 \u00b7 Proj margin +4.2",
+      "score": 18.25,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Chicago Bulls @ Miami Heat",
+      "status": "12/21 - 7:30 PM EST",
+      "market": "TOTAL",
+      "pick": "UNDER 235.5 (-108)",
+      "edge_label": "+8.8 pts vs O/U",
+      "reason": "Line: O/U 235.5 \u00b7 Proj total 226.7",
+      "score": 15.84,
       "is_top": true
     },
     {
@@ -976,17 +987,6 @@
       "edge_label": "+1.5 goals vs line",
       "reason": "Line: CAR -162 \u00b7 Proj margin -0",
       "score": 15.0,
-      "is_top": true
-    },
-    {
-      "sport": "NBA",
-      "matchup": "Phoenix Suns @ Minnesota Timberwolves",
-      "status": "12/21 - 8:00 PM EST",
-      "market": "SPREAD",
-      "pick": "Phoenix Suns +9.5 (-117)",
-      "edge_label": "+5.8 pts vs line",
-      "reason": "Line: MIN -9.5 \u00b7 Proj margin +3.7",
-      "score": 14.5,
       "is_top": true
     }
   ],
