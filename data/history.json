@@ -392,8 +392,8 @@
     "matchup": "Indiana Pacers @ LA Clippers",
     "pick": "UNDER 224.5 (-115)",
     "odds": "-115",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-20|NHL|ML|Seattle Kraken @ Colorado Avalanche",

@@ -1128,12 +1128,12 @@
   "best_plays_locked_at": "2026-12-20 14:35 UTC",
   "pnl": {
     "wins": 25,
-    "losses": 14,
+    "losses": 15,
     "pushes": 0,
-    "pending": 1,
-    "win_pct": 64.1,
-    "units": 6.8,
-    "roi_pct": 17.4,
+    "pending": 0,
+    "win_pct": 62.5,
+    "units": 5.8,
+    "roi_pct": 14.5,
     "recent": [
       {
         "id": "2026-12-20|NHL|SPREAD|Tampa Bay Lightning @ Detroit Red Wings",
@@ -1187,8 +1187,8 @@
         "matchup": "Indiana Pacers @ LA Clippers",
         "pick": "UNDER 224.5 (-115)",
         "odds": "-115",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "LOSS",
+        "profit_units": -1.0
       },
       {
         "id": "2026-12-20|NBA|TOTAL|Detroit Pistons @ Boston Celtics",
