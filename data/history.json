@@ -414,8 +414,8 @@
     "matchup": "Dallas Stars @ Winnipeg Jets",
     "pick": "Winnipeg Jets +1.5 (-265)",
     "odds": "-265",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-20|NBA|TOTAL|Sacramento Kings @ Miami Heat",
@@ -436,7 +436,7 @@
     "matchup": "Tampa Bay Lightning @ Detroit Red Wings",
     "pick": "Detroit Red Wings +1.5 (-238)",
     "odds": "-238",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.42
   }
 ]
