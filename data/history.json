@@ -438,5 +438,93 @@
     "odds": "-238",
     "status": "WIN",
     "profit_units": 0.42
+  },
+  {
+    "id": "2026-12-21|NBA|TOTAL|Denver Nuggets @ LA Clippers",
+    "date": "2026-12-21",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Denver Nuggets @ LA Clippers",
+    "pick": "UNDER 230.5 (-105)",
+    "odds": "-105",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-21|NBA|TOTAL|Philadelphia 76ers @ Charlotte Hornets",
+    "date": "2026-12-21",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Philadelphia 76ers @ Charlotte Hornets",
+    "pick": "OVER 213.5 (-114)",
+    "odds": "-114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-21|NBA|SPREAD|Portland Trail Blazers @ Brooklyn Nets",
+    "date": "2026-12-21",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "Portland Trail Blazers @ Brooklyn Nets",
+    "pick": "Brooklyn Nets +6.5 (-104)",
+    "odds": "-104",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-21|NBA|SPREAD|Sacramento Kings @ Orlando Magic",
+    "date": "2026-12-21",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "Sacramento Kings @ Orlando Magic",
+    "pick": "Sacramento Kings +11.5 (-114)",
+    "odds": "-114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-21|NBA|TOTAL|Memphis Grizzlies @ New Orleans Pelicans",
+    "date": "2026-12-21",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Memphis Grizzlies @ New Orleans Pelicans",
+    "pick": "UNDER 226.5 (-106)",
+    "odds": "-106",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-21|NBA|ML|Phoenix Suns @ Minnesota Timberwolves",
+    "date": "2026-12-21",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Phoenix Suns @ Minnesota Timberwolves",
+    "pick": "Phoenix Suns (+290)",
+    "odds": "+290",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-21|NBA|TOTAL|Chicago Bulls @ Miami Heat",
+    "date": "2026-12-21",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Chicago Bulls @ Miami Heat",
+    "pick": "UNDER 234.5 (-106)",
+    "odds": "-106",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-21|NHL|SPREAD|Columbus Blue Jackets @ Philadelphia Flyers",
+    "date": "2026-12-21",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Columbus Blue Jackets @ Philadelphia Flyers",
+    "pick": "Philadelphia Flyers +1.5 (-270)",
+    "odds": "-270",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
