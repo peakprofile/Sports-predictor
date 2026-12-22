@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 14:37 UTC",
+  "updated_at": "2026-12-22 14:45 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,8 +7,8 @@
       "status": "12/22 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "Washington Wizards -1.5",
+        "provider": "Draft Kings",
+        "spread": "WSH -1.5",
         "total": "O/U 221.5",
         "home_ml": "-112",
         "away_ml": "-105",
@@ -70,23 +70,23 @@
       "status": "12/22 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Oklahoma City Thunder -1.5",
+        "provider": "Draft Kings",
+        "spread": "OKC -1.5",
         "total": "O/U 218.5",
         "home_ml": "-122",
-        "away_ml": "+104",
+        "away_ml": "+103",
         "home_spread": -1.5,
-        "spread_odds": "-110",
-        "total_odds": "-110",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "spread_odds": "-112",
+        "total_odds": "-115",
+        "home_spread_odds": "-112",
+        "away_spread_odds": "-108",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Detroit Pistons",
-        "edge_pct": 2.5,
-        "implied_pct": 49.0,
+        "edge_pct": 2.3,
+        "implied_pct": 49.3,
         "is_value": false
       },
       "projections": {
@@ -134,23 +134,23 @@
       "status": "12/22 - 10:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Golden State Warriors -3.5",
+        "provider": "Draft Kings",
+        "spread": "GS -3.5",
         "total": "O/U 227.5",
-        "home_ml": "-152",
-        "away_ml": "+128",
+        "home_ml": "-155",
+        "away_ml": "+130",
         "home_spread": -3.5,
-        "spread_odds": "-110",
+        "spread_odds": "-109",
         "total_odds": "-110",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
+        "home_spread_odds": "-109",
+        "away_spread_odds": "-111",
         "over_odds": "-110",
         "under_odds": "-110"
       },
       "edge": {
         "team": "Dallas Mavericks",
-        "edge_pct": 6.7,
-        "implied_pct": 43.9,
+        "edge_pct": 7.0,
+        "implied_pct": 43.5,
         "is_value": false
       },
       "projections": {
@@ -202,23 +202,23 @@
       "status": "12/22 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Tampa Bay Lightning -1.5",
+        "provider": "Draft Kings",
+        "spread": "TB -245",
         "total": "O/U 6.5",
-        "home_ml": "-235",
-        "away_ml": "+190",
+        "home_ml": "-245",
+        "away_ml": "+200",
         "home_spread": -1.5,
         "spread_odds": "+110",
         "total_odds": "+110",
         "home_spread_odds": "+110",
-        "away_spread_odds": "-134",
+        "away_spread_odds": "-130",
         "over_odds": "+110",
-        "under_odds": "-134"
+        "under_odds": "-130"
       },
       "edge": {
         "team": "St. Louis Blues",
-        "edge_pct": 24.3,
-        "implied_pct": 34.5,
+        "edge_pct": 25.4,
+        "implied_pct": 33.3,
         "is_value": true
       },
       "projections": {
@@ -263,23 +263,23 @@
       "status": "12/22 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Boston Bruins -1.5",
+        "provider": "Draft Kings",
+        "spread": "BOS -115",
         "total": "O/U 6.5",
-        "home_ml": "-106",
-        "away_ml": "-113",
+        "home_ml": "-105",
+        "away_ml": "-115",
         "home_spread": 1.5,
-        "spread_odds": "-280",
-        "total_odds": "+100",
-        "home_spread_odds": "-280",
+        "spread_odds": "-270",
+        "total_odds": "+110",
+        "home_spread_odds": "-270",
         "away_spread_odds": "+220",
-        "over_odds": "+100",
-        "under_odds": "-122"
+        "over_odds": "+110",
+        "under_odds": "-130"
       },
       "edge": {
         "team": "New York Islanders",
-        "edge_pct": -0.8,
-        "implied_pct": 51.5,
+        "edge_pct": -0.6,
+        "implied_pct": 51.2,
         "is_value": false
       },
       "projections": {
@@ -327,23 +327,23 @@
       "status": "12/22 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "New Jersey Devils -1.5",
+        "provider": "Draft Kings",
+        "spread": "NJ -162",
         "total": "O/U 6.5",
-        "home_ml": "+132",
-        "away_ml": "-160",
+        "home_ml": "+136",
+        "away_ml": "-162",
         "home_spread": 1.5,
-        "spread_odds": "-192",
+        "spread_odds": "-185",
         "total_odds": "-110",
-        "home_spread_odds": "-192",
+        "home_spread_odds": "-185",
         "away_spread_odds": "+154",
         "over_odds": "-110",
         "under_odds": "-110"
       },
       "edge": {
         "team": "New Jersey Devils",
-        "edge_pct": 4.1,
-        "implied_pct": 61.5,
+        "edge_pct": 3.8,
+        "implied_pct": 61.8,
         "is_value": false
       },
       "projections": {
@@ -386,23 +386,23 @@
       "status": "12/22 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Buffalo Sabres -1.5",
+        "provider": "Draft Kings",
+        "spread": "BUF -118",
         "total": "O/U 6.5",
-        "home_ml": "+100",
-        "away_ml": "-120",
+        "home_ml": "-102",
+        "away_ml": "-118",
         "home_spread": 1.5,
-        "spread_odds": "-250",
-        "total_odds": "-122",
-        "home_spread_odds": "-250",
-        "away_spread_odds": "+198",
-        "over_odds": "-122",
-        "under_odds": "+100"
+        "spread_odds": "-245",
+        "total_odds": "-125",
+        "home_spread_odds": "-245",
+        "away_spread_odds": "+200",
+        "over_odds": "-125",
+        "under_odds": "+105"
       },
       "edge": {
         "team": "Buffalo Sabres",
-        "edge_pct": 5.9,
-        "implied_pct": 54.5,
+        "edge_pct": 6.3,
+        "implied_pct": 54.1,
         "is_value": false
       },
       "projections": {
@@ -507,23 +507,23 @@
       "status": "12/22 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Detroit Red Wings -1.5",
+        "provider": "Draft Kings",
+        "spread": "DET -155",
         "total": "O/U 5.5",
-        "home_ml": "-154",
-        "away_ml": "+128",
+        "home_ml": "-155",
+        "away_ml": "+130",
         "home_spread": -1.5,
-        "spread_odds": "+164",
-        "total_odds": "-115",
-        "home_spread_odds": "+164",
+        "spread_odds": "+170",
+        "total_odds": "-112",
+        "home_spread_odds": "+170",
         "away_spread_odds": "-205",
-        "over_odds": "-115",
-        "under_odds": "-105"
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Detroit Red Wings",
-        "edge_pct": 2.2,
-        "implied_pct": 60.6,
+        "edge_pct": 2.0,
+        "implied_pct": 60.8,
         "is_value": false
       },
       "projections": {
@@ -569,18 +569,18 @@
       "status": "12/22 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Nashville Predators -1.5",
+        "provider": "Draft Kings",
+        "spread": "NSH -162",
         "total": "O/U 6.5",
         "home_ml": "-162",
-        "away_ml": "+134",
+        "away_ml": "+136",
         "home_spread": -1.5,
-        "spread_odds": "+154",
-        "total_odds": "+112",
-        "home_spread_odds": "+154",
-        "away_spread_odds": "-192",
-        "over_odds": "+112",
-        "under_odds": "-138"
+        "spread_odds": "+170",
+        "total_odds": "+114",
+        "home_spread_odds": "+170",
+        "away_spread_odds": "-205",
+        "over_odds": "+114",
+        "under_odds": "-135"
       },
       "edge": {
         "team": "Nashville Predators",
@@ -626,23 +626,23 @@
       "status": "12/22 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Dallas Stars -1.5",
+        "provider": "Draft Kings",
+        "spread": "DAL -245",
         "total": "O/U 5.5",
-        "home_ml": "-235",
-        "away_ml": "+190",
+        "home_ml": "-245",
+        "away_ml": "+200",
         "home_spread": -1.5,
-        "spread_odds": "+114",
-        "total_odds": "-118",
-        "home_spread_odds": "+114",
-        "away_spread_odds": "-140",
-        "over_odds": "-118",
-        "under_odds": "-104"
+        "spread_odds": "+120",
+        "total_odds": "-115",
+        "home_spread_odds": "+120",
+        "away_spread_odds": "-142",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Calgary Flames",
-        "edge_pct": 5.4,
-        "implied_pct": 34.5,
+        "edge_pct": 6.5,
+        "implied_pct": 33.3,
         "is_value": false
       },
       "projections": {
@@ -688,23 +688,23 @@
       "status": "12/22 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Minnesota Wild -1.5",
+        "provider": "Draft Kings",
+        "spread": "MIN -192",
         "total": "O/U 6.5",
-        "home_ml": "-194",
+        "home_ml": "-192",
         "away_ml": "+160",
         "home_spread": -1.5,
-        "spread_odds": "+126",
-        "total_odds": "+112",
-        "home_spread_odds": "+126",
-        "away_spread_odds": "-154",
-        "over_odds": "+112",
-        "under_odds": "-138"
+        "spread_odds": "+130",
+        "total_odds": "+114",
+        "home_spread_odds": "+130",
+        "away_spread_odds": "-155",
+        "over_odds": "+114",
+        "under_odds": "-135"
       },
       "edge": {
         "team": "Minnesota Wild",
-        "edge_pct": 9.1,
-        "implied_pct": 66.0,
+        "edge_pct": 9.3,
+        "implied_pct": 65.8,
         "is_value": false
       },
       "projections": {
@@ -744,23 +744,23 @@
       "status": "12/22 - 9:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Vegas Golden Knights -1.5",
+        "provider": "Draft Kings",
+        "spread": "VGK -118",
         "total": "O/U 6.5",
-        "home_ml": "+100",
-        "away_ml": "-120",
+        "home_ml": "-102",
+        "away_ml": "-118",
         "home_spread": 1.5,
         "spread_odds": "-245",
-        "total_odds": "-128",
+        "total_odds": "-130",
         "home_spread_odds": "-245",
-        "away_spread_odds": "+194",
-        "over_odds": "-128",
-        "under_odds": "+104"
+        "away_spread_odds": "+200",
+        "over_odds": "-130",
+        "under_odds": "+110"
       },
       "edge": {
         "team": "Vegas Golden Knights",
-        "edge_pct": 15.5,
-        "implied_pct": 54.5,
+        "edge_pct": 15.9,
+        "implied_pct": 54.1,
         "is_value": true
       },
       "projections": {
@@ -804,18 +804,18 @@
       "status": "12/22 - 9:40 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "San Jose Sharks -1.5",
+        "provider": "Draft Kings",
+        "spread": "SJ -122",
         "total": "O/U 6.5",
         "home_ml": "+102",
         "away_ml": "-122",
         "home_spread": 1.5,
-        "spread_odds": "-220",
+        "spread_odds": "-218",
         "total_odds": "-130",
-        "home_spread_odds": "-220",
-        "away_spread_odds": "+176",
+        "home_spread_odds": "-218",
+        "away_spread_odds": "+180",
         "over_odds": "-130",
-        "under_odds": "+106"
+        "under_odds": "+110"
       },
       "edge": {
         "team": "Seattle Kraken",
