@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 20:37 UTC",
+  "updated_at": "2026-12-22 22:35 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -71,16 +71,16 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "OKC -1.5",
-        "total": "O/U 219.5",
+        "total": "O/U 218.5",
         "home_ml": "-118",
         "away_ml": "+100",
         "home_spread": -1.5,
         "spread_odds": "-107",
-        "total_odds": "-105",
+        "total_odds": "-111",
         "home_spread_odds": "-107",
         "away_spread_odds": "-113",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "over_odds": "-111",
+        "under_odds": "-109"
       },
       "edge": {
         "team": "Detroit Pistons",
@@ -95,8 +95,8 @@
         "proj_total": 218.2,
         "spread_pick": "Lean Oklahoma City Thunder",
         "spread_edge": 0.3,
-        "total_pick": "UNDER 219.5",
-        "total_edge": -1.3
+        "total_pick": "Lean UNDER 218.5",
+        "total_edge": -0.3
       },
       "home": {
         "name": "Oklahoma City Thunder",
@@ -135,22 +135,22 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "DAL -2.5",
+        "spread": "DAL -3.5",
         "total": "O/U 221.5",
-        "home_ml": "+109",
-        "away_ml": "-130",
-        "home_spread": 2.5,
-        "spread_odds": "-117",
-        "total_odds": "-114",
-        "home_spread_odds": "-117",
-        "away_spread_odds": "-103",
-        "over_odds": "-114",
-        "under_odds": "-106"
+        "home_ml": "+129",
+        "away_ml": "-153",
+        "home_spread": 3.5,
+        "spread_odds": "-118",
+        "total_odds": "-112",
+        "home_spread_odds": "-118",
+        "away_spread_odds": "-102",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Golden State Warriors",
-        "edge_pct": 0.5,
-        "implied_pct": 47.8,
+        "edge_pct": 4.7,
+        "implied_pct": 43.7,
         "is_value": false
       },
       "projections": {
@@ -158,8 +158,8 @@
         "proj_away": 108.4,
         "proj_margin": 1.6,
         "proj_total": 218.4,
-        "spread_pick": "Golden State Warriors +2.5",
-        "spread_edge": 4.1,
+        "spread_pick": "Golden State Warriors +3.5",
+        "spread_edge": 5.1,
         "total_pick": "UNDER 221.5",
         "total_edge": -3.1
       },
@@ -186,10 +186,10 @@
         "win_prob": 51.6,
         "injury_penalty": 22.0,
         "injuries": [
+          "Tarik Biberovic (F) \u2014 Out",
           "Naji Marshall (F) \u2014 Day-To-Day",
           "Jett Howard (G) \u2014 Out",
           "Sergio de Larrea (F) \u2014 Out",
-          "Tarik Biberovic (F) \u2014 Out",
           "Kyrie Irving (G) \u2014 Out",
           "Dereck Lively II (C) \u2014 Out",
           "P.J. Washington (F) \u2014 Out"
@@ -331,22 +331,22 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "NJ -162",
+        "spread": "NJ -155",
         "total": "O/U 6.5",
-        "home_ml": "+136",
-        "away_ml": "-162",
+        "home_ml": "+130",
+        "away_ml": "-155",
         "home_spread": 1.5,
         "spread_odds": "-185",
-        "total_odds": "-105",
+        "total_odds": "-108",
         "home_spread_odds": "-185",
         "away_spread_odds": "+154",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "New Jersey Devils",
-        "edge_pct": 10.2,
-        "implied_pct": 61.8,
+        "edge_pct": 11.2,
+        "implied_pct": 60.8,
         "is_value": true
       },
       "projections": {
@@ -762,11 +762,11 @@
         "away_ml": "-118",
         "home_spread": 1.5,
         "spread_odds": "-245",
-        "total_odds": "-130",
+        "total_odds": "-125",
         "home_spread_odds": "-245",
         "away_spread_odds": "+200",
-        "over_odds": "-130",
-        "under_odds": "+110"
+        "over_odds": "-125",
+        "under_odds": "+105"
       },
       "edge": {
         "team": "Vegas Golden Knights",
