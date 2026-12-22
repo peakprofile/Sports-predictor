@@ -526,5 +526,93 @@
     "odds": "-270",
     "status": "WIN",
     "profit_units": 0.37
+  },
+  {
+    "id": "2026-12-22|NHL|ML|St. Louis Blues @ Tampa Bay Lightning",
+    "date": "2026-12-22",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "St. Louis Blues @ Tampa Bay Lightning",
+    "pick": "St. Louis Blues (+190)",
+    "odds": "+190",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-22|NHL|SPREAD|Montreal Canadiens @ Columbus Blue Jackets",
+    "date": "2026-12-22",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Montreal Canadiens @ Columbus Blue Jackets",
+    "pick": "Columbus Blue Jackets +1.5 (-185)",
+    "odds": "-185",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-22|NHL|SPREAD|San Jose Sharks @ Seattle Kraken",
+    "date": "2026-12-22",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "San Jose Sharks @ Seattle Kraken",
+    "pick": "Seattle Kraken +1.5 (-220)",
+    "odds": "-220",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-22|NHL|ML|Vegas Golden Knights @ Anaheim Ducks",
+    "date": "2026-12-22",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Vegas Golden Knights @ Anaheim Ducks",
+    "pick": "Vegas Golden Knights (-120)",
+    "odds": "-120",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-22|NHL|SPREAD|Boston Bruins @ New York Islanders",
+    "date": "2026-12-22",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Boston Bruins @ New York Islanders",
+    "pick": "New York Islanders +1.5 (-280)",
+    "odds": "-280",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-22|NBA|TOTAL|Dallas Mavericks @ Golden State Warriors",
+    "date": "2026-12-22",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Dallas Mavericks @ Golden State Warriors",
+    "pick": "UNDER 227.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-22|NHL|SPREAD|Buffalo Sabres @ Pittsburgh Penguins",
+    "date": "2026-12-22",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Buffalo Sabres @ Pittsburgh Penguins",
+    "pick": "Pittsburgh Penguins +1.5 (-250)",
+    "odds": "-250",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-22|NHL|SPREAD|New Jersey Devils @ New York Rangers",
+    "date": "2026-12-22",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "New Jersey Devils @ New York Rangers",
+    "pick": "New York Rangers +1.5 (-192)",
+    "odds": "-192",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
