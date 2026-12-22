@@ -458,8 +458,8 @@
     "matchup": "Philadelphia 76ers @ Charlotte Hornets",
     "pick": "OVER 213.5 (-114)",
     "odds": "-114",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-21|NBA|SPREAD|Portland Trail Blazers @ Brooklyn Nets",
@@ -480,8 +480,8 @@
     "matchup": "Sacramento Kings @ Orlando Magic",
     "pick": "Sacramento Kings +11.5 (-114)",
     "odds": "-114",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-21|NBA|TOTAL|Memphis Grizzlies @ New Orleans Pelicans",
@@ -524,7 +524,7 @@
     "matchup": "Columbus Blue Jackets @ Philadelphia Flyers",
     "pick": "Philadelphia Flyers +1.5 (-270)",
     "odds": "-270",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.37
   }
 ]
