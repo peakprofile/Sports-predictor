@@ -447,8 +447,8 @@
     "matchup": "Denver Nuggets @ LA Clippers",
     "pick": "UNDER 230.5 (-105)",
     "odds": "-105",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.95
   },
   {
     "id": "2026-12-21|NBA|TOTAL|Philadelphia 76ers @ Charlotte Hornets",
