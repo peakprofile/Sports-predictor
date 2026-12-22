@@ -469,8 +469,8 @@
     "matchup": "Portland Trail Blazers @ Brooklyn Nets",
     "pick": "Brooklyn Nets +6.5 (-104)",
     "odds": "-104",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.96
   },
   {
     "id": "2026-12-21|NBA|SPREAD|Sacramento Kings @ Orlando Magic",
@@ -491,8 +491,8 @@
     "matchup": "Memphis Grizzlies @ New Orleans Pelicans",
     "pick": "UNDER 226.5 (-106)",
     "odds": "-106",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.94
   },
   {
     "id": "2026-12-21|NBA|ML|Phoenix Suns @ Minnesota Timberwolves",
@@ -502,8 +502,8 @@
     "matchup": "Phoenix Suns @ Minnesota Timberwolves",
     "pick": "Phoenix Suns (+290)",
     "odds": "+290",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 2.9
   },
   {
     "id": "2026-12-21|NBA|TOTAL|Chicago Bulls @ Miami Heat",
@@ -513,8 +513,8 @@
     "matchup": "Chicago Bulls @ Miami Heat",
     "pick": "UNDER 234.5 (-106)",
     "odds": "-106",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-21|NHL|SPREAD|Columbus Blue Jackets @ Philadelphia Flyers",
