@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 18:42 UTC",
+  "updated_at": "2026-12-23 20:32 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,16 +7,16 @@
       "status": "12/23 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ATL -2.5",
         "total": "O/U 219.5",
         "home_ml": "-142",
         "away_ml": "+119",
         "home_spread": -2.5,
-        "spread_odds": "-113",
+        "spread_odds": "-109",
         "total_odds": "-107",
-        "home_spread_odds": "-113",
-        "away_spread_odds": "-107",
+        "home_spread_odds": "-109",
+        "away_spread_odds": "-111",
         "over_odds": "-107",
         "under_odds": "-113"
       },
@@ -70,18 +70,18 @@
       "status": "12/23 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "ORL -3.5",
         "total": "O/U 207.5",
         "home_ml": "-166",
         "away_ml": "+140",
         "home_spread": -3.5,
         "spread_odds": "-113",
-        "total_odds": "-106",
+        "total_odds": "-115",
         "home_spread_odds": "-113",
         "away_spread_odds": "-107",
-        "over_odds": "-106",
-        "under_odds": "-115"
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Charlotte Hornets",
@@ -133,18 +133,18 @@
       "status": "12/23 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "CLE -8.5",
-        "total": "O/U 225.5",
+        "total": "O/U 224.5",
         "home_ml": "+270",
         "away_ml": "-336",
         "home_spread": 8.5,
         "spread_odds": "-108",
-        "total_odds": "-106",
+        "total_odds": "-110",
         "home_spread_odds": "-108",
         "away_spread_odds": "-112",
-        "over_odds": "-106",
-        "under_odds": "-115"
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Washington Wizards",
@@ -159,8 +159,8 @@
         "proj_total": 219.2,
         "spread_pick": "Washington Wizards +8.5",
         "spread_edge": 8.5,
-        "total_pick": "UNDER 225.5",
-        "total_edge": -6.3
+        "total_pick": "UNDER 224.5",
+        "total_edge": -5.3
       },
       "home": {
         "name": "Washington Wizards",
@@ -194,11 +194,11 @@
       "status": "12/23 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "BOS -10.5",
         "total": "O/U 215.5",
-        "home_ml": "-447",
-        "away_ml": "+347",
+        "home_ml": "-463",
+        "away_ml": "+358",
         "home_spread": -10.5,
         "spread_odds": "-104",
         "total_odds": "-114",
@@ -209,8 +209,8 @@
       },
       "edge": {
         "team": "Portland Trail Blazers",
-        "edge_pct": 7.0,
-        "implied_pct": 22.4,
+        "edge_pct": 7.5,
+        "implied_pct": 21.8,
         "is_value": false
       },
       "projections": {
@@ -255,7 +255,7 @@
       "status": "12/23 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "SA -11.5",
         "total": "O/U 215.5",
         "home_ml": "+404",
@@ -314,18 +314,18 @@
       "status": "12/23 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "MIA -9.5",
-        "total": "O/U 237.5",
+        "provider": "DraftKings",
+        "spread": "MIA -8.5",
+        "total": "O/U 236.5",
         "home_ml": "-345",
         "away_ml": "+276",
-        "home_spread": -9.5,
-        "spread_odds": "-106",
-        "total_odds": "-108",
-        "home_spread_odds": "-106",
-        "away_spread_odds": "-114",
-        "over_odds": "-108",
-        "under_odds": "-112"
+        "home_spread": -8.5,
+        "spread_odds": "-115",
+        "total_odds": "-112",
+        "home_spread_odds": "-115",
+        "away_spread_odds": "-105",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Miami Heat",
@@ -338,10 +338,10 @@
         "proj_away": 108.8,
         "proj_margin": 10.2,
         "proj_total": 227.9,
-        "spread_pick": "Miami Heat -9.5",
-        "spread_edge": 0.7,
-        "total_pick": "UNDER 237.5",
-        "total_edge": -9.6
+        "spread_pick": "Miami Heat -8.5",
+        "spread_edge": 1.7,
+        "total_pick": "UNDER 236.5",
+        "total_edge": -8.6
       },
       "home": {
         "name": "Miami Heat",
@@ -371,18 +371,18 @@
       "status": "12/23 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "NY -6.5",
-        "total": "O/U 223.5",
+        "total": "O/U 224.5",
         "home_ml": "-242",
         "away_ml": "+200",
         "home_spread": -6.5,
         "spread_odds": "-104",
-        "total_odds": "-112",
+        "total_odds": "-106",
         "home_spread_odds": "-104",
         "away_spread_odds": "-116",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "over_odds": "-106",
+        "under_odds": "-114"
       },
       "edge": {
         "team": "Utah Jazz",
@@ -397,8 +397,8 @@
         "proj_total": 217.6,
         "spread_pick": "Utah Jazz +6.5",
         "spread_edge": -2.5,
-        "total_pick": "UNDER 223.5",
-        "total_edge": -5.9
+        "total_pick": "UNDER 224.5",
+        "total_edge": -6.9
       },
       "home": {
         "name": "New York Knicks",
@@ -432,18 +432,18 @@
       "status": "12/23 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "HOU -5.5",
-        "total": "O/U 222.5",
+        "total": "O/U 224.5",
         "home_ml": "+181",
         "away_ml": "-218",
         "home_spread": 5.5,
         "spread_odds": "-108",
-        "total_odds": "-112",
+        "total_odds": "-114",
         "home_spread_odds": "-108",
         "away_spread_odds": "-112",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "over_odds": "-114",
+        "under_odds": "-106"
       },
       "edge": {
         "team": "Philadelphia 76ers",
@@ -458,8 +458,8 @@
         "proj_total": 229.4,
         "spread_pick": "Philadelphia 76ers +5.5",
         "spread_edge": 4.9,
-        "total_pick": "OVER 222.5",
-        "total_edge": 6.9
+        "total_pick": "OVER 224.5",
+        "total_edge": 4.9
       },
       "home": {
         "name": "Philadelphia 76ers",
@@ -493,39 +493,39 @@
       "status": "12/23 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MEM -6.5",
-        "total": "O/U 216.5",
-        "home_ml": "-264",
-        "away_ml": "+217",
+        "total": "O/U 218.5",
+        "home_ml": "-251",
+        "away_ml": "+207",
         "home_spread": -6.5,
-        "spread_odds": "-118",
-        "total_odds": "-114",
-        "home_spread_odds": "-118",
-        "away_spread_odds": "-103",
-        "over_odds": "-114",
-        "under_odds": "-107"
+        "spread_odds": "-116",
+        "total_odds": "-112",
+        "home_spread_odds": "-116",
+        "away_spread_odds": "-104",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Toronto Raptors",
-        "edge_pct": -0.2,
-        "implied_pct": 31.5,
+        "edge_pct": -1.6,
+        "implied_pct": 32.6,
         "is_value": false
       },
       "projections": {
         "proj_home": 111.7,
-        "proj_away": 105.7,
-        "proj_margin": 6.1,
-        "proj_total": 217.4,
+        "proj_away": 105.5,
+        "proj_margin": 6.2,
+        "proj_total": 217.2,
         "spread_pick": "Lean Toronto Raptors",
-        "spread_edge": -0.4,
-        "total_pick": "Lean OVER 216.5",
-        "total_edge": 0.9
+        "spread_edge": -0.3,
+        "total_pick": "UNDER 218.5",
+        "total_edge": -1.3
       },
       "home": {
         "name": "Memphis Grizzlies",
         "record": "20-11",
-        "win_prob": 68.7,
+        "win_prob": 69.0,
         "injury_penalty": 22.0,
         "injuries": [
           "Jaylen Wells (F) \u2014 Day-To-Day",
@@ -541,9 +541,10 @@
       "away": {
         "name": "Toronto Raptors",
         "record": "12-17",
-        "win_prob": 31.3,
-        "injury_penalty": 21.5,
+        "win_prob": 31.0,
+        "injury_penalty": 22.0,
         "injuries": [
+          "Jamison Battle (F) \u2014 Day-To-Day",
           "Jakob Poeltl (C) \u2014 Day-To-Day",
           "Trayce Jackson-Davis (F) \u2014 Out",
           "Scottie Barnes (F) \u2014 Out",
@@ -551,7 +552,7 @@
         ]
       },
       "pick": "Memphis Grizzlies",
-      "confidence": 68.7
+      "confidence": 69.0
     },
     {
       "sport": "NBA",
@@ -559,23 +560,23 @@
       "status": "12/23 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "MIN -10.5",
-        "total": "O/U 228.5",
-        "home_ml": "+330",
-        "away_ml": "-421",
-        "home_spread": 10.5,
-        "spread_odds": "-114",
-        "total_odds": "-114",
-        "home_spread_odds": "-114",
-        "away_spread_odds": "-106",
-        "over_odds": "-114",
-        "under_odds": "-106"
+        "provider": "DraftKings",
+        "spread": "MIN -11.5",
+        "total": "O/U 226.5",
+        "home_ml": "+359",
+        "away_ml": "-465",
+        "home_spread": 11.5,
+        "spread_odds": "-116",
+        "total_odds": "-115",
+        "home_spread_odds": "-116",
+        "away_spread_odds": "-105",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Milwaukee Bucks",
-        "edge_pct": -1.4,
-        "implied_pct": 23.3,
+        "edge_pct": 0.0,
+        "implied_pct": 21.8,
         "is_value": false
       },
       "projections": {
@@ -583,10 +584,10 @@
         "proj_away": 109.6,
         "proj_margin": -4.2,
         "proj_total": 214.9,
-        "spread_pick": "Milwaukee Bucks +10.5",
-        "spread_edge": 6.3,
-        "total_pick": "UNDER 228.5",
-        "total_edge": -13.6
+        "spread_pick": "Milwaukee Bucks +11.5",
+        "spread_edge": 7.3,
+        "total_pick": "UNDER 226.5",
+        "total_edge": -11.6
       },
       "home": {
         "name": "Milwaukee Bucks",
@@ -623,23 +624,23 @@
       "status": "12/23 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "OKC -1.5",
-        "total": "O/U 225.5",
-        "home_ml": "+109",
-        "away_ml": "-129",
-        "home_spread": 1.5,
-        "spread_odds": "-104",
-        "total_odds": "-113",
-        "home_spread_odds": "-104",
-        "away_spread_odds": "-116",
-        "over_odds": "-113",
-        "under_odds": "-107"
+        "provider": "DraftKings",
+        "spread": "OKC -2.5",
+        "total": "O/U 226.5",
+        "home_ml": "+113",
+        "away_ml": "-134",
+        "home_spread": 2.5,
+        "spread_odds": "-116",
+        "total_odds": "-106",
+        "home_spread_odds": "-116",
+        "away_spread_odds": "-104",
+        "over_odds": "-106",
+        "under_odds": "-114"
       },
       "edge": {
         "team": "Oklahoma City Thunder",
-        "edge_pct": 4.3,
-        "implied_pct": 56.3,
+        "edge_pct": 3.4,
+        "implied_pct": 57.3,
         "is_value": false
       },
       "projections": {
@@ -647,10 +648,10 @@
         "proj_away": 107.2,
         "proj_margin": 0.8,
         "proj_total": 215.1,
-        "spread_pick": "New Orleans Pelicans +1.5",
-        "spread_edge": 2.3,
-        "total_pick": "UNDER 225.5",
-        "total_edge": -10.4
+        "spread_pick": "New Orleans Pelicans +2.5",
+        "spread_edge": 3.3,
+        "total_pick": "UNDER 226.5",
+        "total_edge": -11.4
       },
       "home": {
         "name": "New Orleans Pelicans",
@@ -669,7 +670,7 @@
         "win_prob": 60.6,
         "injury_penalty": 22.0,
         "injuries": [
-          "Jaylin Williams (F) \u2014 Day-To-Day",
+          "Jaylin Williams (F) \u2014 Out",
           "Alex Caruso (G) \u2014 Out",
           "Ajay Mitchell (G) \u2014 Out",
           "Jalen Williams (G) \u2014 Out",
@@ -687,18 +688,18 @@
       "status": "12/23 - 9:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "PHX -2.5",
-        "total": "O/U 224.5",
+        "total": "O/U 223.5",
         "home_ml": "-135",
         "away_ml": "+114",
         "home_spread": -2.5,
         "spread_odds": "-109",
-        "total_odds": "-116",
+        "total_odds": "-112",
         "home_spread_odds": "-109",
         "away_spread_odds": "-111",
-        "over_odds": "-116",
-        "under_odds": "-105"
+        "over_odds": "-112",
+        "under_odds": "-107"
       },
       "edge": {
         "team": "Phoenix Suns",
@@ -713,8 +714,8 @@
         "proj_total": 216.5,
         "spread_pick": "Phoenix Suns -2.5",
         "spread_edge": 3.0,
-        "total_pick": "UNDER 224.5",
-        "total_edge": -8.0
+        "total_pick": "UNDER 223.5",
+        "total_edge": -7.0
       },
       "home": {
         "name": "Phoenix Suns",
@@ -735,6 +736,7 @@
         "win_prob": 36.6,
         "injury_penalty": 22.0,
         "injuries": [
+          "Kelly Oubre Jr. (G) \u2014 Day-To-Day",
           "T.J. McConnell (G) \u2014 Day-To-Day",
           "Johnny Furphy (G) \u2014 Day-To-Day",
           "Braden Smith (G) \u2014 Day-To-Day",
@@ -753,7 +755,7 @@
       "status": "12/23 - 10:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "LAL -3.5",
         "total": "O/U 234.5",
         "home_ml": "-166",
@@ -809,7 +811,7 @@
       "status": "12/23 - 10:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "DAL -7.5",
         "total": "O/U 227.5",
         "home_ml": "+242",
@@ -873,7 +875,7 @@
       "status": "12/23 - 10:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "GS -4.5",
         "total": "O/U 229.5",
         "home_ml": "+146",
