@@ -614,5 +614,93 @@
     "odds": "-192",
     "status": "WIN",
     "profit_units": 0.52
+  },
+  {
+    "id": "2026-12-23|NBA|TOTAL|Minnesota Timberwolves @ Milwaukee Bucks",
+    "date": "2026-12-23",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Minnesota Timberwolves @ Milwaukee Bucks",
+    "pick": "UNDER 228.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-23|NBA|SPREAD|San Antonio Spurs @ Brooklyn Nets",
+    "date": "2026-12-23",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "San Antonio Spurs @ Brooklyn Nets",
+    "pick": "Brooklyn Nets +11.5 (-112)",
+    "odds": "-112",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-23|NBA|TOTAL|Golden State Warriors @ LA Clippers",
+    "date": "2026-12-23",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Golden State Warriors @ LA Clippers",
+    "pick": "UNDER 226.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-23|NBA|TOTAL|Portland Trail Blazers @ Boston Celtics",
+    "date": "2026-12-23",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Portland Trail Blazers @ Boston Celtics",
+    "pick": "OVER 216.5 (-114)",
+    "odds": "-114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-23|NBA|TOTAL|Charlotte Hornets @ Orlando Magic",
+    "date": "2026-12-23",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Charlotte Hornets @ Orlando Magic",
+    "pick": "OVER 207.5 (-106)",
+    "odds": "-106",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-23|NBA|TOTAL|Dallas Mavericks @ Sacramento Kings",
+    "date": "2026-12-23",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Dallas Mavericks @ Sacramento Kings",
+    "pick": "UNDER 226.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-23|NBA|TOTAL|Oklahoma City Thunder @ New Orleans Pelicans",
+    "date": "2026-12-23",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Oklahoma City Thunder @ New Orleans Pelicans",
+    "pick": "UNDER 227.5 (-106)",
+    "odds": "-106",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-23|NBA|SPREAD|Cleveland Cavaliers @ Washington Wizards",
+    "date": "2026-12-23",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "Cleveland Cavaliers @ Washington Wizards",
+    "pick": "Washington Wizards +7.5 (-106)",
+    "odds": "-106",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
