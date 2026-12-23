@@ -557,8 +557,8 @@
     "matchup": "San Jose Sharks @ Seattle Kraken",
     "pick": "Seattle Kraken +1.5 (-220)",
     "odds": "-220",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-22|NHL|ML|Vegas Golden Knights @ Anaheim Ducks",
@@ -568,8 +568,8 @@
     "matchup": "Vegas Golden Knights @ Anaheim Ducks",
     "pick": "Vegas Golden Knights (-120)",
     "odds": "-120",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-22|NHL|SPREAD|Boston Bruins @ New York Islanders",
@@ -590,8 +590,8 @@
     "matchup": "Dallas Mavericks @ Golden State Warriors",
     "pick": "UNDER 227.5 (-110)",
     "odds": "-110",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-22|NHL|SPREAD|Buffalo Sabres @ Pittsburgh Penguins",
