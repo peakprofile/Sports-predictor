@@ -535,8 +535,8 @@
     "matchup": "St. Louis Blues @ Tampa Bay Lightning",
     "pick": "St. Louis Blues (+190)",
     "odds": "+190",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 1.9
   },
   {
     "id": "2026-12-22|NHL|SPREAD|Montreal Canadiens @ Columbus Blue Jackets",
