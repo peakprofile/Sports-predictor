@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 08:49 UTC",
+  "updated_at": "2026-12-23 10:43 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,7 +7,7 @@
       "status": "12/23 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "ATL -1.5",
         "total": "O/U 219.5",
         "home_ml": "-121",
@@ -70,18 +70,18 @@
       "status": "12/23 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "ORL -3.5",
-        "total": "O/U 208.5",
+        "total": "O/U 207.5",
         "home_ml": "-154",
         "away_ml": "+129",
         "home_spread": -3.5,
         "spread_odds": "-102",
-        "total_odds": "-107",
+        "total_odds": "-112",
         "home_spread_odds": "-102",
         "away_spread_odds": "-118",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Charlotte Hornets",
@@ -96,8 +96,8 @@
         "proj_total": 218.8,
         "spread_pick": "Charlotte Hornets +3.5",
         "spread_edge": -2.3,
-        "total_pick": "OVER 208.5",
-        "total_edge": 10.3
+        "total_pick": "OVER 207.5",
+        "total_edge": 11.3
       },
       "home": {
         "name": "Orlando Magic",
@@ -132,7 +132,7 @@
       "status": "12/23 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "CLE -7.5",
         "total": "O/U 227.5",
         "home_ml": "+258",
@@ -192,7 +192,7 @@
       "status": "12/23 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "BOS -9.5",
         "total": "O/U 216.5",
         "home_ml": "-413",
@@ -252,7 +252,7 @@
       "status": "12/23 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "SA -11.5",
         "total": "O/U 216.5",
         "home_ml": "+398",
@@ -312,7 +312,7 @@
       "status": "12/23 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "MIA -8.5",
         "total": "O/U 237.5",
         "home_ml": "-345",
@@ -368,16 +368,16 @@
       "status": "12/23 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "NY -8.5",
+        "provider": "Draft Kings",
+        "spread": "NY -7.5",
         "total": "O/U 223.5",
         "home_ml": "-304",
         "away_ml": "+247",
-        "home_spread": -8.5,
-        "spread_odds": "-105",
+        "home_spread": -7.5,
+        "spread_odds": "-116",
         "total_odds": "-110",
-        "home_spread_odds": "-105",
-        "away_spread_odds": "-115",
+        "home_spread_odds": "-116",
+        "away_spread_odds": "-104",
         "over_odds": "-110",
         "under_odds": "-110"
       },
@@ -392,8 +392,8 @@
         "proj_away": 106.8,
         "proj_margin": 4.0,
         "proj_total": 217.6,
-        "spread_pick": "Utah Jazz +8.5",
-        "spread_edge": -4.5,
+        "spread_pick": "Utah Jazz +7.5",
+        "spread_edge": -3.5,
         "total_pick": "UNDER 223.5",
         "total_edge": -5.9
       },
@@ -429,7 +429,7 @@
       "status": "12/23 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "HOU -6.5",
         "total": "O/U 224.5",
         "home_ml": "+206",
@@ -490,7 +490,7 @@
       "status": "12/23 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "MEM -6.5",
         "total": "O/U 217.5",
         "home_ml": "-264",
@@ -556,7 +556,7 @@
       "status": "12/23 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "MIN -10.5",
         "total": "O/U 228.5",
         "home_ml": "+348",
@@ -620,7 +620,7 @@
       "status": "12/23 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "NO -1.5",
         "total": "O/U 227.5",
         "home_ml": "-113",
@@ -683,11 +683,11 @@
       "status": "12/23 - 9:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "PHX -3.5",
         "total": "O/U 225.5",
-        "home_ml": "-148",
-        "away_ml": "+125",
+        "home_ml": "-143",
+        "away_ml": "+120",
         "home_spread": -3.5,
         "spread_odds": "-105",
         "total_odds": "OFF",
@@ -698,8 +698,8 @@
       },
       "edge": {
         "team": "Phoenix Suns",
-        "edge_pct": 4.8,
-        "implied_pct": 59.7,
+        "edge_pct": 5.6,
+        "implied_pct": 58.8,
         "is_value": false
       },
       "projections": {
@@ -748,7 +748,7 @@
       "status": "12/23 - 10:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "LAL -4.5",
         "total": "O/U 233.5",
         "home_ml": "-185",
@@ -804,16 +804,16 @@
       "status": "12/23 - 10:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "DAL -5.5",
         "total": "O/U 226.5",
         "home_ml": "+180",
         "away_ml": "-217",
         "home_spread": 5.5,
-        "spread_odds": "-110",
+        "spread_odds": "-105",
         "total_odds": "-110",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
+        "home_spread_odds": "-105",
+        "away_spread_odds": "-116",
         "over_odds": "-110",
         "under_odds": "-110"
       },
@@ -868,7 +868,7 @@
       "status": "12/23 - 10:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": "GS -5.5",
         "total": "O/U 227.5",
         "home_ml": "+151",
@@ -975,6 +975,17 @@
     },
     {
       "sport": "NBA",
+      "matchup": "Charlotte Hornets @ Orlando Magic",
+      "status": "12/23 - 7:00 PM EST",
+      "market": "TOTAL",
+      "pick": "OVER 207.5 (-112)",
+      "edge_label": "+11.3 pts vs O/U",
+      "reason": "Line: O/U 207.5 \u00b7 Proj total 218.8",
+      "score": 20.34,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
       "matchup": "Dallas Mavericks @ Sacramento Kings",
       "status": "12/23 - 10:00 PM EST",
       "market": "TOTAL",
@@ -1004,17 +1015,6 @@
       "edge_label": "+10.6 pts vs O/U",
       "reason": "Line: O/U 227.5 \u00b7 Proj total 216.9",
       "score": 19.08,
-      "is_top": true
-    },
-    {
-      "sport": "NBA",
-      "matchup": "Charlotte Hornets @ Orlando Magic",
-      "status": "12/23 - 7:00 PM EST",
-      "market": "TOTAL",
-      "pick": "OVER 208.5 (-107)",
-      "edge_label": "+10.3 pts vs O/U",
-      "reason": "Line: O/U 208.5 \u00b7 Proj total 218.8",
-      "score": 18.54,
       "is_top": true
     }
   ],
