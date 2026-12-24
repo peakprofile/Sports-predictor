@@ -623,8 +623,8 @@
     "matchup": "Minnesota Timberwolves @ Milwaukee Bucks",
     "pick": "UNDER 228.5 (-110)",
     "odds": "-110",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.91
   },
   {
     "id": "2026-12-23|NBA|SPREAD|San Antonio Spurs @ Brooklyn Nets",
@@ -634,8 +634,8 @@
     "matchup": "San Antonio Spurs @ Brooklyn Nets",
     "pick": "Brooklyn Nets +11.5 (-112)",
     "odds": "-112",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.89
   },
   {
     "id": "2026-12-23|NBA|TOTAL|Golden State Warriors @ LA Clippers",
@@ -656,8 +656,8 @@
     "matchup": "Portland Trail Blazers @ Boston Celtics",
     "pick": "OVER 216.5 (-114)",
     "odds": "-114",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-23|NBA|TOTAL|Charlotte Hornets @ Orlando Magic",
@@ -689,8 +689,8 @@
     "matchup": "Oklahoma City Thunder @ New Orleans Pelicans",
     "pick": "UNDER 227.5 (-106)",
     "odds": "-106",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.94
   },
   {
     "id": "2026-12-23|NBA|SPREAD|Cleveland Cavaliers @ Washington Wizards",
