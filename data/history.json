@@ -645,8 +645,8 @@
     "matchup": "Golden State Warriors @ LA Clippers",
     "pick": "UNDER 226.5 (-110)",
     "odds": "-110",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.91
   },
   {
     "id": "2026-12-23|NBA|TOTAL|Portland Trail Blazers @ Boston Celtics",
@@ -678,8 +678,8 @@
     "matchup": "Dallas Mavericks @ Sacramento Kings",
     "pick": "UNDER 226.5 (-110)",
     "odds": "-110",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-23|NBA|TOTAL|Oklahoma City Thunder @ New Orleans Pelicans",
