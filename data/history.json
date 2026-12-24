@@ -667,8 +667,8 @@
     "matchup": "Charlotte Hornets @ Orlando Magic",
     "pick": "OVER 207.5 (-106)",
     "odds": "-106",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.94
   },
   {
     "id": "2026-12-23|NBA|TOTAL|Dallas Mavericks @ Sacramento Kings",
@@ -700,7 +700,7 @@
     "matchup": "Cleveland Cavaliers @ Washington Wizards",
     "pick": "Washington Wizards +7.5 (-106)",
     "odds": "-106",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   }
 ]
