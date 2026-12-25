@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 08:47 UTC",
+  "updated_at": "2026-12-25 10:40 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -9,21 +9,21 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "SA -5.5",
-        "total": "O/U 213.5",
-        "home_ml": "+171",
-        "away_ml": "-205",
+        "total": "O/U 212.5",
+        "home_ml": "+179",
+        "away_ml": "-215",
         "home_spread": 5.5,
         "spread_odds": "-114",
-        "total_odds": "-105",
+        "total_odds": "-113",
         "home_spread_odds": "-114",
         "away_spread_odds": "-106",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "over_odds": "-113",
+        "under_odds": "-107"
       },
       "edge": {
         "team": "San Antonio Spurs",
-        "edge_pct": 4.0,
-        "implied_pct": 67.2,
+        "edge_pct": 3.0,
+        "implied_pct": 68.3,
         "is_value": false
       },
       "projections": {
@@ -33,8 +33,8 @@
         "proj_total": 225.7,
         "spread_pick": "New York Knicks +5.5",
         "spread_edge": 2.3,
-        "total_pick": "OVER 213.5",
-        "total_edge": 12.2
+        "total_pick": "OVER 212.5",
+        "total_edge": 13.2
       },
       "home": {
         "name": "New York Knicks",
@@ -72,20 +72,20 @@
         "provider": "DraftKings",
         "spread": "BOS -6.5",
         "total": "O/U 226.5",
-        "home_ml": "-229",
-        "away_ml": "+190",
+        "home_ml": "-230",
+        "away_ml": "+191",
         "home_spread": -6.5,
-        "spread_odds": "-108",
-        "total_odds": "-115",
-        "home_spread_odds": "-108",
-        "away_spread_odds": "-112",
-        "over_odds": "-115",
-        "under_odds": "-106"
+        "spread_odds": "-110",
+        "total_odds": "-109",
+        "home_spread_odds": "-110",
+        "away_spread_odds": "-110",
+        "over_odds": "-109",
+        "under_odds": "-111"
       },
       "edge": {
         "team": "Miami Heat",
-        "edge_pct": 10.9,
-        "implied_pct": 34.5,
+        "edge_pct": 11.0,
+        "implied_pct": 34.4,
         "is_value": true
       },
       "projections": {
@@ -129,10 +129,10 @@
         "home_ml": "-104",
         "away_ml": "-114",
         "home_spread": 1.5,
-        "spread_odds": "-118",
+        "spread_odds": "-114",
         "total_odds": "-110",
-        "home_spread_odds": "-118",
-        "away_spread_odds": "-102",
+        "home_spread_odds": "-114",
+        "away_spread_odds": "-106",
         "over_odds": "-110",
         "under_odds": "-110"
       },
@@ -309,6 +309,17 @@
   "best_plays": [
     {
       "sport": "NBA",
+      "matchup": "San Antonio Spurs @ New York Knicks",
+      "status": "12/25 - 12:00 PM EST",
+      "market": "TOTAL",
+      "pick": "OVER 212.5 (-113)",
+      "edge_label": "+13.2 pts vs O/U",
+      "reason": "Line: O/U 212.5 \u00b7 Proj total 225.7",
+      "score": 23.76,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
       "matchup": "Denver Nuggets @ Golden State Warriors",
       "status": "12/25 - 10:30 PM EST",
       "market": "TOTAL",
@@ -316,17 +327,6 @@
       "edge_label": "+13.1 pts vs O/U",
       "reason": "Line: O/U 233.5 \u00b7 Proj total 220.4",
       "score": 23.58,
-      "is_top": true
-    },
-    {
-      "sport": "NBA",
-      "matchup": "San Antonio Spurs @ New York Knicks",
-      "status": "12/25 - 12:00 PM EST",
-      "market": "TOTAL",
-      "pick": "OVER 213.5 (-105)",
-      "edge_label": "+12.2 pts vs O/U",
-      "reason": "Line: O/U 213.5 \u00b7 Proj total 225.7",
-      "score": 21.96,
       "is_top": true
     },
     {
@@ -345,7 +345,7 @@
       "matchup": "Miami Heat @ Boston Celtics",
       "status": "12/25 - 2:30 PM EST",
       "market": "TOTAL",
-      "pick": "OVER 226.5 (-115)",
+      "pick": "OVER 226.5 (-109)",
       "edge_label": "+8.2 pts vs O/U",
       "reason": "Line: O/U 226.5 \u00b7 Proj total 234.7",
       "score": 14.76,
