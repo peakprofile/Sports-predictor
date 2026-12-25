@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:42 UTC",
+  "updated_at": "2026-12-25 14:35 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,23 +7,23 @@
       "status": "12/25 - 12:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "SA -5.5",
+        "provider": "FanDuel",
+        "spread": "San Antonio Spurs -4.5",
         "total": "O/U 213.5",
-        "home_ml": "+170",
-        "away_ml": "-204",
-        "home_spread": 5.5,
-        "spread_odds": "-118",
-        "total_odds": "-107",
-        "home_spread_odds": "-118",
-        "away_spread_odds": "-102",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "home_ml": "+164",
+        "away_ml": "-196",
+        "home_spread": 4.5,
+        "spread_odds": "-102",
+        "total_odds": "-110",
+        "home_spread_odds": "-102",
+        "away_spread_odds": "-120",
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "San Antonio Spurs",
-        "edge_pct": 4.1,
-        "implied_pct": 67.1,
+        "edge_pct": 5.0,
+        "implied_pct": 66.2,
         "is_value": false
       },
       "projections": {
@@ -31,8 +31,8 @@
         "proj_away": 114.5,
         "proj_margin": -3.2,
         "proj_total": 225.7,
-        "spread_pick": "New York Knicks +5.5",
-        "spread_edge": 2.3,
+        "spread_pick": "New York Knicks +4.5",
+        "spread_edge": 1.3,
         "total_pick": "OVER 213.5",
         "total_edge": 12.2
       },
@@ -69,23 +69,23 @@
       "status": "12/25 - 2:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "BOS -6.5",
-        "total": "O/U 226.5",
+        "provider": "FanDuel",
+        "spread": "Boston Celtics -6.5",
+        "total": "O/U 227.5",
         "home_ml": "-230",
-        "away_ml": "+191",
+        "away_ml": "+190",
         "home_spread": -6.5,
-        "spread_odds": "-110",
-        "total_odds": "-109",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-109",
-        "under_odds": "-111"
+        "spread_odds": "-108",
+        "total_odds": "-105",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Miami Heat",
-        "edge_pct": 11.0,
-        "implied_pct": 34.4,
+        "edge_pct": 10.9,
+        "implied_pct": 34.5,
         "is_value": true
       },
       "projections": {
@@ -95,8 +95,8 @@
         "proj_total": 234.7,
         "spread_pick": "Miami Heat +6.5",
         "spread_edge": -4.1,
-        "total_pick": "OVER 226.5",
-        "total_edge": 8.2
+        "total_pick": "OVER 227.5",
+        "total_edge": 7.2
       },
       "home": {
         "name": "Boston Celtics",
@@ -123,23 +123,23 @@
       "status": "12/25 - 5:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "PHI -1.5",
+        "provider": "FanDuel",
+        "spread": "Philadelphia 76ers -1.5",
         "total": "O/U 219.5",
-        "home_ml": "-104",
-        "away_ml": "-114",
+        "home_ml": "-106",
+        "away_ml": "-110",
         "home_spread": 1.5,
-        "spread_odds": "-114",
-        "total_odds": "-110",
-        "home_spread_odds": "-114",
-        "away_spread_odds": "-106",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "spread_odds": "-118",
+        "total_odds": "-115",
+        "home_spread_odds": "-118",
+        "away_spread_odds": "-104",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Los Angeles Lakers",
-        "edge_pct": 10.7,
-        "implied_pct": 51.0,
+        "edge_pct": 10.2,
+        "implied_pct": 51.5,
         "is_value": true
       },
       "projections": {
@@ -182,23 +182,23 @@
       "status": "12/25 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "MIN -5.5",
+        "provider": "FanDuel",
+        "spread": "Minnesota Timberwolves -4.5",
         "total": "O/U 223.5",
-        "home_ml": "-204",
-        "away_ml": "+170",
-        "home_spread": -5.5,
-        "spread_odds": "-106",
+        "home_ml": "-180",
+        "away_ml": "+152",
+        "home_spread": -4.5,
+        "spread_odds": "-110",
         "total_odds": "-110",
-        "home_spread_odds": "-106",
-        "away_spread_odds": "-114",
+        "home_spread_odds": "-110",
+        "away_spread_odds": "-110",
         "over_odds": "-110",
         "under_odds": "-110"
       },
       "edge": {
-        "team": "Oklahoma City Thunder",
-        "edge_pct": -0.2,
-        "implied_pct": 37.0,
+        "team": "Minnesota Timberwolves",
+        "edge_pct": -1.2,
+        "implied_pct": 64.3,
         "is_value": false
       },
       "projections": {
@@ -206,8 +206,8 @@
         "proj_away": 107.4,
         "proj_margin": 4.8,
         "proj_total": 219.7,
-        "spread_pick": "Oklahoma City Thunder +5.5",
-        "spread_edge": -0.7,
+        "spread_pick": "Lean Minnesota Timberwolves",
+        "spread_edge": 0.3,
         "total_pick": "UNDER 223.5",
         "total_edge": -3.8
       },
@@ -248,23 +248,23 @@
       "status": "12/25 - 10:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "DEN -4.5",
+        "provider": "FanDuel",
+        "spread": "Denver Nuggets -4.5",
         "total": "O/U 234.5",
-        "home_ml": "+160",
-        "away_ml": "-191",
+        "home_ml": "+166",
+        "away_ml": "-198",
         "home_spread": 4.5,
-        "spread_odds": "-107",
-        "total_odds": "-108",
-        "home_spread_odds": "-107",
-        "away_spread_odds": "-113",
-        "over_odds": "-108",
-        "under_odds": "-112"
+        "spread_odds": "-104",
+        "total_odds": "-106",
+        "home_spread_odds": "-104",
+        "away_spread_odds": "-118",
+        "over_odds": "-106",
+        "under_odds": "-114"
       },
       "edge": {
         "team": "Golden State Warriors",
-        "edge_pct": 1.4,
-        "implied_pct": 38.5,
+        "edge_pct": 2.3,
+        "implied_pct": 37.6,
         "is_value": false
       },
       "projections": {
@@ -312,7 +312,7 @@
       "matchup": "Denver Nuggets @ Golden State Warriors",
       "status": "12/25 - 10:30 PM EST",
       "market": "TOTAL",
-      "pick": "UNDER 234.5 (-112)",
+      "pick": "UNDER 234.5 (-114)",
       "edge_label": "+14.1 pts vs O/U",
       "reason": "Line: O/U 234.5 \u00b7 Proj total 220.4",
       "score": 25.38,
@@ -323,7 +323,7 @@
       "matchup": "San Antonio Spurs @ New York Knicks",
       "status": "12/25 - 12:00 PM EST",
       "market": "TOTAL",
-      "pick": "OVER 213.5 (-107)",
+      "pick": "OVER 213.5 (-110)",
       "edge_label": "+12.2 pts vs O/U",
       "reason": "Line: O/U 213.5 \u00b7 Proj total 225.7",
       "score": 21.96,
@@ -334,7 +334,7 @@
       "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
       "status": "12/25 - 5:00 PM EST",
       "market": "TOTAL",
-      "pick": "OVER 219.5 (-110)",
+      "pick": "OVER 219.5 (-115)",
       "edge_label": "+9.5 pts vs O/U",
       "reason": "Line: O/U 219.5 \u00b7 Proj total 229.0",
       "score": 17.1,
@@ -344,11 +344,11 @@
       "sport": "NBA",
       "matchup": "Miami Heat @ Boston Celtics",
       "status": "12/25 - 2:30 PM EST",
-      "market": "TOTAL",
-      "pick": "OVER 226.5 (-109)",
-      "edge_label": "+8.2 pts vs O/U",
-      "reason": "Line: O/U 226.5 \u00b7 Proj total 234.7",
-      "score": 14.76,
+      "market": "ML",
+      "pick": "Miami Heat (+190)",
+      "edge_label": "+10.9% edge",
+      "reason": "Model 45.4% vs implied 34.5%",
+      "score": 13.08,
       "is_top": true
     },
     {
@@ -363,16 +363,71 @@
       "is_top": true
     }
   ],
-  "best_plays_locked_at": null,
+  "best_plays_locked_at": "2026-12-25 14:35 UTC",
   "pnl": {
     "wins": 40,
     "losses": 24,
     "pushes": 0,
-    "pending": 0,
+    "pending": 5,
     "win_pct": 62.5,
     "units": 11.23,
     "roi_pct": 17.5,
     "recent": [
+      {
+        "id": "2026-12-25|NBA|TOTAL|Oklahoma City Thunder @ Minnesota Timberwolves",
+        "date": "2026-12-25",
+        "sport": "NBA",
+        "market": "TOTAL",
+        "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+        "pick": "UNDER 223.5 (-110)",
+        "odds": "-110",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-25|NBA|ML|Miami Heat @ Boston Celtics",
+        "date": "2026-12-25",
+        "sport": "NBA",
+        "market": "ML",
+        "matchup": "Miami Heat @ Boston Celtics",
+        "pick": "Miami Heat (+190)",
+        "odds": "+190",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-25|NBA|TOTAL|Philadelphia 76ers @ Los Angeles Lakers",
+        "date": "2026-12-25",
+        "sport": "NBA",
+        "market": "TOTAL",
+        "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+        "pick": "OVER 219.5 (-115)",
+        "odds": "-115",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-25|NBA|TOTAL|San Antonio Spurs @ New York Knicks",
+        "date": "2026-12-25",
+        "sport": "NBA",
+        "market": "TOTAL",
+        "matchup": "San Antonio Spurs @ New York Knicks",
+        "pick": "OVER 213.5 (-110)",
+        "odds": "-110",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
+      {
+        "id": "2026-12-25|NBA|TOTAL|Denver Nuggets @ Golden State Warriors",
+        "date": "2026-12-25",
+        "sport": "NBA",
+        "market": "TOTAL",
+        "matchup": "Denver Nuggets @ Golden State Warriors",
+        "pick": "UNDER 234.5 (-114)",
+        "odds": "-114",
+        "status": "PENDING",
+        "profit_units": 0.0
+      },
       {
         "id": "2026-12-23|NBA|SPREAD|Cleveland Cavaliers @ Washington Wizards",
         "date": "2026-12-23",
@@ -757,61 +812,6 @@
         "odds": "-245",
         "status": "WIN",
         "profit_units": 0.41
-      },
-      {
-        "id": "2026-12-19|NBA|SPREAD|Chicago Bulls @ Dallas Mavericks",
-        "date": "2026-12-19",
-        "sport": "NBA",
-        "market": "SPREAD",
-        "matchup": "Chicago Bulls @ Dallas Mavericks",
-        "pick": "Chicago Bulls +5.5 (-114)",
-        "odds": "-114",
-        "status": "LOSS",
-        "profit_units": -1.0
-      },
-      {
-        "id": "2026-12-19|NHL|SPREAD|Dallas Stars @ Winnipeg Jets",
-        "date": "2026-12-19",
-        "sport": "NHL",
-        "market": "SPREAD",
-        "matchup": "Dallas Stars @ Winnipeg Jets",
-        "pick": "Winnipeg Jets +1.5 (-218)",
-        "odds": "-218",
-        "status": "WIN",
-        "profit_units": 0.46
-      },
-      {
-        "id": "2026-12-19|NHL|ML|San Jose Sharks @ Vancouver Canucks",
-        "date": "2026-12-19",
-        "sport": "NHL",
-        "market": "ML",
-        "matchup": "San Jose Sharks @ Vancouver Canucks",
-        "pick": "San Jose Sharks (-162)",
-        "odds": "-162",
-        "status": "WIN",
-        "profit_units": 0.62
-      },
-      {
-        "id": "2026-12-19|NBA|SPREAD|Portland Trail Blazers @ Charlotte Hornets",
-        "date": "2026-12-19",
-        "sport": "NBA",
-        "market": "SPREAD",
-        "matchup": "Portland Trail Blazers @ Charlotte Hornets",
-        "pick": "Charlotte Hornets +4.5 (-106)",
-        "odds": "-106",
-        "status": "LOSS",
-        "profit_units": -1.0
-      },
-      {
-        "id": "2026-12-19|NBA|ML|Los Angeles Lakers @ Denver Nuggets",
-        "date": "2026-12-19",
-        "sport": "NBA",
-        "market": "ML",
-        "matchup": "Los Angeles Lakers @ Denver Nuggets",
-        "pick": "Los Angeles Lakers (+176)",
-        "odds": "+176",
-        "status": "WIN",
-        "profit_units": 1.76
       }
     ]
   }

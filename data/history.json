@@ -702,5 +702,60 @@
     "odds": "-106",
     "status": "LOSS",
     "profit_units": -1.0
+  },
+  {
+    "id": "2026-12-25|NBA|TOTAL|Denver Nuggets @ Golden State Warriors",
+    "date": "2026-12-25",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Denver Nuggets @ Golden State Warriors",
+    "pick": "UNDER 234.5 (-114)",
+    "odds": "-114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-25|NBA|TOTAL|San Antonio Spurs @ New York Knicks",
+    "date": "2026-12-25",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "San Antonio Spurs @ New York Knicks",
+    "pick": "OVER 213.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-25|NBA|TOTAL|Philadelphia 76ers @ Los Angeles Lakers",
+    "date": "2026-12-25",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+    "pick": "OVER 219.5 (-115)",
+    "odds": "-115",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-25|NBA|ML|Miami Heat @ Boston Celtics",
+    "date": "2026-12-25",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Miami Heat @ Boston Celtics",
+    "pick": "Miami Heat (+190)",
+    "odds": "+190",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-25|NBA|TOTAL|Oklahoma City Thunder @ Minnesota Timberwolves",
+    "date": "2026-12-25",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+    "pick": "UNDER 223.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
