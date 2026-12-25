@@ -1,10 +1,64 @@
 {
-  "updated_at": "2026-12-25 18:39 UTC",
+  "updated_at": "2026-12-25 20:31 UTC",
   "games": [
     {
       "sport": "NBA",
       "date": "2026-12-25T17:00Z",
-      "status": "8:54 - 3rd",
+      "status": "Final",
+      "state": "post",
+      "odds": {
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
+      },
+      "edge": {
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
+        "is_value": false
+      },
+      "projections": {
+        "proj_home": 112.1,
+        "proj_away": 114.5,
+        "proj_margin": -2.4,
+        "proj_total": 226.7,
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
+      },
+      "home": {
+        "name": "New York Knicks",
+        "record": "15-16",
+        "win_prob": 29.9,
+        "injury_penalty": 12.0,
+        "injuries": [
+          "Miles McBride (G) \u2014 Out",
+          "Landry Shamet (G) \u2014 Out",
+          "Mohamed Diawara (F) \u2014 Out"
+        ]
+      },
+      "away": {
+        "name": "San Antonio Spurs",
+        "record": "27-6",
+        "win_prob": 70.1,
+        "injury_penalty": 13.5,
+        "injuries": [
+          "Maliq Brown (F) \u2014 Day-To-Day",
+          "Jayden Quaintance (F) \u2014 Out",
+          "De'Aaron Fox (G) \u2014 Out",
+          "Keldon Johnson (F) \u2014 Out"
+        ]
+      },
+      "pick": "San Antonio Spurs",
+      "confidence": 70.1
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-25T19:30Z",
+      "status": "6:10 - 2nd",
       "state": "in",
       "odds": {
         "provider": null,
@@ -20,75 +74,14 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 112.4,
-        "proj_away": 114.5,
-        "proj_margin": -2.0,
-        "proj_total": 226.9,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "New York Knicks",
-        "record": "15-15",
-        "win_prob": 31.3,
-        "injury_penalty": 12.0,
-        "injuries": [
-          "Miles McBride (G) \u2014 Out",
-          "Landry Shamet (G) \u2014 Out",
-          "Mohamed Diawara (F) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "San Antonio Spurs",
-        "record": "26-6",
-        "win_prob": 68.7,
-        "injury_penalty": 13.5,
-        "injuries": [
-          "Maliq Brown (F) \u2014 Day-To-Day",
-          "Jayden Quaintance (F) \u2014 Out",
-          "De'Aaron Fox (G) \u2014 Out",
-          "Keldon Johnson (F) \u2014 Out"
-        ]
-      },
-      "pick": "San Antonio Spurs",
-      "confidence": 68.7
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-25T19:30Z",
-      "status": "12/25 - 2:30 PM EST",
-      "state": "pre",
-      "odds": {
-        "provider": "DraftKings",
-        "spread": "BOS -6.5",
-        "total": "O/U 226.5",
-        "home_ml": "-230",
-        "away_ml": "+191",
-        "home_spread": -6.5,
-        "spread_odds": "-110",
-        "total_odds": "-109",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-109",
-        "under_odds": "-111"
-      },
-      "edge": {
-        "team": "Miami Heat",
-        "edge_pct": 11.0,
-        "implied_pct": 34.4,
-        "is_value": true
-      },
-      "projections": {
         "proj_home": 118.5,
         "proj_away": 116.2,
         "proj_margin": 2.4,
         "proj_total": 234.7,
-        "spread_pick": "Miami Heat +6.5",
-        "spread_edge": -4.1,
-        "total_pick": "OVER 226.5",
-        "total_edge": 8.2
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Boston Celtics",
@@ -118,36 +111,36 @@
         "provider": "DraftKings",
         "spread": "LAL -1.5",
         "total": "O/U 219.5",
-        "home_ml": "-112",
-        "away_ml": "-105",
+        "home_ml": "-117",
+        "away_ml": "-101",
         "home_spread": -1.5,
-        "spread_odds": "-104",
-        "total_odds": "-110",
-        "home_spread_odds": "-104",
-        "away_spread_odds": "-117",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "spread_odds": "-107",
+        "total_odds": "-108",
+        "home_spread_odds": "-107",
+        "away_spread_odds": "-113",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "Los Angeles Lakers",
-        "edge_pct": 8.8,
-        "implied_pct": 52.8,
+        "edge_pct": 6.7,
+        "implied_pct": 53.9,
         "is_value": false
       },
       "projections": {
         "proj_home": 116.7,
-        "proj_away": 112.3,
-        "proj_margin": 4.3,
-        "proj_total": 229.0,
+        "proj_away": 112.8,
+        "proj_margin": 3.9,
+        "proj_total": 229.4,
         "spread_pick": "Los Angeles Lakers -1.5",
-        "spread_edge": 2.8,
+        "spread_edge": 2.4,
         "total_pick": "OVER 219.5",
-        "total_edge": 9.5
+        "total_edge": 9.9
       },
       "home": {
         "name": "Los Angeles Lakers",
         "record": "23-7",
-        "win_prob": 61.7,
+        "win_prob": 60.6,
         "injury_penalty": 12.0,
         "injuries": [
           "Luka Doncic (G) \u2014 Out"
@@ -156,17 +149,16 @@
       "away": {
         "name": "Philadelphia 76ers",
         "record": "19-11",
-        "win_prob": 38.3,
-        "injury_penalty": 11.0,
+        "win_prob": 39.4,
+        "injury_penalty": 9.5,
         "injuries": [
           "Joel Embiid (C) \u2014 Out",
-          "Adem Bona (C) \u2014 Day-To-Day",
           "LeBron James (F) \u2014 Day-To-Day",
           "Ariel Hukporti (C) \u2014 Out"
         ]
       },
       "pick": "Los Angeles Lakers",
-      "confidence": 61.7
+      "confidence": 60.6
     },
     {
       "sport": "NBA",
@@ -209,11 +201,11 @@
         "win_prob": 63.1,
         "injury_penalty": 22.0,
         "injuries": [
+          "Jonathan Kuminga (F) \u2014 Out",
           "Donte DiVincenzo (G) \u2014 Out",
           "Terrence Shannon Jr. (G) \u2014 Out",
           "Bones Hyland (G) \u2014 Out",
           "Joan Beringer (F) \u2014 Out",
-          "Jonathan Kuminga (F) \u2014 Day-To-Day",
           "Anthony Edwards (G) \u2014 Out"
         ]
       },
@@ -358,12 +350,12 @@
   "best_plays_locked_at": "2026-12-25 14:35 UTC",
   "pnl": {
     "wins": 40,
-    "losses": 24,
+    "losses": 25,
     "pushes": 0,
-    "pending": 5,
-    "win_pct": 62.5,
-    "units": 11.23,
-    "roi_pct": 17.5,
+    "pending": 4,
+    "win_pct": 61.5,
+    "units": 10.23,
+    "roi_pct": 15.7,
     "recent": [
       {
         "id": "2026-12-25|NBA|TOTAL|Oklahoma City Thunder @ Minnesota Timberwolves",
@@ -406,8 +398,8 @@
         "matchup": "San Antonio Spurs @ New York Knicks",
         "pick": "OVER 213.5 (-110)",
         "odds": "-110",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "LOSS",
+        "profit_units": -1.0
       },
       {
         "id": "2026-12-25|NBA|TOTAL|Denver Nuggets @ Golden State Warriors",

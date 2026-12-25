@@ -722,8 +722,8 @@
     "matchup": "San Antonio Spurs @ New York Knicks",
     "pick": "OVER 213.5 (-110)",
     "odds": "-110",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-25|NBA|TOTAL|Philadelphia 76ers @ Los Angeles Lakers",
