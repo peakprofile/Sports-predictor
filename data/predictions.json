@@ -1,29 +1,22 @@
 {
-  "updated_at": "2026-12-25 16:38 UTC",
+  "updated_at": "2026-12-25 18:39 UTC",
   "games": [
     {
       "sport": "NBA",
       "date": "2026-12-25T17:00Z",
-      "status": "12/25 - 12:00 PM EST",
-      "state": "pre",
+      "status": "8:54 - 3rd",
+      "state": "in",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "SA -4.5",
-        "total": "O/U 211.5",
-        "home_ml": "+155",
-        "away_ml": "-185",
-        "home_spread": 4.5,
-        "spread_odds": "-109",
-        "total_odds": "-113",
-        "home_spread_odds": "-109",
-        "away_spread_odds": "-111",
-        "over_odds": "-113",
-        "under_odds": "-107"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "San Antonio Spurs",
-        "edge_pct": 3.8,
-        "implied_pct": 64.9,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
@@ -31,10 +24,10 @@
         "proj_away": 114.5,
         "proj_margin": -2.0,
         "proj_total": 226.9,
-        "spread_pick": "New York Knicks +4.5",
-        "spread_edge": 2.5,
-        "total_pick": "OVER 211.5",
-        "total_edge": 15.4
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "New York Knicks",
@@ -125,20 +118,20 @@
         "provider": "DraftKings",
         "spread": "LAL -1.5",
         "total": "O/U 219.5",
-        "home_ml": "-108",
-        "away_ml": "-110",
+        "home_ml": "-112",
+        "away_ml": "-105",
         "home_spread": -1.5,
-        "spread_odds": "+100",
+        "spread_odds": "-104",
         "total_odds": "-110",
-        "home_spread_odds": "+100",
-        "away_spread_odds": "-122",
+        "home_spread_odds": "-104",
+        "away_spread_odds": "-117",
         "over_odds": "-110",
         "under_odds": "-110"
       },
       "edge": {
         "team": "Los Angeles Lakers",
-        "edge_pct": 9.7,
-        "implied_pct": 51.9,
+        "edge_pct": 8.8,
+        "implied_pct": 52.8,
         "is_value": false
       },
       "projections": {
@@ -249,21 +242,21 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "DEN -4.5",
-        "total": "O/U 236.5",
-        "home_ml": "+160",
-        "away_ml": "-191",
+        "total": "O/U 235.5",
+        "home_ml": "+155",
+        "away_ml": "-185",
         "home_spread": 4.5,
         "spread_odds": "-110",
-        "total_odds": "-106",
+        "total_odds": "-113",
         "home_spread_odds": "-110",
         "away_spread_odds": "-110",
-        "over_odds": "-106",
-        "under_odds": "-114"
+        "over_odds": "-113",
+        "under_odds": "-107"
       },
       "edge": {
         "team": "Golden State Warriors",
-        "edge_pct": 1.4,
-        "implied_pct": 38.5,
+        "edge_pct": 0.7,
+        "implied_pct": 39.2,
         "is_value": false
       },
       "projections": {
@@ -273,8 +266,8 @@
         "proj_total": 220.4,
         "spread_pick": "Golden State Warriors +4.5",
         "spread_edge": 2.9,
-        "total_pick": "UNDER 236.5",
-        "total_edge": -16.1
+        "total_pick": "UNDER 235.5",
+        "total_edge": -15.1
       },
       "home": {
         "name": "Golden State Warriors",
