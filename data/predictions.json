@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 14:41 UTC",
+  "updated_at": "2026-12-25 16:38 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,51 +7,50 @@
       "status": "12/25 - 12:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "SA -5.5",
-        "total": "O/U 213.5",
-        "home_ml": "+170",
-        "away_ml": "-204",
-        "home_spread": 5.5,
-        "spread_odds": "-118",
-        "total_odds": "-105",
-        "home_spread_odds": "-118",
-        "away_spread_odds": "-102",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "provider": "DraftKings",
+        "spread": "SA -4.5",
+        "total": "O/U 211.5",
+        "home_ml": "+155",
+        "away_ml": "-185",
+        "home_spread": 4.5,
+        "spread_odds": "-109",
+        "total_odds": "-113",
+        "home_spread_odds": "-109",
+        "away_spread_odds": "-111",
+        "over_odds": "-113",
+        "under_odds": "-107"
       },
       "edge": {
         "team": "San Antonio Spurs",
-        "edge_pct": 4.1,
-        "implied_pct": 67.1,
+        "edge_pct": 3.8,
+        "implied_pct": 64.9,
         "is_value": false
       },
       "projections": {
-        "proj_home": 111.2,
+        "proj_home": 112.4,
         "proj_away": 114.5,
-        "proj_margin": -3.2,
-        "proj_total": 225.7,
-        "spread_pick": "New York Knicks +5.5",
-        "spread_edge": 2.3,
-        "total_pick": "OVER 213.5",
-        "total_edge": 12.2
+        "proj_margin": -2.0,
+        "proj_total": 226.9,
+        "spread_pick": "New York Knicks +4.5",
+        "spread_edge": 2.5,
+        "total_pick": "OVER 211.5",
+        "total_edge": 15.4
       },
       "home": {
         "name": "New York Knicks",
         "record": "15-15",
-        "win_prob": 28.8,
-        "injury_penalty": 16.0,
+        "win_prob": 31.3,
+        "injury_penalty": 12.0,
         "injuries": [
           "Miles McBride (G) \u2014 Out",
           "Landry Shamet (G) \u2014 Out",
-          "Jordan Clarkson (G) \u2014 Out",
           "Mohamed Diawara (F) \u2014 Out"
         ]
       },
       "away": {
         "name": "San Antonio Spurs",
         "record": "26-6",
-        "win_prob": 71.2,
+        "win_prob": 68.7,
         "injury_penalty": 13.5,
         "injuries": [
           "Maliq Brown (F) \u2014 Day-To-Day",
@@ -61,7 +60,7 @@
         ]
       },
       "pick": "San Antonio Spurs",
-      "confidence": 71.2
+      "confidence": 68.7
     },
     {
       "sport": "NBA",
@@ -69,7 +68,7 @@
       "status": "12/25 - 2:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "BOS -6.5",
         "total": "O/U 226.5",
         "home_ml": "-230",
@@ -123,32 +122,32 @@
       "status": "12/25 - 5:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "PHI -1.5",
+        "provider": "DraftKings",
+        "spread": "LAL -1.5",
         "total": "O/U 219.5",
-        "home_ml": "-104",
-        "away_ml": "-114",
-        "home_spread": 1.5,
-        "spread_odds": "-118",
+        "home_ml": "-108",
+        "away_ml": "-110",
+        "home_spread": -1.5,
+        "spread_odds": "+100",
         "total_odds": "-110",
-        "home_spread_odds": "-118",
-        "away_spread_odds": "-102",
+        "home_spread_odds": "+100",
+        "away_spread_odds": "-122",
         "over_odds": "-110",
         "under_odds": "-110"
       },
       "edge": {
         "team": "Los Angeles Lakers",
-        "edge_pct": 10.7,
-        "implied_pct": 51.0,
-        "is_value": true
+        "edge_pct": 9.7,
+        "implied_pct": 51.9,
+        "is_value": false
       },
       "projections": {
         "proj_home": 116.7,
         "proj_away": 112.3,
         "proj_margin": 4.3,
         "proj_total": 229.0,
-        "spread_pick": "Los Angeles Lakers +1.5",
-        "spread_edge": 5.8,
+        "spread_pick": "Los Angeles Lakers -1.5",
+        "spread_edge": 2.8,
         "total_pick": "OVER 219.5",
         "total_edge": 9.5
       },
@@ -167,9 +166,9 @@
         "win_prob": 38.3,
         "injury_penalty": 11.0,
         "injuries": [
+          "Joel Embiid (C) \u2014 Out",
           "Adem Bona (C) \u2014 Day-To-Day",
           "LeBron James (F) \u2014 Day-To-Day",
-          "Joel Embiid (C) \u2014 Out",
           "Ariel Hukporti (C) \u2014 Out"
         ]
       },
@@ -182,18 +181,18 @@
       "status": "12/25 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "MIN -4.5",
         "total": "O/U 223.5",
         "home_ml": "-185",
         "away_ml": "+155",
         "home_spread": -4.5,
         "spread_odds": "-111",
-        "total_odds": "-110",
+        "total_odds": "-107",
         "home_spread_odds": "-111",
         "away_spread_odds": "-109",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "over_odds": "-107",
+        "under_odds": "-113"
       },
       "edge": {
         "team": "Minnesota Timberwolves",
@@ -248,18 +247,18 @@
       "status": "12/25 - 10:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "DEN -4.5",
-        "total": "O/U 234.5",
+        "total": "O/U 236.5",
         "home_ml": "+160",
         "away_ml": "-191",
         "home_spread": 4.5,
-        "spread_odds": "-107",
-        "total_odds": "-112",
-        "home_spread_odds": "-107",
-        "away_spread_odds": "-113",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "spread_odds": "-110",
+        "total_odds": "-106",
+        "home_spread_odds": "-110",
+        "away_spread_odds": "-110",
+        "over_odds": "-106",
+        "under_odds": "-114"
       },
       "edge": {
         "team": "Golden State Warriors",
@@ -274,8 +273,8 @@
         "proj_total": 220.4,
         "spread_pick": "Golden State Warriors +4.5",
         "spread_edge": 2.9,
-        "total_pick": "UNDER 234.5",
-        "total_edge": -14.1
+        "total_pick": "UNDER 236.5",
+        "total_edge": -16.1
       },
       "home": {
         "name": "Golden State Warriors",
