@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 06:55 UTC",
+  "updated_at": "2026-12-25 08:47 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -13,11 +13,11 @@
         "home_ml": "+171",
         "away_ml": "-205",
         "home_spread": 5.5,
-        "spread_odds": "-118",
-        "total_odds": "-106",
-        "home_spread_odds": "-118",
-        "away_spread_odds": "-102",
-        "over_odds": "-106",
+        "spread_odds": "-114",
+        "total_odds": "-105",
+        "home_spread_odds": "-114",
+        "away_spread_odds": "-106",
+        "over_odds": "-105",
         "under_odds": "-115"
       },
       "edge": {
@@ -129,10 +129,10 @@
         "home_ml": "-104",
         "away_ml": "-114",
         "home_spread": 1.5,
-        "spread_odds": "-113",
+        "spread_odds": "-118",
         "total_odds": "-110",
-        "home_spread_odds": "-113",
-        "away_spread_odds": "-107",
+        "home_spread_odds": "-118",
+        "away_spread_odds": "-102",
         "over_odds": "-110",
         "under_odds": "-110"
       },
@@ -323,7 +323,7 @@
       "matchup": "San Antonio Spurs @ New York Knicks",
       "status": "12/25 - 12:00 PM EST",
       "market": "TOTAL",
-      "pick": "OVER 213.5 (-106)",
+      "pick": "OVER 213.5 (-105)",
       "edge_label": "+12.2 pts vs O/U",
       "reason": "Line: O/U 213.5 \u00b7 Proj total 225.7",
       "score": 21.96,
