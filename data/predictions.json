@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:40 UTC",
+  "updated_at": "2026-12-25 12:42 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -9,21 +9,21 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "SA -5.5",
-        "total": "O/U 212.5",
-        "home_ml": "+179",
-        "away_ml": "-215",
+        "total": "O/U 213.5",
+        "home_ml": "+170",
+        "away_ml": "-204",
         "home_spread": 5.5,
-        "spread_odds": "-114",
-        "total_odds": "-113",
-        "home_spread_odds": "-114",
-        "away_spread_odds": "-106",
-        "over_odds": "-113",
-        "under_odds": "-107"
+        "spread_odds": "-118",
+        "total_odds": "-107",
+        "home_spread_odds": "-118",
+        "away_spread_odds": "-102",
+        "over_odds": "-107",
+        "under_odds": "-113"
       },
       "edge": {
         "team": "San Antonio Spurs",
-        "edge_pct": 3.0,
-        "implied_pct": 68.3,
+        "edge_pct": 4.1,
+        "implied_pct": 67.1,
         "is_value": false
       },
       "projections": {
@@ -33,8 +33,8 @@
         "proj_total": 225.7,
         "spread_pick": "New York Knicks +5.5",
         "spread_edge": 2.3,
-        "total_pick": "OVER 212.5",
-        "total_edge": 13.2
+        "total_pick": "OVER 213.5",
+        "total_edge": 12.2
       },
       "home": {
         "name": "New York Knicks",
@@ -185,8 +185,8 @@
         "provider": "DraftKings",
         "spread": "MIN -5.5",
         "total": "O/U 223.5",
-        "home_ml": "-213",
-        "away_ml": "+177",
+        "home_ml": "-204",
+        "away_ml": "+170",
         "home_spread": -5.5,
         "spread_odds": "-106",
         "total_odds": "-110",
@@ -197,8 +197,8 @@
       },
       "edge": {
         "team": "Oklahoma City Thunder",
-        "edge_pct": 0.8,
-        "implied_pct": 36.1,
+        "edge_pct": -0.2,
+        "implied_pct": 37.0,
         "is_value": false
       },
       "projections": {
@@ -250,16 +250,16 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "DEN -4.5",
-        "total": "O/U 233.5",
+        "total": "O/U 234.5",
         "home_ml": "+160",
         "away_ml": "-191",
         "home_spread": 4.5,
         "spread_odds": "-107",
-        "total_odds": "-114",
+        "total_odds": "-108",
         "home_spread_odds": "-107",
         "away_spread_odds": "-113",
-        "over_odds": "-114",
-        "under_odds": "-106"
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "Golden State Warriors",
@@ -274,8 +274,8 @@
         "proj_total": 220.4,
         "spread_pick": "Golden State Warriors +4.5",
         "spread_edge": 2.9,
-        "total_pick": "UNDER 233.5",
-        "total_edge": -13.1
+        "total_pick": "UNDER 234.5",
+        "total_edge": -14.1
       },
       "home": {
         "name": "Golden State Warriors",
@@ -309,24 +309,24 @@
   "best_plays": [
     {
       "sport": "NBA",
-      "matchup": "San Antonio Spurs @ New York Knicks",
-      "status": "12/25 - 12:00 PM EST",
+      "matchup": "Denver Nuggets @ Golden State Warriors",
+      "status": "12/25 - 10:30 PM EST",
       "market": "TOTAL",
-      "pick": "OVER 212.5 (-113)",
-      "edge_label": "+13.2 pts vs O/U",
-      "reason": "Line: O/U 212.5 \u00b7 Proj total 225.7",
-      "score": 23.76,
+      "pick": "UNDER 234.5 (-112)",
+      "edge_label": "+14.1 pts vs O/U",
+      "reason": "Line: O/U 234.5 \u00b7 Proj total 220.4",
+      "score": 25.38,
       "is_top": true
     },
     {
       "sport": "NBA",
-      "matchup": "Denver Nuggets @ Golden State Warriors",
-      "status": "12/25 - 10:30 PM EST",
+      "matchup": "San Antonio Spurs @ New York Knicks",
+      "status": "12/25 - 12:00 PM EST",
       "market": "TOTAL",
-      "pick": "UNDER 233.5 (-106)",
-      "edge_label": "+13.1 pts vs O/U",
-      "reason": "Line: O/U 233.5 \u00b7 Proj total 220.4",
-      "score": 23.58,
+      "pick": "OVER 213.5 (-107)",
+      "edge_label": "+12.2 pts vs O/U",
+      "reason": "Line: O/U 213.5 \u00b7 Proj total 225.7",
+      "score": 21.96,
       "is_top": true
     },
     {
