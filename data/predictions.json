@@ -1,7 +1,368 @@
 {
-  "updated_at": "2026-12-25 04:50 UTC",
-  "games": [],
-  "best_plays": [],
+  "updated_at": "2026-12-25 06:55 UTC",
+  "games": [
+    {
+      "sport": "NBA",
+      "date": "2026-12-25T17:00Z",
+      "status": "12/25 - 12:00 PM EST",
+      "state": "pre",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "SA -5.5",
+        "total": "O/U 213.5",
+        "home_ml": "+171",
+        "away_ml": "-205",
+        "home_spread": 5.5,
+        "spread_odds": "-118",
+        "total_odds": "-106",
+        "home_spread_odds": "-118",
+        "away_spread_odds": "-102",
+        "over_odds": "-106",
+        "under_odds": "-115"
+      },
+      "edge": {
+        "team": "San Antonio Spurs",
+        "edge_pct": 4.0,
+        "implied_pct": 67.2,
+        "is_value": false
+      },
+      "projections": {
+        "proj_home": 111.2,
+        "proj_away": 114.5,
+        "proj_margin": -3.2,
+        "proj_total": 225.7,
+        "spread_pick": "New York Knicks +5.5",
+        "spread_edge": 2.3,
+        "total_pick": "OVER 213.5",
+        "total_edge": 12.2
+      },
+      "home": {
+        "name": "New York Knicks",
+        "record": "15-15",
+        "win_prob": 28.8,
+        "injury_penalty": 16.0,
+        "injuries": [
+          "Miles McBride (G) \u2014 Out",
+          "Landry Shamet (G) \u2014 Out",
+          "Jordan Clarkson (G) \u2014 Out",
+          "Mohamed Diawara (F) \u2014 Out"
+        ]
+      },
+      "away": {
+        "name": "San Antonio Spurs",
+        "record": "26-6",
+        "win_prob": 71.2,
+        "injury_penalty": 13.5,
+        "injuries": [
+          "Maliq Brown (F) \u2014 Day-To-Day",
+          "Jayden Quaintance (F) \u2014 Out",
+          "De'Aaron Fox (G) \u2014 Out",
+          "Keldon Johnson (F) \u2014 Out"
+        ]
+      },
+      "pick": "San Antonio Spurs",
+      "confidence": 71.2
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-25T19:30Z",
+      "status": "12/25 - 2:30 PM EST",
+      "state": "pre",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "BOS -6.5",
+        "total": "O/U 226.5",
+        "home_ml": "-229",
+        "away_ml": "+190",
+        "home_spread": -6.5,
+        "spread_odds": "-108",
+        "total_odds": "-115",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
+        "over_odds": "-115",
+        "under_odds": "-106"
+      },
+      "edge": {
+        "team": "Miami Heat",
+        "edge_pct": 10.9,
+        "implied_pct": 34.5,
+        "is_value": true
+      },
+      "projections": {
+        "proj_home": 118.5,
+        "proj_away": 116.2,
+        "proj_margin": 2.4,
+        "proj_total": 234.7,
+        "spread_pick": "Miami Heat +6.5",
+        "spread_edge": -4.1,
+        "total_pick": "OVER 226.5",
+        "total_edge": 8.2
+      },
+      "home": {
+        "name": "Boston Celtics",
+        "record": "22-8",
+        "win_prob": 54.6,
+        "injury_penalty": 4.0,
+        "injuries": [
+          "Amari Williams (F) \u2014 Out"
+        ]
+      },
+      "away": {
+        "name": "Miami Heat",
+        "record": "20-10",
+        "win_prob": 45.4,
+        "injury_penalty": 0.0,
+        "injuries": []
+      },
+      "pick": "Boston Celtics",
+      "confidence": 54.6
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-25T22:00Z",
+      "status": "12/25 - 5:00 PM EST",
+      "state": "pre",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "PHI -1.5",
+        "total": "O/U 219.5",
+        "home_ml": "-104",
+        "away_ml": "-114",
+        "home_spread": 1.5,
+        "spread_odds": "-113",
+        "total_odds": "-110",
+        "home_spread_odds": "-113",
+        "away_spread_odds": "-107",
+        "over_odds": "-110",
+        "under_odds": "-110"
+      },
+      "edge": {
+        "team": "Los Angeles Lakers",
+        "edge_pct": 10.7,
+        "implied_pct": 51.0,
+        "is_value": true
+      },
+      "projections": {
+        "proj_home": 116.7,
+        "proj_away": 112.3,
+        "proj_margin": 4.3,
+        "proj_total": 229.0,
+        "spread_pick": "Los Angeles Lakers +1.5",
+        "spread_edge": 5.8,
+        "total_pick": "OVER 219.5",
+        "total_edge": 9.5
+      },
+      "home": {
+        "name": "Los Angeles Lakers",
+        "record": "23-7",
+        "win_prob": 61.7,
+        "injury_penalty": 12.0,
+        "injuries": [
+          "Luka Doncic (G) \u2014 Out"
+        ]
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "record": "19-11",
+        "win_prob": 38.3,
+        "injury_penalty": 11.0,
+        "injuries": [
+          "Adem Bona (C) \u2014 Day-To-Day",
+          "LeBron James (F) \u2014 Day-To-Day",
+          "Joel Embiid (C) \u2014 Out",
+          "Ariel Hukporti (C) \u2014 Out"
+        ]
+      },
+      "pick": "Los Angeles Lakers",
+      "confidence": 61.7
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-26T01:00Z",
+      "status": "12/25 - 8:00 PM EST",
+      "state": "pre",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "MIN -5.5",
+        "total": "O/U 223.5",
+        "home_ml": "-213",
+        "away_ml": "+177",
+        "home_spread": -5.5,
+        "spread_odds": "-106",
+        "total_odds": "-110",
+        "home_spread_odds": "-106",
+        "away_spread_odds": "-114",
+        "over_odds": "-110",
+        "under_odds": "-110"
+      },
+      "edge": {
+        "team": "Oklahoma City Thunder",
+        "edge_pct": 0.8,
+        "implied_pct": 36.1,
+        "is_value": false
+      },
+      "projections": {
+        "proj_home": 112.2,
+        "proj_away": 107.4,
+        "proj_margin": 4.8,
+        "proj_total": 219.7,
+        "spread_pick": "Oklahoma City Thunder +5.5",
+        "spread_edge": -0.7,
+        "total_pick": "UNDER 223.5",
+        "total_edge": -3.8
+      },
+      "home": {
+        "name": "Minnesota Timberwolves",
+        "record": "21-10",
+        "win_prob": 63.1,
+        "injury_penalty": 22.0,
+        "injuries": [
+          "Donte DiVincenzo (G) \u2014 Out",
+          "Terrence Shannon Jr. (G) \u2014 Out",
+          "Bones Hyland (G) \u2014 Out",
+          "Joan Beringer (F) \u2014 Out",
+          "Jonathan Kuminga (F) \u2014 Day-To-Day",
+          "Anthony Edwards (G) \u2014 Out"
+        ]
+      },
+      "away": {
+        "name": "Oklahoma City Thunder",
+        "record": "16-14",
+        "win_prob": 36.9,
+        "injury_penalty": 22.0,
+        "injuries": [
+          "Jaylin Williams (F) \u2014 Out",
+          "Ajay Mitchell (G) \u2014 Out",
+          "Jalen Williams (G) \u2014 Out",
+          "Thomas Sorber (C) \u2014 Out",
+          "Cason Wallace (G) \u2014 Out",
+          "Chet Holmgren (C) \u2014 Out"
+        ]
+      },
+      "pick": "Minnesota Timberwolves",
+      "confidence": 63.1
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-26T03:30Z",
+      "status": "12/25 - 10:30 PM EST",
+      "state": "pre",
+      "odds": {
+        "provider": "DraftKings",
+        "spread": "DEN -4.5",
+        "total": "O/U 233.5",
+        "home_ml": "+160",
+        "away_ml": "-191",
+        "home_spread": 4.5,
+        "spread_odds": "-107",
+        "total_odds": "-114",
+        "home_spread_odds": "-107",
+        "away_spread_odds": "-113",
+        "over_odds": "-114",
+        "under_odds": "-106"
+      },
+      "edge": {
+        "team": "Golden State Warriors",
+        "edge_pct": 1.4,
+        "implied_pct": 38.5,
+        "is_value": false
+      },
+      "projections": {
+        "proj_home": 109.4,
+        "proj_away": 111.0,
+        "proj_margin": -1.6,
+        "proj_total": 220.4,
+        "spread_pick": "Golden State Warriors +4.5",
+        "spread_edge": 2.9,
+        "total_pick": "UNDER 233.5",
+        "total_edge": -13.1
+      },
+      "home": {
+        "name": "Golden State Warriors",
+        "record": "15-15",
+        "win_prob": 39.9,
+        "injury_penalty": 22.0,
+        "injuries": [
+          "De'Anthony Melton (G) \u2014 Out",
+          "Draymond Green (F) \u2014 Out",
+          "Stephen Curry (G) \u2014 Day-To-Day",
+          "Moses Moody (G) \u2014 Out",
+          "Jimmy Butler III (F) \u2014 Out",
+          "Kristaps Porzingis (C) \u2014 Out"
+        ]
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "record": "16-12",
+        "win_prob": 60.1,
+        "injury_penalty": 12.0,
+        "injuries": [
+          "Spencer Jones (F) \u2014 Out",
+          "Trevon Brazile (F) \u2014 Out",
+          "DeMar DeRozan (G) \u2014 Out"
+        ]
+      },
+      "pick": "Denver Nuggets",
+      "confidence": 60.1
+    }
+  ],
+  "best_plays": [
+    {
+      "sport": "NBA",
+      "matchup": "Denver Nuggets @ Golden State Warriors",
+      "status": "12/25 - 10:30 PM EST",
+      "market": "TOTAL",
+      "pick": "UNDER 233.5 (-106)",
+      "edge_label": "+13.1 pts vs O/U",
+      "reason": "Line: O/U 233.5 \u00b7 Proj total 220.4",
+      "score": 23.58,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "San Antonio Spurs @ New York Knicks",
+      "status": "12/25 - 12:00 PM EST",
+      "market": "TOTAL",
+      "pick": "OVER 213.5 (-106)",
+      "edge_label": "+12.2 pts vs O/U",
+      "reason": "Line: O/U 213.5 \u00b7 Proj total 225.7",
+      "score": 21.96,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+      "status": "12/25 - 5:00 PM EST",
+      "market": "TOTAL",
+      "pick": "OVER 219.5 (-110)",
+      "edge_label": "+9.5 pts vs O/U",
+      "reason": "Line: O/U 219.5 \u00b7 Proj total 229.0",
+      "score": 17.1,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Miami Heat @ Boston Celtics",
+      "status": "12/25 - 2:30 PM EST",
+      "market": "TOTAL",
+      "pick": "OVER 226.5 (-115)",
+      "edge_label": "+8.2 pts vs O/U",
+      "reason": "Line: O/U 226.5 \u00b7 Proj total 234.7",
+      "score": 14.76,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+      "status": "12/25 - 8:00 PM EST",
+      "market": "TOTAL",
+      "pick": "UNDER 223.5 (-110)",
+      "edge_label": "+3.8 pts vs O/U",
+      "reason": "Line: O/U 223.5 \u00b7 Proj total 219.7",
+      "score": 6.84,
+      "is_top": true
+    }
+  ],
   "best_plays_locked_at": null,
   "pnl": {
     "wins": 40,
