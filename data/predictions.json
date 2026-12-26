@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 00:46 UTC",
+  "updated_at": "2026-12-26 02:40 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -155,26 +155,19 @@
     {
       "sport": "NBA",
       "date": "2026-12-26T01:00Z",
-      "status": "12/25 - 8:00 PM EST",
-      "state": "pre",
+      "status": "5:19 - 3rd",
+      "state": "in",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "MIN -4.5",
-        "total": "O/U 223.5",
-        "home_ml": "-179",
-        "away_ml": "+150",
-        "home_spread": -4.5,
-        "spread_odds": "-106",
-        "total_odds": "-112",
-        "home_spread_odds": "-106",
-        "away_spread_odds": "-114",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Minnesota Timberwolves",
-        "edge_pct": -1.0,
-        "implied_pct": 64.2,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
@@ -182,10 +175,10 @@
         "proj_away": 107.4,
         "proj_margin": 4.8,
         "proj_total": 219.7,
-        "spread_pick": "Lean Minnesota Timberwolves",
-        "spread_edge": 0.3,
-        "total_pick": "UNDER 223.5",
-        "total_edge": -3.8
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Minnesota Timberwolves",
@@ -223,44 +216,42 @@
       "status": "12/25 - 10:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "DEN -4.5",
-        "total": "O/U 235.5",
-        "home_ml": "+155",
-        "away_ml": "-185",
-        "home_spread": 4.5,
+        "provider": "DraftKings",
+        "spread": "DEN -3.5",
+        "total": "O/U 236.5",
+        "home_ml": "+135",
+        "away_ml": "-161",
+        "home_spread": 3.5,
         "spread_odds": "-110",
-        "total_odds": "-113",
+        "total_odds": "-110",
         "home_spread_odds": "-110",
         "away_spread_odds": "-110",
-        "over_odds": "-113",
-        "under_odds": "-107"
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Golden State Warriors",
-        "edge_pct": 3.6,
-        "implied_pct": 39.2,
+        "edge_pct": 4.7,
+        "implied_pct": 42.6,
         "is_value": false
       },
       "projections": {
-        "proj_home": 109.4,
+        "proj_home": 111.2,
         "proj_away": 109.8,
-        "proj_margin": -0.4,
-        "proj_total": 219.2,
-        "spread_pick": "Golden State Warriors +4.5",
-        "spread_edge": 4.1,
-        "total_pick": "UNDER 235.5",
-        "total_edge": -16.3
+        "proj_margin": 1.4,
+        "proj_total": 221.0,
+        "spread_pick": "Golden State Warriors +3.5",
+        "spread_edge": 4.9,
+        "total_pick": "UNDER 236.5",
+        "total_edge": -15.5
       },
       "home": {
         "name": "Golden State Warriors",
         "record": "15-15",
-        "win_prob": 42.8,
-        "injury_penalty": 22.0,
+        "win_prob": 47.3,
+        "injury_penalty": 16.0,
         "injuries": [
           "De'Anthony Melton (G) \u2014 Out",
-          "Draymond Green (F) \u2014 Out",
-          "Stephen Curry (G) \u2014 Day-To-Day",
           "Moses Moody (G) \u2014 Out",
           "Jimmy Butler III (F) \u2014 Out",
           "Kristaps Porzingis (C) \u2014 Out"
@@ -269,7 +260,7 @@
       "away": {
         "name": "Denver Nuggets",
         "record": "16-12",
-        "win_prob": 57.2,
+        "win_prob": 52.7,
         "injury_penalty": 16.0,
         "injuries": [
           "Rui Hachimura (F) \u2014 Out",
@@ -279,7 +270,7 @@
         ]
       },
       "pick": "Denver Nuggets",
-      "confidence": 57.2
+      "confidence": 52.7
     }
   ],
   "best_plays": [
