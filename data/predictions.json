@@ -1,49 +1,42 @@
 {
-  "updated_at": "2026-12-26 16:29 UTC",
+  "updated_at": "2026-12-26 18:31 UTC",
   "games": [
     {
       "sport": "NBA",
       "date": "2026-12-26T18:00Z",
-      "status": "12/26 - 1:00 PM EST",
-      "state": "pre",
+      "status": "2:38 - 1st",
+      "state": "in",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "POR -6.5",
-        "total": "O/U 221.5",
-        "home_ml": "+190",
-        "away_ml": "-229",
-        "home_spread": 6.5,
-        "spread_odds": "-118",
-        "total_odds": "-112",
-        "home_spread_odds": "-118",
-        "away_spread_odds": "-103",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Washington Wizards",
-        "edge_pct": -0.0,
-        "implied_pct": 34.5,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
-        "proj_home": 109.0,
+        "proj_home": 107.1,
         "proj_away": 111.0,
-        "proj_margin": -2.0,
-        "proj_total": 219.9,
-        "spread_pick": "Washington Wizards +6.5",
-        "spread_edge": 4.5,
-        "total_pick": "UNDER 221.5",
-        "total_edge": -1.6
+        "proj_margin": -3.9,
+        "proj_total": 218.0,
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Washington Wizards",
         "record": "11-20",
-        "win_prob": 34.5,
-        "injury_penalty": 15.8,
+        "win_prob": 30.4,
+        "injury_penalty": 22.0,
         "injuries": [
-          "Anthony Davis (F) \u2014 Day-To-Day",
-          "Kyshawn George (F) \u2014 Day-To-Day",
+          "Kyshawn George (F) \u2014 Out",
+          "Anthony Davis (F) \u2014 Out",
           "Tristan Vukcevic (F) \u2014 Out",
           "Justin Champagnie (F) \u2014 Out",
           "Jamir Watkins (G) \u2014 Out"
@@ -52,7 +45,7 @@
       "away": {
         "name": "Portland Trail Blazers",
         "record": "17-13",
-        "win_prob": 65.5,
+        "win_prob": 69.6,
         "injury_penalty": 12.0,
         "injuries": [
           "Damian Lillard (G) \u2014 Out",
@@ -61,7 +54,7 @@
         ]
       },
       "pick": "Portland Trail Blazers",
-      "confidence": 65.5
+      "confidence": 69.6
     },
     {
       "sport": "NBA",
@@ -71,21 +64,21 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "ATL -5.5",
-        "total": "O/U 213.5",
-        "home_ml": "-216",
-        "away_ml": "+179",
+        "total": "O/U 211.5",
+        "home_ml": "-205",
+        "away_ml": "+171",
         "home_spread": -5.5,
-        "spread_odds": "-114",
-        "total_odds": "-113",
-        "home_spread_odds": "-114",
-        "away_spread_odds": "-106",
-        "over_odds": "-113",
-        "under_odds": "-107"
+        "spread_odds": "-106",
+        "total_odds": "-107",
+        "home_spread_odds": "-106",
+        "away_spread_odds": "-115",
+        "over_odds": "-107",
+        "under_odds": "-113"
       },
       "edge": {
         "team": "Charlotte Hornets",
-        "edge_pct": 0.2,
-        "implied_pct": 35.8,
+        "edge_pct": -0.9,
+        "implied_pct": 36.9,
         "is_value": false
       },
       "projections": {
@@ -95,8 +88,8 @@
         "proj_total": 218.9,
         "spread_pick": "Charlotte Hornets +5.5",
         "spread_edge": -1.7,
-        "total_pick": "OVER 213.5",
-        "total_edge": 5.4
+        "total_pick": "OVER 211.5",
+        "total_edge": 7.4
       },
       "home": {
         "name": "Atlanta Hawks",
@@ -135,16 +128,16 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "IND -2.5",
-        "total": "O/U 233.5",
+        "total": "O/U 232.5",
         "home_ml": "+125",
         "away_ml": "-148",
         "home_spread": 2.5,
         "spread_odds": "-103",
-        "total_odds": "-107",
+        "total_odds": "-108",
         "home_spread_odds": "-103",
         "away_spread_odds": "-118",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "Utah Jazz",
@@ -159,8 +152,8 @@
         "proj_total": 215.9,
         "spread_pick": "Utah Jazz +2.5",
         "spread_edge": 4.3,
-        "total_pick": "UNDER 233.5",
-        "total_edge": -17.6
+        "total_pick": "UNDER 232.5",
+        "total_edge": -16.6
       },
       "home": {
         "name": "Utah Jazz",
@@ -196,37 +189,37 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "BKN -2.5",
-        "total": "O/U 225.5",
+        "total": "O/U 223.5",
         "home_ml": "-135",
         "away_ml": "+114",
         "home_spread": -2.5,
         "spread_odds": "-106",
-        "total_odds": "-108",
+        "total_odds": "-112",
         "home_spread_odds": "-106",
         "away_spread_odds": "-115",
-        "over_odds": "-108",
-        "under_odds": "-112"
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Brooklyn Nets",
-        "edge_pct": 6.5,
+        "edge_pct": 0.9,
         "implied_pct": 57.4,
         "is_value": false
       },
       "projections": {
         "proj_home": 112.7,
-        "proj_away": 107.1,
-        "proj_margin": 5.6,
-        "proj_total": 219.8,
+        "proj_away": 109.5,
+        "proj_margin": 3.2,
+        "proj_total": 222.2,
         "spread_pick": "Brooklyn Nets -2.5",
-        "spread_edge": 3.1,
-        "total_pick": "UNDER 225.5",
-        "total_edge": -5.7
+        "spread_edge": 0.7,
+        "total_pick": "UNDER 223.5",
+        "total_edge": -1.3
       },
       "home": {
         "name": "Brooklyn Nets",
         "record": "11-19",
-        "win_prob": 64.0,
+        "win_prob": 58.3,
         "injury_penalty": 4.0,
         "injuries": [
           "Nolan Traore (G) \u2014 Out"
@@ -235,15 +228,12 @@
       "away": {
         "name": "New Orleans Pelicans",
         "record": "8-24",
-        "win_prob": 36.0,
-        "injury_penalty": 8.0,
-        "injuries": [
-          "Karlo Matkovic (F) \u2014 Out",
-          "Bennedict Mathurin (G) \u2014 Out"
-        ]
+        "win_prob": 41.7,
+        "injury_penalty": 0.0,
+        "injuries": []
       },
       "pick": "Brooklyn Nets",
-      "confidence": 64.0
+      "confidence": 58.3
     },
     {
       "sport": "NBA",
@@ -254,20 +244,20 @@
         "provider": "DraftKings",
         "spread": "ORL -3.5",
         "total": "O/U 216.5",
-        "home_ml": "-167",
-        "away_ml": "+140",
+        "home_ml": "-161",
+        "away_ml": "+136",
         "home_spread": -3.5,
         "spread_odds": "-115",
-        "total_odds": "-107",
+        "total_odds": "-105",
         "home_spread_odds": "-115",
         "away_spread_odds": "-105",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Orlando Magic",
-        "edge_pct": -1.3,
-        "implied_pct": 62.5,
+        "edge_pct": -0.5,
+        "implied_pct": 61.7,
         "is_value": false
       },
       "projections": {
@@ -286,7 +276,7 @@
         "win_prob": 61.2,
         "injury_penalty": 22.0,
         "injuries": [
-          "Jase Richardson (G) \u2014 Day-To-Day",
+          "Jase Richardson (G) \u2014 Out",
           "Franz Wagner (F) \u2014 Out",
           "Paolo Banchero (F) \u2014 Out",
           "Goga Bitadze (C) \u2014 Out",
@@ -319,49 +309,49 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "DET -4.5",
-        "total": "O/U 224.5",
-        "home_ml": "+160",
-        "away_ml": "-192",
+        "total": "O/U 225.5",
+        "home_ml": "+155",
+        "away_ml": "-185",
         "home_spread": 4.5,
-        "spread_odds": "-108",
-        "total_odds": "-108",
-        "home_spread_odds": "-108",
-        "away_spread_odds": "-112",
-        "over_odds": "-108",
-        "under_odds": "-112"
+        "spread_odds": "-112",
+        "total_odds": "-110",
+        "home_spread_odds": "-112",
+        "away_spread_odds": "-108",
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Chicago Bulls",
-        "edge_pct": 10.9,
-        "implied_pct": 38.5,
-        "is_value": true
+        "edge_pct": 8.3,
+        "implied_pct": 39.2,
+        "is_value": false
       },
       "projections": {
-        "proj_home": 111.6,
+        "proj_home": 110.9,
         "proj_away": 108.6,
-        "proj_margin": 3.1,
-        "proj_total": 220.2,
+        "proj_margin": 2.3,
+        "proj_total": 219.4,
         "spread_pick": "Chicago Bulls +4.5",
-        "spread_edge": 7.6,
-        "total_pick": "UNDER 224.5",
-        "total_edge": -4.3
+        "spread_edge": 6.8,
+        "total_pick": "UNDER 225.5",
+        "total_edge": -6.1
       },
       "home": {
         "name": "Chicago Bulls",
         "record": "13-17",
-        "win_prob": 49.4,
-        "injury_penalty": 11.0,
+        "win_prob": 47.5,
+        "injury_penalty": 13.5,
         "injuries": [
+          "Noa Essengue (F) \u2014 Day-To-Day",
+          "Patrick Williams (F) \u2014 Out",
           "Caleb Wilson (F) \u2014 Out",
-          "Patrick Williams (F) \u2014 Day-To-Day",
-          "Jalen Smith (F) \u2014 Out",
-          "Noa Essengue (F) \u2014 Day-To-Day"
+          "Jalen Smith (F) \u2014 Out"
         ]
       },
       "away": {
         "name": "Detroit Pistons",
         "record": "17-13",
-        "win_prob": 50.6,
+        "win_prob": 52.5,
         "injury_penalty": 20.0,
         "injuries": [
           "Jalen Duren (C) \u2014 Out",
@@ -370,7 +360,7 @@
         ]
       },
       "pick": "Detroit Pistons",
-      "confidence": 50.6
+      "confidence": 52.5
     },
     {
       "sport": "NBA",
@@ -380,21 +370,21 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "DAL -2.5",
-        "total": "O/U 221.5",
-        "home_ml": "-146",
-        "away_ml": "+124",
+        "total": "O/U 220.5",
+        "home_ml": "-140",
+        "away_ml": "+119",
         "home_spread": -2.5,
-        "spread_odds": "-113",
-        "total_odds": "-113",
-        "home_spread_odds": "-113",
-        "away_spread_odds": "-107",
-        "over_odds": "-113",
-        "under_odds": "-107"
+        "spread_odds": "-108",
+        "total_odds": "-107",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
+        "over_odds": "-107",
+        "under_odds": "-113"
       },
       "edge": {
-        "team": "Phoenix Suns",
-        "edge_pct": -1.8,
-        "implied_pct": 44.6,
+        "team": "Dallas Mavericks",
+        "edge_pct": -1.2,
+        "implied_pct": 58.3,
         "is_value": false
       },
       "projections": {
@@ -404,8 +394,8 @@
         "proj_total": 220.0,
         "spread_pick": "Lean Dallas Mavericks",
         "spread_edge": 0.1,
-        "total_pick": "UNDER 221.5",
-        "total_edge": -1.5
+        "total_pick": "Lean UNDER 220.5",
+        "total_edge": -0.5
       },
       "home": {
         "name": "Dallas Mavericks",
@@ -413,8 +403,8 @@
         "win_prob": 57.1,
         "injury_penalty": 22.0,
         "injuries": [
-          "Tobi Lawal (F) \u2014 Day-To-Day",
           "Tarik Biberovic (F) \u2014 Out",
+          "Tobi Lawal (F) \u2014 Day-To-Day",
           "Naji Marshall (F) \u2014 Day-To-Day",
           "Kyrie Irving (G) \u2014 Out",
           "Jett Howard (G) \u2014 Out",
@@ -445,21 +435,21 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "MEM -9.5",
-        "total": "O/U 220.5",
-        "home_ml": "+286",
-        "away_ml": "-359",
+        "total": "O/U 221.5",
+        "home_ml": "+295",
+        "away_ml": "-372",
         "home_spread": 9.5,
         "spread_odds": "-116",
-        "total_odds": "-110",
+        "total_odds": "-109",
         "home_spread_odds": "-116",
         "away_spread_odds": "-104",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "over_odds": "-109",
+        "under_odds": "-111"
       },
       "edge": {
         "team": "LA Clippers",
-        "edge_pct": -0.5,
-        "implied_pct": 25.9,
+        "edge_pct": 0.1,
+        "implied_pct": 25.3,
         "is_value": false
       },
       "projections": {
@@ -469,8 +459,8 @@
         "proj_total": 216.1,
         "spread_pick": "LA Clippers +9.5",
         "spread_edge": 6.5,
-        "total_pick": "UNDER 220.5",
-        "total_edge": -4.4
+        "total_pick": "UNDER 221.5",
+        "total_edge": -5.4
       },
       "home": {
         "name": "LA Clippers",
@@ -509,16 +499,16 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "FLA -115",
-        "total": "O/U 5.5",
+        "total": "O/U 6.5",
         "home_ml": "-115",
         "away_ml": "-105",
         "home_spread": -1.5,
-        "spread_odds": "+210",
-        "total_odds": "-135",
-        "home_spread_odds": "+210",
-        "away_spread_odds": "-258",
-        "over_odds": "-135",
-        "under_odds": "+114"
+        "spread_odds": "+220",
+        "total_odds": "+114",
+        "home_spread_odds": "+220",
+        "away_spread_odds": "-270",
+        "over_odds": "+114",
+        "under_odds": "-135"
       },
       "edge": {
         "team": "Florida Panthers",
@@ -533,8 +523,8 @@
         "proj_total": 6.1,
         "spread_pick": "Tampa Bay Lightning +1.5",
         "spread_edge": -0.9,
-        "total_pick": "OVER 5.5",
-        "total_edge": 0.6
+        "total_pick": "UNDER 6.5",
+        "total_edge": -0.4
       },
       "home": {
         "name": "Florida Panthers",
@@ -573,11 +563,11 @@
         "away_ml": "+110",
         "home_spread": -1.5,
         "spread_odds": "+185",
-        "total_odds": "+105",
+        "total_odds": "+102",
         "home_spread_odds": "+185",
         "away_spread_odds": "-225",
-        "over_odds": "+105",
-        "under_odds": "-125"
+        "over_odds": "+102",
+        "under_odds": "-122"
       },
       "edge": {
         "team": "New York Islanders",
@@ -613,7 +603,7 @@
         "win_prob": 49.0,
         "injury_penalty": 22.0,
         "injuries": [
-          "Ilya Sorokin (G) \u2014 Day-To-Day",
+          "Ilya Sorokin (G) \u2014 Out",
           "Bo Horvat (C) \u2014 Injured Reserve",
           "Mitchell Chaffee (RW) \u2014 Out",
           "Ryan Pulock (D) \u2014 Injured Reserve",
@@ -646,28 +636,28 @@
       },
       "edge": {
         "team": "New Jersey Devils",
-        "edge_pct": 6.5,
+        "edge_pct": 5.3,
         "implied_pct": 58.7,
         "is_value": false
       },
       "projections": {
-        "proj_home": 2.9,
-        "proj_away": 3.1,
+        "proj_home": 2.8,
+        "proj_away": 3.0,
         "proj_margin": -0.2,
-        "proj_total": 5.9,
+        "proj_total": 5.8,
         "spread_pick": "Buffalo Sabres +1.5",
         "spread_edge": 1.3,
         "total_pick": "UNDER 6.5",
-        "total_edge": -0.6
+        "total_edge": -0.7
       },
       "home": {
         "name": "Buffalo Sabres",
         "record": "19-13-5",
-        "win_prob": 34.8,
-        "injury_penalty": 19.8,
+        "win_prob": 36.0,
+        "injury_penalty": 22.0,
         "injuries": [
-          "Jiri Kulich (C) \u2014 Day-To-Day",
-          "Ukko-Pekka Luukkonen (G) \u2014 Day-To-Day",
+          "Jiri Kulich (C) \u2014 Out",
+          "Ukko-Pekka Luukkonen (G) \u2014 Out",
           "Jason Zucker (LW) \u2014 Injured Reserve",
           "Mattias Samuelsson (D) \u2014 Injured Reserve",
           "Noah Ostlund (C) \u2014 Injured Reserve",
@@ -677,15 +667,16 @@
       "away": {
         "name": "New Jersey Devils",
         "record": "27-11-0",
-        "win_prob": 65.2,
-        "injury_penalty": 8.0,
+        "win_prob": 64.0,
+        "injury_penalty": 12.0,
         "injuries": [
+          "Cody Glass (C) \u2014 Out",
           "Brett Pesce (D) \u2014 Injured Reserve",
           "Johnathan Kovacevic (D) \u2014 Injured Reserve"
         ]
       },
       "pick": "New Jersey Devils",
-      "confidence": 65.2
+      "confidence": 64.0
     },
     {
       "sport": "NHL",
@@ -694,22 +685,22 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "MTL -185",
+        "spread": "MTL -155",
         "total": "O/U 6.5",
-        "home_ml": "-185",
-        "away_ml": "+154",
+        "home_ml": "-155",
+        "away_ml": "+130",
         "home_spread": -1.5,
-        "spread_odds": "+136",
+        "spread_odds": "+154",
         "total_odds": "+110",
-        "home_spread_odds": "+136",
-        "away_spread_odds": "-162",
+        "home_spread_odds": "+154",
+        "away_spread_odds": "-185",
         "over_odds": "+110",
         "under_odds": "-130"
       },
       "edge": {
         "team": "Montreal Canadiens",
-        "edge_pct": 12.0,
-        "implied_pct": 64.9,
+        "edge_pct": 15.1,
+        "implied_pct": 60.8,
         "is_value": true
       },
       "projections": {
@@ -725,7 +716,7 @@
       "home": {
         "name": "Montreal Canadiens",
         "record": "18-12-8",
-        "win_prob": 76.9,
+        "win_prob": 75.8,
         "injury_penalty": 8.0,
         "injuries": [
           "Ivan Demidov (RW) \u2014 Out",
@@ -735,10 +726,9 @@
       "away": {
         "name": "Toronto Maple Leafs",
         "record": "12-21-6",
-        "win_prob": 23.1,
-        "injury_penalty": 22.0,
+        "win_prob": 24.2,
+        "injury_penalty": 20.0,
         "injuries": [
-          "Chris Tanev (D) \u2014 Injured Reserve",
           "Miles Wood (LW) \u2014 Injured Reserve",
           "Marshall Rifai (D) \u2014 Injured Reserve",
           "Max Domi (C) \u2014 Injured Reserve",
@@ -747,7 +737,7 @@
         ]
       },
       "pick": "Montreal Canadiens",
-      "confidence": 76.9
+      "confidence": 75.8
     },
     {
       "sport": "NHL",
@@ -762,11 +752,11 @@
         "away_ml": "+285",
         "home_spread": -1.5,
         "spread_odds": "-135",
-        "total_odds": "-115",
+        "total_odds": "-102",
         "home_spread_odds": "-135",
         "away_spread_odds": "+114",
-        "over_odds": "-115",
-        "under_odds": "-105"
+        "over_odds": "-102",
+        "under_odds": "-118"
       },
       "edge": {
         "team": "Carolina Hurricanes",
@@ -878,33 +868,33 @@
         "home_ml": "-218",
         "away_ml": "+180",
         "home_spread": -1.5,
-        "spread_odds": "+124",
+        "spread_odds": "+120",
         "total_odds": "+110",
-        "home_spread_odds": "+124",
-        "away_spread_odds": "-148",
+        "home_spread_odds": "+120",
+        "away_spread_odds": "-142",
         "over_odds": "+110",
         "under_odds": "-130"
       },
       "edge": {
         "team": "Minnesota Wild",
-        "edge_pct": 6.7,
+        "edge_pct": 8.1,
         "implied_pct": 68.6,
         "is_value": false
       },
       "projections": {
         "proj_home": 3.5,
-        "proj_away": 2.6,
-        "proj_margin": 0.9,
-        "proj_total": 6.1,
+        "proj_away": 2.5,
+        "proj_margin": 1.0,
+        "proj_total": 6.0,
         "spread_pick": "Winnipeg Jets +1.5",
-        "spread_edge": -0.6,
+        "spread_edge": -0.5,
         "total_pick": "UNDER 6.5",
-        "total_edge": -0.4
+        "total_edge": -0.5
       },
       "home": {
         "name": "Minnesota Wild",
         "record": "24-8-7",
-        "win_prob": 75.3,
+        "win_prob": 76.6,
         "injury_penalty": 4.0,
         "injuries": [
           "Yakov Trenin (C) \u2014 Injured Reserve"
@@ -913,9 +903,10 @@
       "away": {
         "name": "Winnipeg Jets",
         "record": "19-15-5",
-        "win_prob": 24.7,
-        "injury_penalty": 19.5,
+        "win_prob": 23.4,
+        "injury_penalty": 22.0,
         "injuries": [
+          "Cole Koepke (LW) \u2014 Out",
           "Nico Daws (G) \u2014 Injured Reserve",
           "Gabriel Vilardi (C) \u2014 Injured Reserve",
           "Elias Salomonsson (D) \u2014 Day-To-Day",
@@ -924,7 +915,7 @@
         ]
       },
       "pick": "Minnesota Wild",
-      "confidence": 75.3
+      "confidence": 76.6
     },
     {
       "sport": "NHL",
