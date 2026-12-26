@@ -757,5 +757,93 @@
     "odds": "-110",
     "status": "WIN",
     "profit_units": 0.91
+  },
+  {
+    "id": "2026-12-26|NBA|TOTAL|Indiana Pacers @ Utah Jazz",
+    "date": "2026-12-26",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Indiana Pacers @ Utah Jazz",
+    "pick": "UNDER 232.5 (-108)",
+    "odds": "-108",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-26|NBA|SPREAD|Detroit Pistons @ Chicago Bulls",
+    "date": "2026-12-26",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "Detroit Pistons @ Chicago Bulls",
+    "pick": "Chicago Bulls +3.5 (-106)",
+    "odds": "-106",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-26|NHL|ML|Detroit Red Wings @ Nashville Predators",
+    "date": "2026-12-26",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Detroit Red Wings @ Nashville Predators",
+    "pick": "Nashville Predators (-150)",
+    "odds": "-150",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-26|NHL|SPREAD|Utah Mammoth @ Los Angeles Kings",
+    "date": "2026-12-26",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Utah Mammoth @ Los Angeles Kings",
+    "pick": "Los Angeles Kings +1.5 (-265)",
+    "odds": "-265",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-26|NHL|ML|Toronto Maple Leafs @ Montreal Canadiens",
+    "date": "2026-12-26",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Toronto Maple Leafs @ Montreal Canadiens",
+    "pick": "Montreal Canadiens (-185)",
+    "odds": "-185",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-26|NBA|SPREAD|Memphis Grizzlies @ LA Clippers",
+    "date": "2026-12-26",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "Memphis Grizzlies @ LA Clippers",
+    "pick": "LA Clippers +8.5 (-108)",
+    "odds": "-108",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-26|NHL|SPREAD|New Jersey Devils @ Buffalo Sabres",
+    "date": "2026-12-26",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "New Jersey Devils @ Buffalo Sabres",
+    "pick": "Buffalo Sabres +1.5 (-220)",
+    "odds": "-220",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-26|NHL|SPREAD|Columbus Blue Jackets @ Washington Capitals",
+    "date": "2026-12-26",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Columbus Blue Jackets @ Washington Capitals",
+    "pick": "Columbus Blue Jackets +1.5 (-152)",
+    "odds": "-152",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
