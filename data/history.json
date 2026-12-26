@@ -733,8 +733,8 @@
     "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
     "pick": "OVER 219.5 (-115)",
     "odds": "-115",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.87
   },
   {
     "id": "2026-12-25|NBA|ML|Miami Heat @ Boston Celtics",
