@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 02:40 UTC",
+  "updated_at": "2026-12-26 04:40 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -155,7 +155,66 @@
     {
       "sport": "NBA",
       "date": "2026-12-26T01:00Z",
-      "status": "5:19 - 3rd",
+      "status": "Final",
+      "state": "post",
+      "odds": {
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
+      },
+      "edge": {
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
+        "is_value": false
+      },
+      "projections": {
+        "proj_home": 111.9,
+        "proj_away": 107.7,
+        "proj_margin": 4.2,
+        "proj_total": 219.6,
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
+      },
+      "home": {
+        "name": "Minnesota Timberwolves",
+        "record": "21-11",
+        "win_prob": 60.6,
+        "injury_penalty": 22.0,
+        "injuries": [
+          "Jonathan Kuminga (F) \u2014 Day-To-Day",
+          "Jaylen Clark (G) \u2014 Day-To-Day",
+          "Terrence Shannon Jr. (G) \u2014 Day-To-Day",
+          "Bones Hyland (G) \u2014 Day-To-Day",
+          "Joan Beringer (F) \u2014 Out",
+          "Anthony Edwards (G) \u2014 Out"
+        ]
+      },
+      "away": {
+        "name": "Oklahoma City Thunder",
+        "record": "17-14",
+        "win_prob": 39.4,
+        "injury_penalty": 22.0,
+        "injuries": [
+          "Jaylin Williams (F) \u2014 Out",
+          "Ajay Mitchell (G) \u2014 Out",
+          "Jalen Williams (G) \u2014 Out",
+          "Thomas Sorber (C) \u2014 Out",
+          "Cason Wallace (G) \u2014 Out",
+          "Chet Holmgren (C) \u2014 Out"
+        ]
+      },
+      "pick": "Minnesota Timberwolves",
+      "confidence": 60.6
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-26T03:30Z",
+      "status": "1:44 - 2nd",
       "state": "in",
       "odds": {
         "provider": null,
@@ -171,86 +230,22 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 112.2,
-        "proj_away": 107.4,
-        "proj_margin": 4.8,
-        "proj_total": 219.7,
+        "proj_home": 110.0,
+        "proj_away": 109.8,
+        "proj_margin": 0.2,
+        "proj_total": 219.8,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
         "total_edge": null
       },
       "home": {
-        "name": "Minnesota Timberwolves",
-        "record": "21-10",
-        "win_prob": 63.1,
-        "injury_penalty": 22.0,
-        "injuries": [
-          "Jonathan Kuminga (F) \u2014 Out",
-          "Terrence Shannon Jr. (G) \u2014 Out",
-          "Bones Hyland (G) \u2014 Out",
-          "Joan Beringer (F) \u2014 Out",
-          "Anthony Edwards (G) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "Oklahoma City Thunder",
-        "record": "16-14",
-        "win_prob": 36.9,
-        "injury_penalty": 22.0,
-        "injuries": [
-          "Jaylin Williams (F) \u2014 Out",
-          "Ajay Mitchell (G) \u2014 Out",
-          "Jalen Williams (G) \u2014 Out",
-          "Thomas Sorber (C) \u2014 Out",
-          "Cason Wallace (G) \u2014 Out",
-          "Chet Holmgren (C) \u2014 Out"
-        ]
-      },
-      "pick": "Minnesota Timberwolves",
-      "confidence": 63.1
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-26T03:30Z",
-      "status": "12/25 - 10:30 PM EST",
-      "state": "pre",
-      "odds": {
-        "provider": "DraftKings",
-        "spread": "DEN -3.5",
-        "total": "O/U 236.5",
-        "home_ml": "+135",
-        "away_ml": "-161",
-        "home_spread": 3.5,
-        "spread_odds": "-110",
-        "total_odds": "-110",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-110",
-        "under_odds": "-110"
-      },
-      "edge": {
-        "team": "Golden State Warriors",
-        "edge_pct": 4.7,
-        "implied_pct": 42.6,
-        "is_value": false
-      },
-      "projections": {
-        "proj_home": 111.2,
-        "proj_away": 109.8,
-        "proj_margin": 1.4,
-        "proj_total": 221.0,
-        "spread_pick": "Golden State Warriors +3.5",
-        "spread_edge": 4.9,
-        "total_pick": "UNDER 236.5",
-        "total_edge": -15.5
-      },
-      "home": {
         "name": "Golden State Warriors",
         "record": "15-15",
-        "win_prob": 47.3,
-        "injury_penalty": 16.0,
+        "win_prob": 44.3,
+        "injury_penalty": 20.0,
         "injuries": [
+          "Draymond Green (F) \u2014 Out",
           "De'Anthony Melton (G) \u2014 Out",
           "Moses Moody (G) \u2014 Out",
           "Jimmy Butler III (F) \u2014 Out",
@@ -260,7 +255,7 @@
       "away": {
         "name": "Denver Nuggets",
         "record": "16-12",
-        "win_prob": 52.7,
+        "win_prob": 55.7,
         "injury_penalty": 16.0,
         "injuries": [
           "Rui Hachimura (F) \u2014 Out",
@@ -270,7 +265,7 @@
         ]
       },
       "pick": "Denver Nuggets",
-      "confidence": 52.7
+      "confidence": 55.7
     }
   ],
   "best_plays": [
@@ -332,13 +327,13 @@
   ],
   "best_plays_locked_at": "2026-12-25 14:35 UTC",
   "pnl": {
-    "wins": 41,
+    "wins": 42,
     "losses": 26,
     "pushes": 0,
-    "pending": 2,
-    "win_pct": 61.2,
-    "units": 10.1,
-    "roi_pct": 15.1,
+    "pending": 1,
+    "win_pct": 61.8,
+    "units": 11.01,
+    "roi_pct": 16.2,
     "recent": [
       {
         "id": "2026-12-25|NBA|TOTAL|Oklahoma City Thunder @ Minnesota Timberwolves",
@@ -348,8 +343,8 @@
         "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
         "pick": "UNDER 223.5 (-110)",
         "odds": "-110",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "WIN",
+        "profit_units": 0.91
       },
       {
         "id": "2026-12-25|NBA|ML|Miami Heat @ Boston Celtics",
