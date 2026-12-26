@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 06:43 UTC",
+  "updated_at": "2026-12-26 08:37 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -201,11 +201,11 @@
         "away_ml": "+110",
         "home_spread": -2.5,
         "spread_odds": "-106",
-        "total_odds": "-109",
+        "total_odds": "-105",
         "home_spread_odds": "-106",
         "away_spread_odds": "-115",
-        "over_odds": "-109",
-        "under_odds": "-111"
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Brooklyn Nets",
@@ -257,10 +257,10 @@
         "home_ml": "-162",
         "away_ml": "+136",
         "home_spread": -3.5,
-        "spread_odds": "-110",
+        "spread_odds": "-115",
         "total_odds": "-112",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
+        "home_spread_odds": "-115",
+        "away_spread_odds": "-105",
         "over_odds": "-112",
         "under_odds": "-108"
       },
@@ -324,11 +324,11 @@
         "away_ml": "-160",
         "home_spread": 3.5,
         "spread_odds": "-110",
-        "total_odds": "-115",
+        "total_odds": "-110",
         "home_spread_odds": "-110",
         "away_spread_odds": "-110",
-        "over_odds": "-115",
-        "under_odds": "-105"
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Chicago Bulls",
@@ -380,21 +380,21 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "DAL -3.5",
-        "total": "O/U 222.5",
-        "home_ml": "-161",
-        "away_ml": "+135",
+        "total": "O/U 221.5",
+        "home_ml": "-155",
+        "away_ml": "+131",
         "home_spread": -3.5,
-        "spread_odds": "-108",
-        "total_odds": "-105",
-        "home_spread_odds": "-108",
-        "away_spread_odds": "-112",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "spread_odds": "-105",
+        "total_odds": "-113",
+        "home_spread_odds": "-105",
+        "away_spread_odds": "-115",
+        "over_odds": "-113",
+        "under_odds": "-107"
       },
       "edge": {
         "team": "Phoenix Suns",
-        "edge_pct": 0.3,
-        "implied_pct": 42.6,
+        "edge_pct": -0.4,
+        "implied_pct": 43.3,
         "is_value": false
       },
       "projections": {
@@ -404,8 +404,8 @@
         "proj_total": 220.0,
         "spread_pick": "Phoenix Suns +3.5",
         "spread_edge": -0.9,
-        "total_pick": "UNDER 222.5",
-        "total_edge": -2.5
+        "total_pick": "UNDER 221.5",
+        "total_edge": -1.5
       },
       "home": {
         "name": "Dallas Mavericks",
@@ -568,22 +568,22 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "BOS -125",
+        "spread": "BOS -130",
         "total": "O/U 6.5",
-        "home_ml": "-125",
-        "away_ml": "+105",
+        "home_ml": "-130",
+        "away_ml": "+110",
         "home_spread": -1.5,
         "spread_odds": "+185",
-        "total_odds": "+110",
+        "total_odds": "+105",
         "home_spread_odds": "+185",
         "away_spread_odds": "-225",
-        "over_odds": "+110",
-        "under_odds": "-130"
+        "over_odds": "+105",
+        "under_odds": "-125"
       },
       "edge": {
         "team": "New York Islanders",
-        "edge_pct": -1.6,
-        "implied_pct": 48.8,
+        "edge_pct": -0.4,
+        "implied_pct": 47.6,
         "is_value": false
       },
       "projections": {
@@ -695,10 +695,10 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "MTL -192",
+        "spread": "MTL -185",
         "total": "O/U 6.5",
-        "home_ml": "-192",
-        "away_ml": "+160",
+        "home_ml": "-185",
+        "away_ml": "+154",
         "home_spread": -1.5,
         "spread_odds": "+136",
         "total_odds": "+110",
@@ -709,8 +709,8 @@
       },
       "edge": {
         "team": "Montreal Canadiens",
-        "edge_pct": 12.5,
-        "implied_pct": 65.8,
+        "edge_pct": 13.3,
+        "implied_pct": 64.9,
         "is_value": true
       },
       "projections": {
@@ -874,10 +874,10 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "MIN -198",
+        "spread": "MIN -205",
         "total": "O/U 6.5",
-        "home_ml": "-198",
-        "away_ml": "+164",
+        "home_ml": "-205",
+        "away_ml": "+170",
         "home_spread": -1.5,
         "spread_odds": "+130",
         "total_odds": "+110",
@@ -888,8 +888,8 @@
       },
       "edge": {
         "team": "Minnesota Wild",
-        "edge_pct": 8.8,
-        "implied_pct": 66.4,
+        "edge_pct": 8.1,
+        "implied_pct": 67.2,
         "is_value": false
       },
       "projections": {
@@ -1220,10 +1220,10 @@
       "matchup": "Toronto Maple Leafs @ Montreal Canadiens",
       "status": "12/26 - 7:00 PM EST",
       "market": "ML",
-      "pick": "Montreal Canadiens (-192)",
-      "edge_label": "+12.5% edge",
-      "reason": "Model 78.3% vs implied 65.8%",
-      "score": 15.0,
+      "pick": "Montreal Canadiens (-185)",
+      "edge_label": "+13.3% edge",
+      "reason": "Model 78.2% vs implied 64.9%",
+      "score": 15.96,
       "is_top": true
     },
     {
