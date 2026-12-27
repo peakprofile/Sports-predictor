@@ -777,8 +777,8 @@
     "matchup": "Detroit Pistons @ Chicago Bulls",
     "pick": "Chicago Bulls +3.5 (-106)",
     "odds": "-106",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-26|NHL|ML|Detroit Red Wings @ Nashville Predators",
@@ -810,8 +810,8 @@
     "matchup": "Toronto Maple Leafs @ Montreal Canadiens",
     "pick": "Montreal Canadiens (-185)",
     "odds": "-185",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.54
   },
   {
     "id": "2026-12-26|NBA|SPREAD|Memphis Grizzlies @ LA Clippers",
@@ -843,7 +843,7 @@
     "matchup": "Columbus Blue Jackets @ Washington Capitals",
     "pick": "Columbus Blue Jackets +1.5 (-152)",
     "odds": "-152",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   }
 ]
