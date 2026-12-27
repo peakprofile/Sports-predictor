@@ -799,8 +799,8 @@
     "matchup": "Utah Mammoth @ Los Angeles Kings",
     "pick": "Los Angeles Kings +1.5 (-265)",
     "odds": "-265",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.38
   },
   {
     "id": "2026-12-26|NHL|ML|Toronto Maple Leafs @ Montreal Canadiens",
@@ -821,8 +821,8 @@
     "matchup": "Memphis Grizzlies @ LA Clippers",
     "pick": "LA Clippers +8.5 (-108)",
     "odds": "-108",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-26|NHL|SPREAD|New Jersey Devils @ Buffalo Sabres",
