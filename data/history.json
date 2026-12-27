@@ -788,8 +788,8 @@
     "matchup": "Detroit Red Wings @ Nashville Predators",
     "pick": "Nashville Predators (-150)",
     "odds": "-150",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.67
   },
   {
     "id": "2026-12-26|NHL|SPREAD|Utah Mammoth @ Los Angeles Kings",
@@ -832,8 +832,8 @@
     "matchup": "New Jersey Devils @ Buffalo Sabres",
     "pick": "Buffalo Sabres +1.5 (-220)",
     "odds": "-220",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.45
   },
   {
     "id": "2026-12-26|NHL|SPREAD|Columbus Blue Jackets @ Washington Capitals",
