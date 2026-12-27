@@ -845,5 +845,93 @@
     "odds": "-152",
     "status": "LOSS",
     "profit_units": -1.0
+  },
+  {
+    "id": "2026-12-27|NBA|TOTAL|Utah Jazz @ Sacramento Kings",
+    "date": "2026-12-27",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Utah Jazz @ Sacramento Kings",
+    "pick": "UNDER 235.5 (-114)",
+    "odds": "-114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-27|NBA|ML|Brooklyn Nets @ New York Knicks",
+    "date": "2026-12-27",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Brooklyn Nets @ New York Knicks",
+    "pick": "Brooklyn Nets (+385)",
+    "odds": "+385",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-27|NBA|TOTAL|Indiana Pacers @ Denver Nuggets",
+    "date": "2026-12-27",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Indiana Pacers @ Denver Nuggets",
+    "pick": "UNDER 232.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-27|NHL|SPREAD|Dallas Stars @ Montreal Canadiens",
+    "date": "2026-12-27",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Dallas Stars @ Montreal Canadiens",
+    "pick": "Montreal Canadiens +1.5 (-278)",
+    "odds": "-278",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-27|NBA|ML|Washington Wizards @ Cleveland Cavaliers",
+    "date": "2026-12-27",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Washington Wizards @ Cleveland Cavaliers",
+    "pick": "Washington Wizards (+385)",
+    "odds": "+385",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-27|NHL|SPREAD|Philadelphia Flyers @ Chicago Blackhawks",
+    "date": "2026-12-27",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Philadelphia Flyers @ Chicago Blackhawks",
+    "pick": "Chicago Blackhawks +1.5 (-218)",
+    "odds": "-218",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-27|NHL|SPREAD|Edmonton Oilers @ Columbus Blue Jackets",
+    "date": "2026-12-27",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Edmonton Oilers @ Columbus Blue Jackets",
+    "pick": "Columbus Blue Jackets +1.5 (-180)",
+    "odds": "-180",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-27|NBA|TOTAL|Milwaukee Bucks @ Orlando Magic",
+    "date": "2026-12-27",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Milwaukee Bucks @ Orlando Magic",
+    "pick": "UNDER 220.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
