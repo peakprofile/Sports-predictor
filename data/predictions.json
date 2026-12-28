@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 20:34 UTC",
+  "updated_at": "2026-12-28 22:34 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -10,20 +10,20 @@
         "provider": "DraftKings",
         "spread": "TOR -4.5",
         "total": "O/U 222.5",
-        "home_ml": "-173",
-        "away_ml": "+145",
+        "home_ml": "-179",
+        "away_ml": "+150",
         "home_spread": -4.5,
-        "spread_odds": "-103",
+        "spread_odds": "-104",
         "total_odds": "-113",
-        "home_spread_odds": "-103",
-        "away_spread_odds": "-117",
+        "home_spread_odds": "-104",
+        "away_spread_odds": "-116",
         "over_odds": "-113",
         "under_odds": "-107"
       },
       "edge": {
         "team": "New Orleans Pelicans",
-        "edge_pct": 12.2,
-        "implied_pct": 40.8,
+        "edge_pct": 13.0,
+        "implied_pct": 40.0,
         "is_value": true
       },
       "projections": {
@@ -185,17 +185,17 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "DEN -5.5",
-        "total": "O/U 229.5",
+        "spread": "DEN -6.5",
+        "total": "O/U 230.5",
         "home_ml": "-228",
         "away_ml": "+189",
-        "home_spread": -5.5,
-        "spread_odds": "-114",
-        "total_odds": "-115",
-        "home_spread_odds": "-114",
-        "away_spread_odds": "-106",
-        "over_odds": "-115",
-        "under_odds": "-105"
+        "home_spread": -6.5,
+        "spread_odds": "-108",
+        "total_odds": "-105",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Minnesota Timberwolves",
@@ -208,10 +208,10 @@
         "proj_away": 109.1,
         "proj_margin": 5.7,
         "proj_total": 223.8,
-        "spread_pick": "Lean Denver Nuggets",
-        "spread_edge": 0.2,
-        "total_pick": "UNDER 229.5",
-        "total_edge": -5.7
+        "spread_pick": "Minnesota Timberwolves +6.5",
+        "spread_edge": -0.8,
+        "total_pick": "UNDER 230.5",
+        "total_edge": -6.7
       },
       "home": {
         "name": "Denver Nuggets",
@@ -230,10 +230,10 @@
         "win_prob": 40.8,
         "injury_penalty": 22.0,
         "injuries": [
+          "Jonathan Kuminga (F) \u2014 Out",
           "Joan Beringer (F) \u2014 Out",
           "Jaylen Clark (G) \u2014 Out",
           "Terrence Shannon Jr. (G) \u2014 Out",
-          "Jonathan Kuminga (F) \u2014 Out",
           "Bones Hyland (G) \u2014 Out",
           "Anthony Edwards (G) \u2014 Out"
         ]
@@ -244,8 +244,8 @@
     {
       "sport": "NHL",
       "date": "2026-12-28T19:00Z",
-      "status": "4:53 - 2nd",
-      "state": "in",
+      "status": "Final/OT",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -260,7 +260,7 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.3,
+        "proj_home": 3.4,
         "proj_away": 2.9,
         "proj_margin": 0.4,
         "proj_total": 6.3,
@@ -271,18 +271,18 @@
       },
       "home": {
         "name": "Minnesota Wild",
-        "record": "24-9-7",
-        "win_prob": 57.6,
+        "record": "25-9-7",
+        "win_prob": 58.2,
         "injury_penalty": 8.0,
         "injuries": [
-          "Zach Bogosian (D) \u2014 Out",
+          "Zach Bogosian (D) \u2014 Injured Reserve",
           "Yakov Trenin (C) \u2014 Injured Reserve"
         ]
       },
       "away": {
         "name": "Vegas Golden Knights",
-        "record": "20-9-10",
-        "win_prob": 42.4,
+        "record": "20-9-11",
+        "win_prob": 41.8,
         "injury_penalty": 12.0,
         "injuries": [
           "Rasmus Andersson (D) \u2014 Out",
@@ -291,7 +291,7 @@
         ]
       },
       "pick": "Minnesota Wild",
-      "confidence": 57.6
+      "confidence": 58.2
     },
     {
       "sport": "NHL",
@@ -300,22 +300,22 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "BUF -130",
+        "spread": "BUF -125",
         "total": "O/U 6.5",
-        "home_ml": "-130",
-        "away_ml": "+110",
+        "home_ml": "-125",
+        "away_ml": "+105",
         "home_spread": -1.5,
-        "spread_odds": "+180",
+        "spread_odds": "+195",
         "total_odds": "+105",
-        "home_spread_odds": "+180",
-        "away_spread_odds": "-218",
+        "home_spread_odds": "+195",
+        "away_spread_odds": "-238",
         "over_odds": "+105",
         "under_odds": "-125"
       },
       "edge": {
         "team": "Buffalo Sabres",
-        "edge_pct": 1.4,
-        "implied_pct": 56.5,
+        "edge_pct": 2.4,
+        "implied_pct": 55.6,
         "is_value": false
       },
       "projections": {
@@ -484,10 +484,10 @@
         "home_ml": "-238",
         "away_ml": "+195",
         "home_spread": -1.5,
-        "spread_odds": "+114",
+        "spread_odds": "+110",
         "total_odds": "-130",
-        "home_spread_odds": "+114",
-        "away_spread_odds": "-135",
+        "home_spread_odds": "+110",
+        "away_spread_odds": "-130",
         "over_odds": "-130",
         "under_odds": "+110"
       },
@@ -751,13 +751,13 @@
   ],
   "best_plays_locked_at": "2026-12-28 14:40 UTC",
   "pnl": {
-    "wins": 53,
+    "wins": 54,
     "losses": 32,
     "pushes": 0,
-    "pending": 8,
-    "win_pct": 62.4,
-    "units": 12.06,
-    "roi_pct": 14.2,
+    "pending": 7,
+    "win_pct": 62.8,
+    "units": 12.55,
+    "roi_pct": 14.6,
     "recent": [
       {
         "id": "2026-12-28|NHL|SPREAD|Nashville Predators @ Florida Panthers",
@@ -778,8 +778,8 @@
         "matchup": "Vegas Golden Knights @ Minnesota Wild",
         "pick": "Vegas Golden Knights +1.5 (-205)",
         "odds": "-205",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "WIN",
+        "profit_units": 0.49
       },
       {
         "id": "2026-12-28|NHL|SPREAD|Detroit Red Wings @ Buffalo Sabres",
