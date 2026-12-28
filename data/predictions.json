@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 08:55 UTC",
+  "updated_at": "2026-12-28 10:48 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -184,22 +184,22 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "DEN -4.5",
+        "spread": "DEN -5.5",
         "total": "O/U 229.5",
-        "home_ml": "-196",
-        "away_ml": "+163",
-        "home_spread": -4.5,
-        "spread_odds": "-113",
+        "home_ml": "-215",
+        "away_ml": "+179",
+        "home_spread": -5.5,
+        "spread_odds": "-104",
         "total_odds": "-110",
-        "home_spread_odds": "-113",
-        "away_spread_odds": "-107",
+        "home_spread_odds": "-104",
+        "away_spread_odds": "-117",
         "over_odds": "-110",
         "under_odds": "-110"
       },
       "edge": {
         "team": "Minnesota Timberwolves",
-        "edge_pct": 7.6,
-        "implied_pct": 38.0,
+        "edge_pct": 9.8,
+        "implied_pct": 35.8,
         "is_value": false
       },
       "projections": {
@@ -207,8 +207,8 @@
         "proj_away": 109.1,
         "proj_margin": 3.7,
         "proj_total": 221.9,
-        "spread_pick": "Minnesota Timberwolves +4.5",
-        "spread_edge": -0.8,
+        "spread_pick": "Minnesota Timberwolves +5.5",
+        "spread_edge": -1.8,
         "total_pick": "UNDER 229.5",
         "total_edge": -7.6
       },
