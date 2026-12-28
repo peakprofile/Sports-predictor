@@ -909,8 +909,8 @@
     "matchup": "Philadelphia Flyers @ Chicago Blackhawks",
     "pick": "Chicago Blackhawks +1.5 (-218)",
     "odds": "-218",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.46
   },
   {
     "id": "2026-12-27|NHL|SPREAD|Edmonton Oilers @ Columbus Blue Jackets",
