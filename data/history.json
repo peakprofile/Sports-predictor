@@ -933,5 +933,93 @@
     "odds": "-110",
     "status": "WIN",
     "profit_units": 0.91
+  },
+  {
+    "id": "2026-12-28|NBA|ML|Golden State Warriors @ Phoenix Suns",
+    "date": "2026-12-28",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Golden State Warriors @ Phoenix Suns",
+    "pick": "Golden State Warriors (+295)",
+    "odds": "+295",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-28|NBA|TOTAL|Minnesota Timberwolves @ Denver Nuggets",
+    "date": "2026-12-28",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Minnesota Timberwolves @ Denver Nuggets",
+    "pick": "UNDER 230.5 (-114)",
+    "odds": "-114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-28|NBA|SPREAD|New Orleans Pelicans @ Toronto Raptors",
+    "date": "2026-12-28",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "New Orleans Pelicans @ Toronto Raptors",
+    "pick": "New Orleans Pelicans +4.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-28|NHL|ML|Edmonton Oilers @ Washington Capitals",
+    "date": "2026-12-28",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Edmonton Oilers @ Washington Capitals",
+    "pick": "Edmonton Oilers (+130)",
+    "odds": "+130",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-28|NBA|TOTAL|Cleveland Cavaliers @ Boston Celtics",
+    "date": "2026-12-28",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Cleveland Cavaliers @ Boston Celtics",
+    "pick": "OVER 222.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-28|NHL|SPREAD|Detroit Red Wings @ Buffalo Sabres",
+    "date": "2026-12-28",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Detroit Red Wings @ Buffalo Sabres",
+    "pick": "Detroit Red Wings +1.5 (-218)",
+    "odds": "-218",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-28|NHL|SPREAD|Vegas Golden Knights @ Minnesota Wild",
+    "date": "2026-12-28",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Vegas Golden Knights @ Minnesota Wild",
+    "pick": "Vegas Golden Knights +1.5 (-205)",
+    "odds": "-205",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-28|NHL|SPREAD|Nashville Predators @ Florida Panthers",
+    "date": "2026-12-28",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Nashville Predators @ Florida Panthers",
+    "pick": "Nashville Predators +1.5 (-175)",
+    "odds": "-175",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
