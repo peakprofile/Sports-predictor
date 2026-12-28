@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 14:40 UTC",
+  "updated_at": "2026-12-28 14:48 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,23 +7,23 @@
       "status": "12/28 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Toronto Raptors -4.5",
+        "provider": "DraftKings",
+        "spread": "TOR -4.5",
         "total": "O/U 223.5",
-        "home_ml": "-180",
-        "away_ml": "+150",
+        "home_ml": "-184",
+        "away_ml": "+155",
         "home_spread": -4.5,
         "spread_odds": "-110",
-        "total_odds": "-110",
+        "total_odds": "-111",
         "home_spread_odds": "-110",
         "away_spread_odds": "-110",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "over_odds": "-111",
+        "under_odds": "-109"
       },
       "edge": {
         "team": "New Orleans Pelicans",
-        "edge_pct": 12.6,
-        "implied_pct": 40.0,
+        "edge_pct": 13.4,
+        "implied_pct": 39.2,
         "is_value": true
       },
       "projections": {
@@ -64,23 +64,23 @@
       "status": "12/28 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Boston Celtics -10.5",
-        "total": "O/U 222.5",
-        "home_ml": "-390",
-        "away_ml": "+310",
+        "provider": "DraftKings",
+        "spread": "BOS -10.5",
+        "total": "O/U 221.5",
+        "home_ml": "-405",
+        "away_ml": "+319",
         "home_spread": -10.5,
-        "spread_odds": "-106",
+        "spread_odds": "-108",
         "total_odds": "-110",
-        "home_spread_odds": "-106",
-        "away_spread_odds": "-114",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
         "over_odds": "-110",
         "under_odds": "-110"
       },
       "edge": {
         "team": "Cleveland Cavaliers",
-        "edge_pct": -0.6,
-        "implied_pct": 24.4,
+        "edge_pct": -0.1,
+        "implied_pct": 23.9,
         "is_value": false
       },
       "projections": {
@@ -90,8 +90,8 @@
         "proj_total": 230.5,
         "spread_pick": "Cleveland Cavaliers +10.5",
         "spread_edge": -1.2,
-        "total_pick": "OVER 222.5",
-        "total_edge": 8.0
+        "total_pick": "OVER 221.5",
+        "total_edge": 9.0
       },
       "home": {
         "name": "Boston Celtics",
@@ -119,17 +119,17 @@
       "status": "12/28 - 9:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Phoenix Suns -9.5",
+        "provider": "DraftKings",
+        "spread": "PHX -9.5",
         "total": "O/U 219.5",
-        "home_ml": "-370",
-        "away_ml": "+295",
+        "home_ml": "-372",
+        "away_ml": "+296",
         "home_spread": -9.5,
-        "spread_odds": "-110",
-        "total_odds": "-110",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-110",
+        "spread_odds": "-107",
+        "total_odds": "-109",
+        "home_spread_odds": "-107",
+        "away_spread_odds": "-113",
+        "over_odds": "-109",
         "under_odds": "-110"
       },
       "edge": {
@@ -183,23 +183,23 @@
       "status": "12/28 - 10:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Denver Nuggets -5.5",
-        "total": "O/U 230.5",
-        "home_ml": "-210",
-        "away_ml": "+176",
+        "provider": "DraftKings",
+        "spread": "DEN -5.5",
+        "total": "O/U 231.5",
+        "home_ml": "-216",
+        "away_ml": "+180",
         "home_spread": -5.5,
-        "spread_odds": "-105",
-        "total_odds": "-106",
-        "home_spread_odds": "-105",
-        "away_spread_odds": "-115",
-        "over_odds": "-106",
-        "under_odds": "-114"
+        "spread_odds": "-108",
+        "total_odds": "-110",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Minnesota Timberwolves",
-        "edge_pct": 9.4,
-        "implied_pct": 36.2,
+        "edge_pct": 9.9,
+        "implied_pct": 35.7,
         "is_value": false
       },
       "projections": {
@@ -209,8 +209,8 @@
         "proj_total": 221.9,
         "spread_pick": "Minnesota Timberwolves +5.5",
         "spread_edge": -1.8,
-        "total_pick": "UNDER 230.5",
-        "total_edge": -8.6
+        "total_pick": "UNDER 231.5",
+        "total_edge": -9.6
       },
       "home": {
         "name": "Denver Nuggets",
@@ -249,7 +249,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Minnesota Wild -1.5",
+        "spread": "MIN -148",
         "total": "O/U 6.5",
         "home_ml": "-148",
         "away_ml": "+124",
@@ -309,7 +309,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Buffalo Sabres -1.5",
+        "spread": "BUF -142",
         "total": "O/U 6.5",
         "home_ml": "-142",
         "away_ml": "+120",
@@ -373,7 +373,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Florida Panthers -1.5",
+        "spread": "FLA -175",
         "total": "O/U 6.5",
         "home_ml": "-175",
         "away_ml": "+145",
@@ -429,7 +429,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Washington Capitals -1.5",
+        "spread": "WSH -155",
         "total": "O/U 6.5",
         "home_ml": "-155",
         "away_ml": "+130",
@@ -491,7 +491,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Carolina Hurricanes -1.5",
+        "spread": "CAR -218",
         "total": "O/U 6.5",
         "home_ml": "-218",
         "away_ml": "+180",
@@ -548,7 +548,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Winnipeg Jets -1.5",
+        "spread": "WPG -142",
         "total": "O/U 6.5",
         "home_ml": "-142",
         "away_ml": "+120",
@@ -610,7 +610,7 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "Los Angeles Kings -1.5",
+        "spread": "LA -238",
         "total": "O/U 6.5",
         "home_ml": "+195",
         "away_ml": "-238",
