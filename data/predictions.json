@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 05:47 UTC",
+  "updated_at": "2026-12-29 07:09 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -9,7 +9,7 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "ATL -5.5",
-        "total": "O/U 231.5",
+        "total": "O/U 232.5",
         "home_ml": "-204",
         "away_ml": "+170",
         "home_spread": -5.5,
@@ -33,8 +33,8 @@
         "proj_total": 221.2,
         "spread_pick": "Chicago Bulls +5.5",
         "spread_edge": -5.4,
-        "total_pick": "UNDER 231.5",
-        "total_edge": -10.3
+        "total_pick": "UNDER 232.5",
+        "total_edge": -11.3
       },
       "home": {
         "name": "Atlanta Hawks",
@@ -141,10 +141,10 @@
         "home_ml": "-277",
         "away_ml": "+226",
         "home_spread": -7.5,
-        "spread_odds": "-103",
+        "spread_odds": "-107",
         "total_odds": "-110",
-        "home_spread_odds": "-103",
-        "away_spread_odds": "-117",
+        "home_spread_odds": "-107",
+        "away_spread_odds": "-113",
         "over_odds": "-110",
         "under_odds": "-110"
       },
@@ -259,16 +259,16 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "SA -4.5",
-        "total": "O/U 217.5",
+        "total": "O/U 218.5",
         "home_ml": "+154",
         "away_ml": "-184",
         "home_spread": 4.5,
         "spread_odds": "-112",
-        "total_odds": "-110",
+        "total_odds": "-107",
         "home_spread_odds": "-112",
         "away_spread_odds": "-108",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "over_odds": "-107",
+        "under_odds": "-113"
       },
       "edge": {
         "team": "Memphis Grizzlies",
@@ -283,8 +283,8 @@
         "proj_total": 224.6,
         "spread_pick": "Memphis Grizzlies +4.5",
         "spread_edge": 3.4,
-        "total_pick": "OVER 217.5",
-        "total_edge": 7.1
+        "total_pick": "OVER 218.5",
+        "total_edge": 6.1
       },
       "home": {
         "name": "Memphis Grizzlies",
@@ -509,8 +509,8 @@
         "provider": "Draft Kings",
         "spread": "HOU -2.5",
         "total": "O/U 226.5",
-        "home_ml": "+111",
-        "away_ml": "-131",
+        "home_ml": "+118",
+        "away_ml": "-140",
         "home_spread": 2.5,
         "spread_odds": "-109",
         "total_odds": "-105",
@@ -521,8 +521,8 @@
       },
       "edge": {
         "team": "Los Angeles Lakers",
-        "edge_pct": 1.9,
-        "implied_pct": 47.4,
+        "edge_pct": 3.4,
+        "implied_pct": 45.9,
         "is_value": false
       },
       "projections": {
@@ -813,10 +813,10 @@
         "home_ml": "+180",
         "away_ml": "-218",
         "home_spread": 1.5,
-        "spread_odds": "-148",
+        "spread_odds": "-135",
         "total_odds": "-105",
-        "home_spread_odds": "-148",
-        "away_spread_odds": "+124",
+        "home_spread_odds": "-135",
+        "away_spread_odds": "+114",
         "over_odds": "-105",
         "under_odds": "-115"
       },
@@ -1163,10 +1163,10 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "ANA -122",
+        "spread": "ANA -118",
         "total": "O/U 6.5",
-        "home_ml": "-122",
-        "away_ml": "+102",
+        "home_ml": "-118",
+        "away_ml": "-102",
         "home_spread": -1.5,
         "spread_odds": "+195",
         "total_odds": "-118",
@@ -1177,8 +1177,8 @@
       },
       "edge": {
         "team": "Anaheim Ducks",
-        "edge_pct": 6.8,
-        "implied_pct": 55.0,
+        "edge_pct": 7.6,
+        "implied_pct": 54.1,
         "is_value": false
       },
       "projections": {
@@ -1268,10 +1268,10 @@
       "matchup": "Chicago Bulls @ Atlanta Hawks",
       "status": "12/29 - 7:00 PM EST",
       "market": "TOTAL",
-      "pick": "UNDER 231.5 (-110)",
-      "edge_label": "+10.3 pts vs O/U",
-      "reason": "Line: O/U 231.5 \u00b7 Proj total 221.2",
-      "score": 18.54,
+      "pick": "UNDER 232.5 (-110)",
+      "edge_label": "+11.3 pts vs O/U",
+      "reason": "Line: O/U 232.5 \u00b7 Proj total 221.2",
+      "score": 20.34,
       "is_top": true
     },
     {
@@ -1310,13 +1310,13 @@
   ],
   "best_plays_locked_at": null,
   "pnl": {
-    "wins": 57,
+    "wins": 58,
     "losses": 35,
     "pushes": 0,
-    "pending": 1,
-    "win_pct": 62.0,
-    "units": 11.49,
-    "roi_pct": 12.5,
+    "pending": 0,
+    "win_pct": 62.4,
+    "units": 12.37,
+    "roi_pct": 13.3,
     "recent": [
       {
         "id": "2026-12-28|NHL|SPREAD|Nashville Predators @ Florida Panthers",
@@ -1392,8 +1392,8 @@
         "matchup": "Minnesota Timberwolves @ Denver Nuggets",
         "pick": "UNDER 230.5 (-114)",
         "odds": "-114",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "WIN",
+        "profit_units": 0.88
       },
       {
         "id": "2026-12-28|NBA|ML|Golden State Warriors @ Phoenix Suns",
