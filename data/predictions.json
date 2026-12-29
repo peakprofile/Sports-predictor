@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 10:45 UTC",
+  "updated_at": "2026-12-29 12:48 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -9,16 +9,16 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "ATL -5.5",
-        "total": "O/U 232.5",
+        "total": "O/U 233.5",
         "home_ml": "-204",
         "away_ml": "+170",
         "home_spread": -5.5,
         "spread_odds": "-106",
-        "total_odds": "-115",
+        "total_odds": "-107",
         "home_spread_odds": "-106",
         "away_spread_odds": "-114",
-        "over_odds": "-115",
-        "under_odds": "-105"
+        "over_odds": "-107",
+        "under_odds": "-113"
       },
       "edge": {
         "team": "Chicago Bulls",
@@ -33,8 +33,8 @@
         "proj_total": 221.2,
         "spread_pick": "Chicago Bulls +5.5",
         "spread_edge": -5.4,
-        "total_pick": "UNDER 232.5",
-        "total_edge": -11.3
+        "total_pick": "UNDER 233.5",
+        "total_edge": -12.3
       },
       "home": {
         "name": "Atlanta Hawks",
@@ -136,15 +136,15 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "IND -7.5",
+        "spread": "IND -6.5",
         "total": "O/U 224.5",
         "home_ml": "-277",
         "away_ml": "+226",
-        "home_spread": -7.5,
-        "spread_odds": "-105",
+        "home_spread": -6.5,
+        "spread_odds": "-118",
         "total_odds": "-110",
-        "home_spread_odds": "-105",
-        "away_spread_odds": "-115",
+        "home_spread_odds": "-118",
+        "away_spread_odds": "-103",
         "over_odds": "-110",
         "under_odds": "-110"
       },
@@ -159,8 +159,8 @@
         "proj_away": 104.1,
         "proj_margin": 4.6,
         "proj_total": 212.8,
-        "spread_pick": "LA Clippers +7.5",
-        "spread_edge": -2.9,
+        "spread_pick": "LA Clippers +6.5",
+        "spread_edge": -1.9,
         "total_pick": "UNDER 224.5",
         "total_edge": -11.7
       },
@@ -206,11 +206,11 @@
         "away_ml": "-117",
         "home_spread": 1.5,
         "spread_odds": "-111",
-        "total_odds": "-105",
+        "total_odds": "-115",
         "home_spread_odds": "-111",
         "away_spread_odds": "-109",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Miami Heat",
@@ -326,21 +326,21 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "OKC -12.5",
-        "total": "O/U 224.5",
-        "home_ml": "-610",
-        "away_ml": "+452",
+        "total": "O/U 225.5",
+        "home_ml": "-640",
+        "away_ml": "+466",
         "home_spread": -12.5,
         "spread_odds": "-112",
-        "total_odds": "-110",
+        "total_odds": "-105",
         "home_spread_odds": "-112",
         "away_spread_odds": "-108",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Milwaukee Bucks",
-        "edge_pct": 8.0,
-        "implied_pct": 18.1,
+        "edge_pct": 8.5,
+        "implied_pct": 17.7,
         "is_value": false
       },
       "projections": {
@@ -350,8 +350,8 @@
         "proj_total": 214.7,
         "spread_pick": "Milwaukee Bucks +12.5",
         "spread_edge": -6.4,
-        "total_pick": "UNDER 224.5",
-        "total_edge": -9.8
+        "total_pick": "UNDER 225.5",
+        "total_edge": -10.8
       },
       "home": {
         "name": "Oklahoma City Thunder",
@@ -448,16 +448,16 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "PHI -8.5",
-        "total": "O/U 227.5",
+        "total": "O/U 228.5",
         "home_ml": "+275",
         "away_ml": "-343",
         "home_spread": 8.5,
         "spread_odds": "-108",
-        "total_odds": "-115",
+        "total_odds": "-105",
         "home_spread_odds": "-108",
         "away_spread_odds": "-112",
-        "over_odds": "-115",
-        "under_odds": "-106"
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Philadelphia 76ers",
@@ -472,8 +472,8 @@
         "proj_total": 220.4,
         "spread_pick": "Sacramento Kings +8.5",
         "spread_edge": 1.1,
-        "total_pick": "UNDER 227.5",
-        "total_edge": -7.1
+        "total_pick": "UNDER 228.5",
+        "total_edge": -8.1
       },
       "home": {
         "name": "Sacramento Kings",
@@ -508,16 +508,16 @@
       "odds": {
         "provider": "Draft Kings",
         "spread": "HOU -3.5",
-        "total": "O/U 225.5",
+        "total": "O/U 226.5",
         "home_ml": "+124",
         "away_ml": "-147",
         "home_spread": 3.5,
         "spread_odds": "-118",
-        "total_odds": "-115",
+        "total_odds": "-108",
         "home_spread_odds": "-118",
         "away_spread_odds": "-103",
-        "over_odds": "-115",
-        "under_odds": "-105"
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "Los Angeles Lakers",
@@ -532,8 +532,8 @@
         "proj_total": 234.3,
         "spread_pick": "Los Angeles Lakers +3.5",
         "spread_edge": 4.1,
-        "total_pick": "OVER 225.5",
-        "total_edge": 8.8
+        "total_pick": "OVER 226.5",
+        "total_edge": 7.8
       },
       "home": {
         "name": "Los Angeles Lakers",
@@ -567,10 +567,10 @@
         "home_ml": "-148",
         "away_ml": "+124",
         "home_spread": -1.5,
-        "spread_odds": "+170",
+        "spread_odds": "+180",
         "total_odds": "-120",
-        "home_spread_odds": "+170",
-        "away_spread_odds": "-205",
+        "home_spread_odds": "+180",
+        "away_spread_odds": "-218",
         "over_odds": "-120",
         "under_odds": "+100"
       },
@@ -684,10 +684,10 @@
       "state": "pre",
       "odds": {
         "provider": "Draft Kings",
-        "spread": "TB -162",
+        "spread": "TB -142",
         "total": "O/U 6.5",
-        "home_ml": "-162",
-        "away_ml": "+136",
+        "home_ml": "-142",
+        "away_ml": "+120",
         "home_spread": -1.5,
         "spread_odds": "+164",
         "total_odds": "+114",
@@ -698,8 +698,8 @@
       },
       "edge": {
         "team": "Nashville Predators",
-        "edge_pct": 24.5,
-        "implied_pct": 42.4,
+        "edge_pct": 21.4,
+        "implied_pct": 45.5,
         "is_value": true
       },
       "projections": {
@@ -873,11 +873,11 @@
         "away_ml": "-185",
         "home_spread": 1.5,
         "spread_odds": "-162",
-        "total_odds": "+102",
+        "total_odds": "+105",
         "home_spread_odds": "-162",
         "away_spread_odds": "+136",
-        "over_odds": "+102",
-        "under_odds": "-122"
+        "over_odds": "+105",
+        "under_odds": "-125"
       },
       "edge": {
         "team": "Vegas Golden Knights",
@@ -1224,10 +1224,10 @@
       "matchup": "Nashville Predators @ Tampa Bay Lightning",
       "status": "12/29 - 7:00 PM EST",
       "market": "ML",
-      "pick": "Nashville Predators (+136)",
-      "edge_label": "+24.5% edge",
-      "reason": "Model 66.9% vs implied 42.4%",
-      "score": 29.4,
+      "pick": "Nashville Predators (+120)",
+      "edge_label": "+21.4% edge",
+      "reason": "Model 66.9% vs implied 45.5%",
+      "score": 25.68,
       "is_top": true
     },
     {
@@ -1239,6 +1239,17 @@
       "edge_label": "+13.8 pts vs O/U",
       "reason": "Line: O/U 204.5 \u00b7 Proj total 218.3",
       "score": 24.84,
+      "is_top": true
+    },
+    {
+      "sport": "NBA",
+      "matchup": "Chicago Bulls @ Atlanta Hawks",
+      "status": "12/29 - 7:00 PM EST",
+      "market": "TOTAL",
+      "pick": "UNDER 233.5 (-113)",
+      "edge_label": "+12.3 pts vs O/U",
+      "reason": "Line: O/U 233.5 \u00b7 Proj total 221.2",
+      "score": 22.14,
       "is_top": true
     },
     {
@@ -1265,24 +1276,13 @@
     },
     {
       "sport": "NBA",
-      "matchup": "Chicago Bulls @ Atlanta Hawks",
-      "status": "12/29 - 7:00 PM EST",
-      "market": "TOTAL",
-      "pick": "UNDER 232.5 (-105)",
-      "edge_label": "+11.3 pts vs O/U",
-      "reason": "Line: O/U 232.5 \u00b7 Proj total 221.2",
-      "score": 20.34,
-      "is_top": true
-    },
-    {
-      "sport": "NBA",
       "matchup": "Milwaukee Bucks @ Oklahoma City Thunder",
       "status": "12/29 - 8:00 PM EST",
       "market": "TOTAL",
-      "pick": "UNDER 224.5 (-110)",
-      "edge_label": "+9.8 pts vs O/U",
-      "reason": "Line: O/U 224.5 \u00b7 Proj total 214.7",
-      "score": 17.64,
+      "pick": "UNDER 225.5 (-115)",
+      "edge_label": "+10.8 pts vs O/U",
+      "reason": "Line: O/U 225.5 \u00b7 Proj total 214.7",
+      "score": 19.44,
       "is_top": true
     },
     {
