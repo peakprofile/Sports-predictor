@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 02:45 UTC",
+  "updated_at": "2026-12-30 04:50 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -165,8 +165,8 @@
     {
       "sport": "NBA",
       "date": "2026-12-30T01:00Z",
-      "status": "6:52 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -181,10 +181,10 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 112.1,
-        "proj_away": 115.5,
-        "proj_margin": -3.4,
-        "proj_total": 227.6,
+        "proj_home": 112.3,
+        "proj_away": 115.2,
+        "proj_margin": -2.9,
+        "proj_total": 227.5,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -192,8 +192,8 @@
       },
       "home": {
         "name": "Dallas Mavericks",
-        "record": "19-11",
-        "win_prob": 38.5,
+        "record": "20-11",
+        "win_prob": 40.7,
         "injury_penalty": 20.0,
         "injuries": [
           "Tobi Lawal (F) \u2014 Out",
@@ -205,19 +205,19 @@
       },
       "away": {
         "name": "Miami Heat",
-        "record": "20-12",
-        "win_prob": 61.5,
+        "record": "20-13",
+        "win_prob": 59.3,
         "injury_penalty": 0.0,
         "injuries": []
       },
       "pick": "Miami Heat",
-      "confidence": 61.5
+      "confidence": 59.3
     },
     {
       "sport": "NBA",
       "date": "2026-12-30T01:00Z",
-      "status": "4:05 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -232,10 +232,10 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 111.8,
-        "proj_away": 114.6,
-        "proj_margin": -2.9,
-        "proj_total": 226.4,
+        "proj_home": 111.5,
+        "proj_away": 114.7,
+        "proj_margin": -3.2,
+        "proj_total": 226.2,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -243,8 +243,8 @@
       },
       "home": {
         "name": "Memphis Grizzlies",
-        "record": "22-12",
-        "win_prob": 33.6,
+        "record": "22-13",
+        "win_prob": 32.1,
         "injury_penalty": 22.0,
         "injuries": [
           "Kris Murray (F) \u2014 Out",
@@ -258,8 +258,8 @@
       },
       "away": {
         "name": "San Antonio Spurs",
-        "record": "28-6",
-        "win_prob": 66.4,
+        "record": "29-6",
+        "win_prob": 67.9,
         "injury_penalty": 13.5,
         "injuries": [
           "Maliq Brown (F) \u2014 Day-To-Day",
@@ -269,12 +269,69 @@
         ]
       },
       "pick": "San Antonio Spurs",
-      "confidence": 66.4
+      "confidence": 67.9
     },
     {
       "sport": "NBA",
       "date": "2026-12-30T01:00Z",
-      "status": "54.9 - 3rd",
+      "status": "Final",
+      "state": "post",
+      "odds": {
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
+      },
+      "edge": {
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
+        "is_value": false
+      },
+      "projections": {
+        "proj_home": 110.6,
+        "proj_away": 104.6,
+        "proj_margin": 6.1,
+        "proj_total": 215.2,
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
+      },
+      "home": {
+        "name": "Oklahoma City Thunder",
+        "record": "19-14",
+        "win_prob": 74.3,
+        "injury_penalty": 22.0,
+        "injuries": [
+          "Jaylin Williams (F) \u2014 Out",
+          "Ajay Mitchell (G) \u2014 Out",
+          "Jalen Williams (G) \u2014 Out",
+          "Thomas Sorber (C) \u2014 Out",
+          "Cason Wallace (G) \u2014 Out",
+          "Chet Holmgren (C) \u2014 Out"
+        ]
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "record": "5-29",
+        "win_prob": 25.7,
+        "injury_penalty": 11.0,
+        "injuries": [
+          "Ryan Rollins (G) \u2014 Day-To-Day",
+          "Kyle Kuzma (F) \u2014 Day-To-Day",
+          "Jaime Jaquez Jr. (F) \u2014 Out",
+          "Myles Turner (C) \u2014 Out"
+        ]
+      },
+      "pick": "Oklahoma City Thunder",
+      "confidence": 74.3
+    },
+    {
+      "sport": "NBA",
+      "date": "2026-12-30T03:00Z",
+      "status": "1:46 - 3rd",
       "state": "in",
       "odds": {
         "provider": null,
@@ -290,78 +347,14 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 110.4,
-        "proj_away": 103.1,
-        "proj_margin": 7.3,
-        "proj_total": 213.5,
-        "spread_pick": "No Line",
-        "spread_edge": null,
-        "total_pick": "No Line",
-        "total_edge": null
-      },
-      "home": {
-        "name": "Oklahoma City Thunder",
-        "record": "18-14",
-        "win_prob": 76.1,
-        "injury_penalty": 22.0,
-        "injuries": [
-          "Jaylin Williams (F) \u2014 Out",
-          "Ajay Mitchell (G) \u2014 Out",
-          "Jalen Williams (G) \u2014 Out",
-          "Thomas Sorber (C) \u2014 Out",
-          "Cason Wallace (G) \u2014 Out",
-          "Chet Holmgren (C) \u2014 Out"
-        ]
-      },
-      "away": {
-        "name": "Milwaukee Bucks",
-        "record": "5-28",
-        "win_prob": 23.9,
-        "injury_penalty": 16.0,
-        "injuries": [
-          "Ryan Rollins (G) \u2014 Out",
-          "Jaime Jaquez Jr. (F) \u2014 Out",
-          "Kyle Kuzma (F) \u2014 Out",
-          "Myles Turner (C) \u2014 Out"
-        ]
-      },
-      "pick": "Oklahoma City Thunder",
-      "confidence": 76.1
-    },
-    {
-      "sport": "NBA",
-      "date": "2026-12-30T03:00Z",
-      "status": "12/29 - 10:00 PM EST",
-      "state": "pre",
-      "odds": {
-        "provider": "DraftKings",
-        "spread": "POR -9.5",
-        "total": "O/U 223.5",
-        "home_ml": "-372",
-        "away_ml": "+296",
-        "home_spread": -9.5,
-        "spread_odds": "-111",
-        "total_odds": "-107",
-        "home_spread_odds": "-111",
-        "away_spread_odds": "-109",
-        "over_odds": "-107",
-        "under_odds": "-113"
-      },
-      "edge": {
-        "team": "Brooklyn Nets",
-        "edge_pct": 13.6,
-        "implied_pct": 25.3,
-        "is_value": true
-      },
-      "projections": {
         "proj_home": 114.1,
         "proj_away": 110.3,
         "proj_margin": 3.8,
         "proj_total": 224.4,
-        "spread_pick": "Brooklyn Nets +9.5",
-        "spread_edge": -5.7,
-        "total_pick": "Lean OVER 223.5",
-        "total_edge": 0.9
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Portland Trail Blazers",
@@ -388,26 +381,19 @@
     {
       "sport": "NBA",
       "date": "2026-12-30T03:00Z",
-      "status": "12/29 - 10:00 PM EST",
-      "state": "pre",
+      "status": "2:48 - 3rd",
+      "state": "in",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "PHI -10.5",
-        "total": "O/U 228.5",
-        "home_ml": "+367",
-        "away_ml": "-477",
-        "home_spread": 10.5,
-        "spread_odds": "-105",
-        "total_odds": "-112",
-        "home_spread_odds": "-105",
-        "away_spread_odds": "-115",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Philadelphia 76ers",
-        "edge_pct": 0.3,
-        "implied_pct": 82.7,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
@@ -415,10 +401,10 @@
         "proj_away": 113.6,
         "proj_margin": -7.1,
         "proj_total": 220.1,
-        "spread_pick": "Sacramento Kings +10.5",
-        "spread_edge": 3.4,
-        "total_pick": "UNDER 228.5",
-        "total_edge": -8.4
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Sacramento Kings",
@@ -447,26 +433,19 @@
     {
       "sport": "NBA",
       "date": "2026-12-30T03:30Z",
-      "status": "12/29 - 10:30 PM EST",
-      "state": "pre",
+      "status": "Halftime",
+      "state": "in",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "LAL -1.5",
-        "total": "O/U 226.5",
-        "home_ml": "-108",
-        "away_ml": "-109",
-        "home_spread": -1.5,
-        "spread_odds": "+100",
-        "total_odds": "-109",
-        "home_spread_odds": "+100",
-        "away_spread_odds": "-121",
-        "over_odds": "-109",
-        "under_odds": "-111"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Los Angeles Lakers",
-        "edge_pct": 3.7,
-        "implied_pct": 51.9,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
@@ -474,10 +453,10 @@
         "proj_away": 115.7,
         "proj_margin": 3.1,
         "proj_total": 234.5,
-        "spread_pick": "Los Angeles Lakers -1.5",
-        "spread_edge": 1.6,
-        "total_pick": "OVER 226.5",
-        "total_edge": 8.0
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Los Angeles Lakers",
@@ -610,8 +589,8 @@
     {
       "sport": "NHL",
       "date": "2026-12-30T00:00Z",
-      "status": "End of 3rd",
-      "state": "in",
+      "status": "Final/SO",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -627,8 +606,8 @@
       },
       "projections": {
         "proj_home": 2.8,
-        "proj_away": 3.1,
-        "proj_margin": -0.3,
+        "proj_away": 3.2,
+        "proj_margin": -0.4,
         "proj_total": 5.9,
         "spread_pick": "No Line",
         "spread_edge": null,
@@ -637,8 +616,8 @@
       },
       "home": {
         "name": "Tampa Bay Lightning",
-        "record": "20-14-5",
-        "win_prob": 33.2,
+        "record": "20-14-6",
+        "win_prob": 32.5,
         "injury_penalty": 22.0,
         "injuries": [
           "Brandon Hagel (LW) \u2014 Out",
@@ -653,21 +632,21 @@
       },
       "away": {
         "name": "Nashville Predators",
-        "record": "20-10-9",
-        "win_prob": 66.8,
+        "record": "21-10-9",
+        "win_prob": 67.5,
         "injury_penalty": 4.0,
         "injuries": [
           "Mavrik Bourque (C) \u2014 Injured Reserve"
         ]
       },
       "pick": "Nashville Predators",
-      "confidence": 66.8
+      "confidence": 67.5
     },
     {
       "sport": "NHL",
       "date": "2026-12-30T00:00Z",
-      "status": "2:14 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -693,8 +672,8 @@
       },
       "home": {
         "name": "New York Rangers",
-        "record": "20-16-3",
-        "win_prob": 53.0,
+        "record": "21-16-3",
+        "win_prob": 54.8,
         "injury_penalty": 22.0,
         "injuries": [
           "Eeli Tolvanen (RW) \u2014 Injured Reserve",
@@ -707,8 +686,8 @@
       },
       "away": {
         "name": "Detroit Red Wings",
-        "record": "15-19-5",
-        "win_prob": 47.0,
+        "record": "15-20-5",
+        "win_prob": 45.2,
         "injury_penalty": 12.0,
         "injuries": [
           "Viktor Arvidsson (LW) \u2014 Injured Reserve",
@@ -717,7 +696,7 @@
         ]
       },
       "pick": "New York Rangers",
-      "confidence": 53.0
+      "confidence": 54.8
     },
     {
       "sport": "NHL",
@@ -774,8 +753,8 @@
     {
       "sport": "NHL",
       "date": "2026-12-30T01:00Z",
-      "status": "End of 2nd",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -801,8 +780,8 @@
       },
       "home": {
         "name": "Chicago Blackhawks",
-        "record": "14-21-2",
-        "win_prob": 26.2,
+        "record": "14-22-2",
+        "win_prob": 25.0,
         "injury_penalty": 12.0,
         "injuries": [
           "Patrick Kane (RW) \u2014 Out",
@@ -812,21 +791,21 @@
       },
       "away": {
         "name": "Vegas Golden Knights",
-        "record": "20-9-11",
-        "win_prob": 73.8,
+        "record": "21-9-11",
+        "win_prob": 75.0,
         "injury_penalty": 4.0,
         "injuries": [
           "Brett Howden (C) \u2014 Injured Reserve"
         ]
       },
       "pick": "Vegas Golden Knights",
-      "confidence": 73.8
+      "confidence": 75.0
     },
     {
       "sport": "NHL",
       "date": "2026-12-30T01:00Z",
-      "status": "4:00 - 2nd",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -852,8 +831,8 @@
       },
       "home": {
         "name": "Calgary Flames",
-        "record": "15-20-4",
-        "win_prob": 51.1,
+        "record": "16-20-4",
+        "win_prob": 53.3,
         "injury_penalty": 4.0,
         "injuries": [
           "Kevin Bahl (D) \u2014 Injured Reserve"
@@ -861,8 +840,8 @@
       },
       "away": {
         "name": "San Jose Sharks",
-        "record": "21-18-3",
-        "win_prob": 48.9,
+        "record": "21-19-3",
+        "win_prob": 46.7,
         "injury_penalty": 14.0,
         "injuries": [
           "Michael Misa (C) \u2014 Out",
@@ -871,13 +850,13 @@
         ]
       },
       "pick": "Calgary Flames",
-      "confidence": 51.1
+      "confidence": 53.3
     },
     {
       "sport": "NHL",
       "date": "2026-12-30T02:00Z",
-      "status": "1:06 - 1st",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -892,7 +871,7 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.2,
+        "proj_home": 3.3,
         "proj_away": 2.9,
         "proj_margin": 0.3,
         "proj_total": 6.2,
@@ -903,8 +882,8 @@
       },
       "home": {
         "name": "Colorado Avalanche",
-        "record": "22-10-5",
-        "win_prob": 58.1,
+        "record": "23-10-5",
+        "win_prob": 59.9,
         "injury_penalty": 10.0,
         "injuries": [
           "Mackenzie Blackwood (G) \u2014 Injured Reserve",
@@ -913,8 +892,8 @@
       },
       "away": {
         "name": "St. Louis Blues",
-        "record": "21-15-4",
-        "win_prob": 41.9,
+        "record": "21-16-4",
+        "win_prob": 40.1,
         "injury_penalty": 8.0,
         "injuries": [
           "Dillon Dube (C) \u2014 Injured Reserve",
@@ -922,13 +901,13 @@
         ]
       },
       "pick": "Colorado Avalanche",
-      "confidence": 58.1
+      "confidence": 59.9
     },
     {
       "sport": "NHL",
       "date": "2026-12-30T02:00Z",
-      "status": "2:29 - 1st",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -945,7 +924,7 @@
       "projections": {
         "proj_home": 3.2,
         "proj_away": 3.0,
-        "proj_margin": 0.1,
+        "proj_margin": 0.2,
         "proj_total": 6.2,
         "spread_pick": "No Line",
         "spread_edge": null,
@@ -954,8 +933,8 @@
       },
       "home": {
         "name": "Utah Mammoth",
-        "record": "20-15-5",
-        "win_prob": 44.1,
+        "record": "21-15-5",
+        "win_prob": 46.2,
         "injury_penalty": 8.0,
         "injuries": [
           "Michael Carcone (LW) \u2014 Injured Reserve",
@@ -964,8 +943,8 @@
       },
       "away": {
         "name": "New Jersey Devils",
-        "record": "27-13-0",
-        "win_prob": 55.9,
+        "record": "27-14-0",
+        "win_prob": 53.8,
         "injury_penalty": 8.0,
         "injuries": [
           "Luke Hughes (D) \u2014 Out",
@@ -973,31 +952,24 @@
         ]
       },
       "pick": "New Jersey Devils",
-      "confidence": 55.9
+      "confidence": 53.8
     },
     {
       "sport": "NHL",
       "date": "2026-12-30T02:40Z",
-      "status": "12/29 - 9:40 PM EST",
-      "state": "pre",
+      "status": "11:28 - 3rd",
+      "state": "in",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "PHI -135",
-        "total": "O/U 6.5",
-        "home_ml": "+114",
-        "away_ml": "-135",
-        "home_spread": 1.5,
-        "spread_odds": "-225",
-        "total_odds": "-105",
-        "home_spread_odds": "-225",
-        "away_spread_odds": "+185",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Seattle Kraken",
-        "edge_pct": 9.8,
-        "implied_pct": 46.7,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
@@ -1005,10 +977,10 @@
         "proj_away": 2.8,
         "proj_margin": 0.3,
         "proj_total": 5.9,
-        "spread_pick": "Seattle Kraken +1.5",
-        "spread_edge": 1.8,
-        "total_pick": "UNDER 6.5",
-        "total_edge": -0.6
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Seattle Kraken",
@@ -1036,37 +1008,30 @@
     {
       "sport": "NHL",
       "date": "2026-12-30T03:00Z",
-      "status": "12/29 - 10:00 PM EST",
-      "state": "pre",
+      "status": "End of 2nd",
+      "state": "in",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "ANA -108",
-        "total": "O/U 6.5",
-        "home_ml": "-108",
-        "away_ml": "-112",
-        "home_spread": -1.5,
-        "spread_odds": "+225",
-        "total_odds": "-118",
-        "home_spread_odds": "+225",
-        "away_spread_odds": "-278",
-        "over_odds": "-118",
-        "under_odds": "-102"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Anaheim Ducks",
-        "edge_pct": 13.7,
-        "implied_pct": 51.9,
-        "is_value": true
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
+        "is_value": false
       },
       "projections": {
         "proj_home": 2.9,
         "proj_away": 2.3,
         "proj_margin": 0.5,
         "proj_total": 5.2,
-        "spread_pick": "Toronto Maple Leafs +1.5",
-        "spread_edge": -1.0,
-        "total_pick": "UNDER 6.5",
-        "total_edge": -1.3
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Anaheim Ducks",
@@ -1189,13 +1154,13 @@
   ],
   "best_plays_locked_at": "2026-12-29 14:34 UTC",
   "pnl": {
-    "wins": 60,
+    "wins": 63,
     "losses": 37,
     "pushes": 0,
-    "pending": 4,
-    "win_pct": 61.9,
-    "units": 11.7,
-    "roi_pct": 12.1,
+    "pending": 1,
+    "win_pct": 63.0,
+    "units": 14.15,
+    "roi_pct": 14.2,
     "recent": [
       {
         "id": "2026-12-29|NHL|SPREAD|New Jersey Devils @ Utah Mammoth",
@@ -1205,8 +1170,8 @@
         "matchup": "New Jersey Devils @ Utah Mammoth",
         "pick": "Utah Mammoth +1.5 (-290)",
         "odds": "-290",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "WIN",
+        "profit_units": 0.34
       },
       {
         "id": "2026-12-29|NBA|TOTAL|Milwaukee Bucks @ Oklahoma City Thunder",
@@ -1216,8 +1181,8 @@
         "matchup": "Milwaukee Bucks @ Oklahoma City Thunder",
         "pick": "UNDER 225.5 (-110)",
         "odds": "-110",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "WIN",
+        "profit_units": 0.91
       },
       {
         "id": "2026-12-29|NBA|ML|Brooklyn Nets @ Portland Trail Blazers",
@@ -1271,8 +1236,8 @@
         "matchup": "Nashville Predators @ Tampa Bay Lightning",
         "pick": "Nashville Predators (+120)",
         "odds": "+120",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "WIN",
+        "profit_units": 1.2
       },
       {
         "id": "2026-12-29|NBA|TOTAL|Orlando Magic @ Charlotte Hornets",
