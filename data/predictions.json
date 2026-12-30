@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:46 UTC",
+  "updated_at": "2026-12-30 16:40 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -8,15 +8,15 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "DET -9.5",
+        "spread": "DET -8.5",
         "total": "O/U 219.5",
         "home_ml": "-371",
         "away_ml": "+295",
-        "home_spread": -9.5,
-        "spread_odds": "-103",
+        "home_spread": -8.5,
+        "spread_odds": "-118",
         "total_odds": "-115",
-        "home_spread_odds": "-103",
-        "away_spread_odds": "-117",
+        "home_spread_odds": "-118",
+        "away_spread_odds": "-103",
         "over_odds": "-115",
         "under_odds": "-105"
       },
@@ -31,8 +31,8 @@
         "proj_away": 108.8,
         "proj_margin": 2.1,
         "proj_total": 219.7,
-        "spread_pick": "New Orleans Pelicans +9.5",
-        "spread_edge": -7.4,
+        "spread_pick": "New Orleans Pelicans +8.5",
+        "spread_edge": -6.4,
         "total_pick": "Lean OVER 219.5",
         "total_edge": 0.2
       },
@@ -42,6 +42,7 @@
         "win_prob": 63.8,
         "injury_penalty": 22.0,
         "injuries": [
+          "Ugonna Onyenso (C) \u2014 Day-To-Day",
           "Tolu Smith (F) \u2014 Day-To-Day",
           "Jalen Duren (C) \u2014 Out",
           "John Collins (F) \u2014 Out",
@@ -69,16 +70,16 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "TOR -7.5",
-        "total": "O/U 219.5",
+        "total": "O/U 218.5",
         "home_ml": "-293",
         "away_ml": "+238",
         "home_spread": -7.5,
         "spread_odds": "-112",
-        "total_odds": "-112",
+        "total_odds": "-107",
         "home_spread_odds": "-112",
         "away_spread_odds": "-108",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "over_odds": "-107",
+        "under_odds": "-113"
       },
       "edge": {
         "team": "Washington Wizards",
@@ -93,8 +94,8 @@
         "proj_total": 212.6,
         "spread_pick": "Washington Wizards +7.5",
         "spread_edge": -4.3,
-        "total_pick": "UNDER 219.5",
-        "total_edge": -6.9
+        "total_pick": "UNDER 218.5",
+        "total_edge": -5.9
       },
       "home": {
         "name": "Toronto Raptors",
@@ -115,6 +116,7 @@
         "win_prob": 44.2,
         "injury_penalty": 22.0,
         "injuries": [
+          "Felix Okpara (F) \u2014 Day-To-Day",
           "Kyshawn George (F) \u2014 Day-To-Day",
           "Will Riley (G) \u2014 Day-To-Day",
           "Kristaps Porzingis (C) \u2014 Out",
@@ -137,20 +139,20 @@
         "provider": "DraftKings",
         "spread": "BOS -12.5",
         "total": "O/U 225.5",
-        "home_ml": "+423",
-        "away_ml": "-565",
+        "home_ml": "+422",
+        "away_ml": "-564",
         "home_spread": 12.5,
-        "spread_odds": "-114",
-        "total_odds": "-107",
-        "home_spread_odds": "-114",
-        "away_spread_odds": "-106",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "spread_odds": "-116",
+        "total_odds": "-110",
+        "home_spread_odds": "-116",
+        "away_spread_odds": "-104",
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Chicago Bulls",
         "edge_pct": 7.7,
-        "implied_pct": 19.1,
+        "implied_pct": 19.2,
         "is_value": false
       },
       "projections": {
@@ -192,21 +194,21 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "PHX -3.5",
-        "total": "O/U 219.5",
-        "home_ml": "-144",
-        "away_ml": "+121",
+        "total": "O/U 220.5",
+        "home_ml": "-149",
+        "away_ml": "+125",
         "home_spread": -3.5,
         "spread_odds": "-107",
-        "total_odds": "-109",
+        "total_odds": "-110",
         "home_spread_odds": "-107",
         "away_spread_odds": "-113",
-        "over_odds": "-109",
-        "under_odds": "-111"
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Philadelphia 76ers",
-        "edge_pct": 19.1,
-        "implied_pct": 45.2,
+        "edge_pct": 19.9,
+        "implied_pct": 44.4,
         "is_value": true
       },
       "projections": {
@@ -216,8 +218,8 @@
         "proj_total": 226.9,
         "spread_pick": "Philadelphia 76ers +3.5",
         "spread_edge": -5.6,
-        "total_pick": "OVER 219.5",
-        "total_edge": 7.4
+        "total_pick": "OVER 220.5",
+        "total_edge": 6.4
       },
       "home": {
         "name": "Phoenix Suns",
@@ -251,16 +253,16 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "NY -4.5",
-        "total": "O/U 226.5",
+        "total": "O/U 225.5",
         "home_ml": "+169",
         "away_ml": "-203",
         "home_spread": 4.5,
         "spread_odds": "-103",
-        "total_odds": "-110",
+        "total_odds": "-112",
         "home_spread_odds": "-103",
         "away_spread_odds": "-118",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Utah Jazz",
@@ -275,8 +277,8 @@
         "proj_total": 219.0,
         "spread_pick": "Utah Jazz +4.5",
         "spread_edge": 3.1,
-        "total_pick": "UNDER 226.5",
-        "total_edge": -7.5
+        "total_pick": "UNDER 225.5",
+        "total_edge": -6.5
       },
       "home": {
         "name": "Utah Jazz",
@@ -311,11 +313,11 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "HOU -7.5",
+        "spread": "HOU -8.5",
         "total": "O/U 221.5",
-        "home_ml": "+234",
-        "away_ml": "-287",
-        "home_spread": 7.5,
+        "home_ml": "+251",
+        "away_ml": "-310",
+        "home_spread": 8.5,
         "spread_odds": "-112",
         "total_odds": "-110",
         "home_spread_odds": "-112",
@@ -325,8 +327,8 @@
       },
       "edge": {
         "team": "Houston Rockets",
-        "edge_pct": 1.2,
-        "implied_pct": 74.2,
+        "edge_pct": -0.2,
+        "implied_pct": 75.6,
         "is_value": false
       },
       "projections": {
@@ -334,8 +336,8 @@
         "proj_away": 116.0,
         "proj_margin": -6.9,
         "proj_total": 225.2,
-        "spread_pick": "Golden State Warriors +7.5",
-        "spread_edge": 0.6,
+        "spread_pick": "Golden State Warriors +8.5",
+        "spread_edge": 1.6,
         "total_pick": "OVER 221.5",
         "total_edge": 3.7
       },
@@ -506,24 +508,24 @@
       },
       "edge": {
         "team": "Edmonton Oilers",
-        "edge_pct": 4.6,
+        "edge_pct": 2.8,
         "implied_pct": 57.4,
         "is_value": false
       },
       "projections": {
         "proj_home": 2.9,
-        "proj_away": 2.9,
-        "proj_margin": 0.0,
-        "proj_total": 5.8,
+        "proj_away": 2.8,
+        "proj_margin": 0.1,
+        "proj_total": 5.7,
         "spread_pick": "Boston Bruins +1.5",
-        "spread_edge": 1.5,
+        "spread_edge": 1.6,
         "total_pick": "UNDER 6.5",
-        "total_edge": -0.7
+        "total_edge": -0.8
       },
       "home": {
         "name": "Boston Bruins",
         "record": "21-17-1",
-        "win_prob": 37.9,
+        "win_prob": 39.7,
         "injury_penalty": 16.0,
         "injuries": [
           "Will Borgen (D) \u2014 Injured Reserve",
@@ -535,10 +537,10 @@
       "away": {
         "name": "Edmonton Oilers",
         "record": "28-9-4",
-        "win_prob": 62.1,
-        "injury_penalty": 17.5,
+        "win_prob": 60.3,
+        "injury_penalty": 20.0,
         "injuries": [
-          "Shakir Mukhamadullin (D) \u2014 Day-To-Day",
+          "Shakir Mukhamadullin (D) \u2014 Injured Reserve",
           "Trent Frederic (C) \u2014 Injured Reserve",
           "Frederik Andersen (G) \u2014 Injured Reserve",
           "Zach Hyman (LW) \u2014 Injured Reserve",
@@ -546,7 +548,7 @@
         ]
       },
       "pick": "Edmonton Oilers",
-      "confidence": 62.1
+      "confidence": 60.3
     },
     {
       "sport": "NHL",
@@ -620,22 +622,22 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "LA -175",
+        "spread": "LA -166",
         "total": "O/U 6.5",
-        "home_ml": "-175",
-        "away_ml": "+145",
+        "home_ml": "-166",
+        "away_ml": "+140",
         "home_spread": -1.5,
-        "spread_odds": "+136",
-        "total_odds": "+110",
-        "home_spread_odds": "+136",
-        "away_spread_odds": "-162",
-        "over_odds": "+110",
-        "under_odds": "-130"
+        "spread_odds": "+142",
+        "total_odds": "+105",
+        "home_spread_odds": "+142",
+        "away_spread_odds": "-170",
+        "over_odds": "+105",
+        "under_odds": "-125"
       },
       "edge": {
         "team": "Los Angeles Kings",
-        "edge_pct": 3.8,
-        "implied_pct": 63.6,
+        "edge_pct": 5.0,
+        "implied_pct": 62.4,
         "is_value": false
       },
       "projections": {
