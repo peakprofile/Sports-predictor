@@ -1030,8 +1030,8 @@
     "matchup": "Orlando Magic @ Charlotte Hornets",
     "pick": "OVER 203.5 (-112)",
     "odds": "-112",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-29|NHL|ML|Nashville Predators @ Tampa Bay Lightning",
@@ -1052,8 +1052,8 @@
     "matchup": "Chicago Bulls @ Atlanta Hawks",
     "pick": "UNDER 233.5 (-115)",
     "odds": "-115",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.87
   },
   {
     "id": "2026-12-29|NBA|TOTAL|LA Clippers @ Indiana Pacers",
@@ -1063,8 +1063,8 @@
     "matchup": "LA Clippers @ Indiana Pacers",
     "pick": "UNDER 224.5 (-110)",
     "odds": "-110",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-29|NHL|ML|Carolina Hurricanes @ Pittsburgh Penguins",
@@ -1074,8 +1074,8 @@
     "matchup": "Carolina Hurricanes @ Pittsburgh Penguins",
     "pick": "Carolina Hurricanes (-218)",
     "odds": "-218",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.46
   },
   {
     "id": "2026-12-29|NBA|ML|Brooklyn Nets @ Portland Trail Blazers",
