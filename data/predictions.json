@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 06:55 UTC",
+  "updated_at": "2026-12-30 08:49 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,18 +7,18 @@
       "status": "12/30 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "DET -9.5",
+        "provider": "DraftKings",
+        "spread": "DET -8.5",
         "total": "O/U 220.5",
         "home_ml": "-371",
         "away_ml": "+295",
-        "home_spread": -9.5,
-        "spread_odds": "-105",
+        "home_spread": -8.5,
+        "spread_odds": "-117",
         "total_odds": "-106",
-        "home_spread_odds": "-105",
-        "away_spread_odds": "-115",
+        "home_spread_odds": "-117",
+        "away_spread_odds": "-103",
         "over_odds": "-106",
-        "under_odds": "-115"
+        "under_odds": "-114"
       },
       "edge": {
         "team": "New Orleans Pelicans",
@@ -31,8 +31,8 @@
         "proj_away": 108.8,
         "proj_margin": 2.1,
         "proj_total": 219.7,
-        "spread_pick": "New Orleans Pelicans +9.5",
-        "spread_edge": -7.4,
+        "spread_pick": "New Orleans Pelicans +8.5",
+        "spread_edge": -6.4,
         "total_pick": "Lean UNDER 220.5",
         "total_edge": -0.8
       },
@@ -67,18 +67,18 @@
       "status": "12/30 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "TOR -8.5",
-        "total": "O/U 220.5",
+        "total": "O/U 221.5",
         "home_ml": "-293",
         "away_ml": "+238",
         "home_spread": -8.5,
         "spread_odds": "-108",
-        "total_odds": "-110",
+        "total_odds": "-107",
         "home_spread_odds": "-108",
         "away_spread_odds": "-112",
-        "over_odds": "-110",
-        "under_odds": "-109"
+        "over_odds": "-107",
+        "under_odds": "-113"
       },
       "edge": {
         "team": "Washington Wizards",
@@ -93,8 +93,8 @@
         "proj_total": 212.6,
         "spread_pick": "Washington Wizards +8.5",
         "spread_edge": -5.3,
-        "total_pick": "UNDER 220.5",
-        "total_edge": -7.9
+        "total_pick": "UNDER 221.5",
+        "total_edge": -8.9
       },
       "home": {
         "name": "Toronto Raptors",
@@ -134,18 +134,18 @@
       "status": "12/30 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "BOS -11.5",
         "total": "O/U 226.5",
         "home_ml": "+433",
         "away_ml": "-581",
         "home_spread": 11.5,
         "spread_odds": "-105",
-        "total_odds": "-106",
+        "total_odds": "-105",
         "home_spread_odds": "-105",
         "away_spread_odds": "-115",
-        "over_odds": "-106",
-        "under_odds": "-114"
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Chicago Bulls",
@@ -190,23 +190,23 @@
       "status": "12/30 - 9:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "PHX -4.5",
-        "total": "O/U 219.5",
-        "home_ml": "-167",
-        "away_ml": "+141",
+        "total": "O/U 218.5",
+        "home_ml": "-150",
+        "away_ml": "+127",
         "home_spread": -4.5,
         "spread_odds": "-104",
-        "total_odds": "-108",
+        "total_odds": "-115",
         "home_spread_odds": "-104",
         "away_spread_odds": "-116",
-        "over_odds": "-108",
-        "under_odds": "-112"
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Philadelphia 76ers",
-        "edge_pct": 22.8,
-        "implied_pct": 41.5,
+        "edge_pct": 20.3,
+        "implied_pct": 44.1,
         "is_value": true
       },
       "projections": {
@@ -216,8 +216,8 @@
         "proj_total": 226.9,
         "spread_pick": "Philadelphia 76ers +4.5",
         "spread_edge": -6.6,
-        "total_pick": "OVER 219.5",
-        "total_edge": 7.4
+        "total_pick": "OVER 218.5",
+        "total_edge": 8.4
       },
       "home": {
         "name": "Phoenix Suns",
@@ -249,7 +249,7 @@
       "status": "12/30 - 9:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "NY -5.5",
         "total": "O/U 226.5",
         "home_ml": "+181",
@@ -310,23 +310,23 @@
       "status": "12/30 - 10:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "HOU -6.5",
-        "total": "O/U 219.5",
-        "home_ml": "+234",
-        "away_ml": "-288",
+        "total": "O/U 220.5",
+        "home_ml": "+244",
+        "away_ml": "-301",
         "home_spread": 6.5,
         "spread_odds": "-104",
-        "total_odds": "-105",
+        "total_odds": "-106",
         "home_spread_odds": "-104",
         "away_spread_odds": "-116",
-        "over_odds": "-105",
+        "over_odds": "-106",
         "under_odds": "-115"
       },
       "edge": {
         "team": "Houston Rockets",
-        "edge_pct": 1.1,
-        "implied_pct": 74.2,
+        "edge_pct": 0.3,
+        "implied_pct": 75.1,
         "is_value": false
       },
       "projections": {
@@ -336,8 +336,8 @@
         "proj_total": 225.2,
         "spread_pick": "Lean Houston Rockets",
         "spread_edge": -0.4,
-        "total_pick": "OVER 219.5",
-        "total_edge": 5.7
+        "total_pick": "OVER 220.5",
+        "total_edge": 4.7
       },
       "home": {
         "name": "Golden State Warriors",
@@ -370,7 +370,7 @@
       "status": "12/30 - 4:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "WSH -142",
         "total": "O/U 5.5",
         "home_ml": "+120",
@@ -384,37 +384,38 @@
         "under_odds": "+114"
       },
       "edge": {
-        "team": "New York Islanders",
-        "edge_pct": -0.7,
-        "implied_pct": 45.5,
+        "team": "Washington Capitals",
+        "edge_pct": -0.5,
+        "implied_pct": 58.7,
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.0,
+        "proj_home": 2.9,
         "proj_away": 3.0,
-        "proj_margin": -0.0,
-        "proj_total": 6.0,
+        "proj_margin": -0.1,
+        "proj_total": 5.8,
         "spread_pick": "New York Islanders +1.5",
-        "spread_edge": 1.5,
+        "spread_edge": 1.4,
         "total_pick": "OVER 5.5",
-        "total_edge": 0.5
+        "total_edge": 0.3
       },
       "home": {
         "name": "New York Islanders",
         "record": "19-13-7",
-        "win_prob": 44.8,
-        "injury_penalty": 16.0,
+        "win_prob": 41.9,
+        "injury_penalty": 20.0,
         "injuries": [
           "Bo Horvat (C) \u2014 Injured Reserve",
           "Mitchell Chaffee (RW) \u2014 Out",
           "Anthony Duclair (LW) \u2014 Injured Reserve",
-          "Kyle Palmieri (C) \u2014 Injured Reserve"
+          "Kyle Palmieri (C) \u2014 Injured Reserve",
+          "Alexander Romanov (D) \u2014 Injured Reserve"
         ]
       },
       "away": {
         "name": "Washington Capitals",
         "record": "21-15-0",
-        "win_prob": 55.2,
+        "win_prob": 58.1,
         "injury_penalty": 5.5,
         "injuries": [
           "Jordan Kyrou (RW) \u2014 Day-To-Day",
@@ -422,7 +423,7 @@
         ]
       },
       "pick": "Washington Capitals",
-      "confidence": 55.2
+      "confidence": 58.1
     },
     {
       "sport": "NHL",
@@ -430,7 +431,7 @@
       "status": "12/30 - 7:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "FLA -170",
         "total": "O/U 6.5",
         "home_ml": "-170",
@@ -450,32 +451,35 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.5,
-        "proj_away": 2.7,
+        "proj_home": 3.4,
+        "proj_away": 2.6,
         "proj_margin": 0.8,
-        "proj_total": 6.2,
+        "proj_total": 6.0,
         "spread_pick": "Buffalo Sabres +1.5",
         "spread_edge": -0.7,
         "total_pick": "UNDER 6.5",
-        "total_edge": -0.3
+        "total_edge": -0.5
       },
       "home": {
         "name": "Florida Panthers",
         "record": "23-11-5",
         "win_prob": 69.4,
-        "injury_penalty": 0.0,
-        "injuries": []
+        "injury_penalty": 4.0,
+        "injuries": [
+          "Jonah Gadjovich (LW) \u2014 Injured Reserve"
+        ]
       },
       "away": {
         "name": "Buffalo Sabres",
         "record": "20-14-5",
         "win_prob": 30.6,
-        "injury_penalty": 16.0,
+        "injury_penalty": 20.0,
         "injuries": [
           "Josh Norris (C) \u2014 Out",
           "Mattias Samuelsson (D) \u2014 Injured Reserve",
           "Jason Zucker (LW) \u2014 Injured Reserve",
-          "Noah Ostlund (C) \u2014 Injured Reserve"
+          "Noah Ostlund (C) \u2014 Injured Reserve",
+          "Matt Grzelcyk (D) \u2014 Injured Reserve"
         ]
       },
       "pick": "Florida Panthers",
@@ -487,7 +491,7 @@
       "status": "12/30 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "EDM -135",
         "total": "O/U 6.5",
         "home_ml": "+114",
@@ -550,16 +554,16 @@
       "status": "12/30 - 9:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "VAN -108",
+        "provider": "DraftKings",
+        "spread": "SEA -112",
         "total": "O/U 6.5",
         "home_ml": "-108",
         "away_ml": "-112",
-        "home_spread": -1.5,
-        "spread_odds": "+225",
+        "home_spread": 1.5,
+        "spread_odds": "-270",
         "total_odds": "-110",
-        "home_spread_odds": "+225",
-        "away_spread_odds": "-278",
+        "home_spread_odds": "-270",
+        "away_spread_odds": "+220",
         "over_odds": "-110",
         "under_odds": "-110"
       },
@@ -574,8 +578,8 @@
         "proj_away": 2.9,
         "proj_margin": -0.5,
         "proj_total": 5.2,
-        "spread_pick": "Seattle Kraken +1.5",
-        "spread_edge": -2.0,
+        "spread_pick": "Vancouver Canucks +1.5",
+        "spread_edge": 1.0,
         "total_pick": "UNDER 6.5",
         "total_edge": -1.3
       },
@@ -592,7 +596,8 @@
           "Zeev Buium (D) \u2014 Injured Reserve",
           "Filip Chytil (C) \u2014 Injured Reserve",
           "Guillaume Brisebois (D) \u2014 Injured Reserve",
-          "Mackenzie MacEachern (LW) \u2014 Injured Reserve"
+          "Mackenzie MacEachern (LW) \u2014 Injured Reserve",
+          "Thatcher Demko (G) \u2014 Injured Reserve"
         ]
       },
       "away": {
@@ -614,7 +619,7 @@
       "status": "12/30 - 10:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": "LA -175",
         "total": "O/U 6.5",
         "home_ml": "-175",
@@ -629,24 +634,24 @@
       },
       "edge": {
         "team": "Los Angeles Kings",
-        "edge_pct": -1.7,
+        "edge_pct": 3.8,
         "implied_pct": 63.6,
         "is_value": false
       },
       "projections": {
         "proj_home": 3.0,
-        "proj_away": 2.6,
-        "proj_margin": 0.4,
-        "proj_total": 5.6,
+        "proj_away": 2.3,
+        "proj_margin": 0.7,
+        "proj_total": 5.4,
         "spread_pick": "Toronto Maple Leafs +1.5",
-        "spread_edge": -1.1,
+        "spread_edge": -0.8,
         "total_pick": "UNDER 6.5",
-        "total_edge": -0.9
+        "total_edge": -1.1
       },
       "home": {
         "name": "Los Angeles Kings",
         "record": "17-17-3",
-        "win_prob": 62.0,
+        "win_prob": 67.4,
         "injury_penalty": 10.0,
         "injuries": [
           "Mikey Anderson (D) \u2014 Injured Reserve",
@@ -656,16 +661,18 @@
       "away": {
         "name": "Toronto Maple Leafs",
         "record": "13-21-7",
-        "win_prob": 38.0,
-        "injury_penalty": 12.0,
+        "win_prob": 32.6,
+        "injury_penalty": 20.0,
         "injuries": [
+          "Miles Wood (LW) \u2014 Injured Reserve",
           "Marshall Rifai (D) \u2014 Injured Reserve",
+          "Max Domi (C) \u2014 Injured Reserve",
           "Elvis Merzlikins (G) \u2014 Injured Reserve",
           "William Villeneuve (D) \u2014 Injured Reserve"
         ]
       },
       "pick": "Los Angeles Kings",
-      "confidence": 62.0
+      "confidence": 67.4
     }
   ],
   "best_plays": [
@@ -685,10 +692,10 @@
       "matchup": "Philadelphia 76ers @ Phoenix Suns",
       "status": "12/30 - 9:00 PM EST",
       "market": "ML",
-      "pick": "Philadelphia 76ers (+141)",
-      "edge_label": "+22.8% edge",
-      "reason": "Model 64.3% vs implied 41.5%",
-      "score": 27.36,
+      "pick": "Philadelphia 76ers (+127)",
+      "edge_label": "+20.3% edge",
+      "reason": "Model 64.4% vs implied 44.1%",
+      "score": 24.36,
       "is_top": true
     },
     {
@@ -704,17 +711,6 @@
     },
     {
       "sport": "NBA",
-      "matchup": "New Orleans Pelicans @ Detroit Pistons",
-      "status": "12/30 - 7:00 PM EST",
-      "market": "SPREAD",
-      "pick": "New Orleans Pelicans +9.5 (-115)",
-      "edge_label": "+7.4 pts vs line",
-      "reason": "Line: DET -9.5 \u00b7 Proj margin +2.1",
-      "score": 18.5,
-      "is_top": true
-    },
-    {
-      "sport": "NBA",
       "matchup": "Washington Wizards @ Toronto Raptors",
       "status": "12/30 - 7:30 PM EST",
       "market": "ML",
@@ -725,14 +721,14 @@
       "is_top": true
     },
     {
-      "sport": "NHL",
-      "matchup": "Washington Capitals @ New York Islanders",
-      "status": "12/30 - 4:00 PM EST",
+      "sport": "NBA",
+      "matchup": "New Orleans Pelicans @ Detroit Pistons",
+      "status": "12/30 - 7:00 PM EST",
       "market": "SPREAD",
-      "pick": "New York Islanders +1.5 (-218)",
-      "edge_label": "+1.5 goals vs line",
-      "reason": "Line: WSH -142 \u00b7 Proj margin -0",
-      "score": 15.0,
+      "pick": "New Orleans Pelicans +8.5 (-103)",
+      "edge_label": "+6.4 pts vs line",
+      "reason": "Line: DET -8.5 \u00b7 Proj margin +2.1",
+      "score": 16.0,
       "is_top": true
     },
     {
@@ -744,6 +740,17 @@
       "edge_label": "+1.5 goals vs line",
       "reason": "Line: EDM -135 \u00b7 Proj margin +0",
       "score": 15.0,
+      "is_top": true
+    },
+    {
+      "sport": "NHL",
+      "matchup": "Washington Capitals @ New York Islanders",
+      "status": "12/30 - 4:00 PM EST",
+      "market": "SPREAD",
+      "pick": "New York Islanders +1.5 (-218)",
+      "edge_label": "+1.4 goals vs line",
+      "reason": "Line: WSH -142 \u00b7 Proj margin -0.1",
+      "score": 14.0,
       "is_top": true
     },
     {
