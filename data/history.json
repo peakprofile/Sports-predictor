@@ -1085,8 +1085,8 @@
     "matchup": "Brooklyn Nets @ Portland Trail Blazers",
     "pick": "Brooklyn Nets (+280)",
     "odds": "+280",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-29|NBA|TOTAL|Milwaukee Bucks @ Oklahoma City Thunder",
