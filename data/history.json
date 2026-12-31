@@ -1118,8 +1118,8 @@
     "matchup": "Seattle Kraken @ Vancouver Canucks",
     "pick": "Seattle Kraken (-112)",
     "odds": "-112",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-30|NBA|ML|Philadelphia 76ers @ Phoenix Suns",
@@ -1195,7 +1195,7 @@
     "matchup": "New York Knicks @ Utah Jazz",
     "pick": "UNDER 226.5 (-112)",
     "odds": "-112",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.89
   }
 ]
