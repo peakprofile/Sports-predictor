@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 02:45 UTC",
+  "updated_at": "2026-12-31 04:50 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -21,9 +21,9 @@
       },
       "projections": {
         "proj_home": 113.0,
-        "proj_away": 106.8,
-        "proj_margin": 6.3,
-        "proj_total": 219.8,
+        "proj_away": 108.3,
+        "proj_margin": 4.8,
+        "proj_total": 221.3,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -32,7 +32,7 @@
       "home": {
         "name": "Detroit Pistons",
         "record": "20-13",
-        "win_prob": 73.4,
+        "win_prob": 70.3,
         "injury_penalty": 15.5,
         "injuries": [
           "Ugonna Onyenso (C) \u2014 Day-To-Day",
@@ -44,21 +44,21 @@
       "away": {
         "name": "New Orleans Pelicans",
         "record": "8-27",
-        "win_prob": 26.6,
-        "injury_penalty": 8.0,
+        "win_prob": 29.7,
+        "injury_penalty": 3.0,
         "injuries": [
-          "Michael Porter Jr. (F) \u2014 Out",
-          "Saddiq Bey (F) \u2014 Out"
+          "Michael Porter Jr. (F) \u2014 Day-To-Day",
+          "Saddiq Bey (F) \u2014 Day-To-Day"
         ]
       },
       "pick": "Detroit Pistons",
-      "confidence": 73.4
+      "confidence": 70.3
     },
     {
       "sport": "NBA",
       "date": "2026-12-31T00:30Z",
-      "status": "7:32 - 4th",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -73,10 +73,10 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 107.9,
-        "proj_away": 104.7,
-        "proj_margin": 3.2,
-        "proj_total": 212.6,
+        "proj_home": 108.3,
+        "proj_away": 104.5,
+        "proj_margin": 3.8,
+        "proj_total": 212.9,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -84,11 +84,11 @@
       },
       "home": {
         "name": "Toronto Raptors",
-        "record": "13-19",
-        "win_prob": 55.8,
-        "injury_penalty": 22.0,
+        "record": "14-19",
+        "win_prob": 58.3,
+        "injury_penalty": 21.5,
         "injuries": [
-          "Immanuel Quickley (G) \u2014 Out",
+          "Immanuel Quickley (G) \u2014 Day-To-Day",
           "Scottie Barnes (F) \u2014 Out",
           "Trayce Jackson-Davis (F) \u2014 Out",
           "Kawhi Leonard (F) \u2014 Out"
@@ -96,12 +96,12 @@
       },
       "away": {
         "name": "Washington Wizards",
-        "record": "12-21",
-        "win_prob": 44.2,
+        "record": "12-22",
+        "win_prob": 41.7,
         "injury_penalty": 22.0,
         "injuries": [
+          "Will Riley (G) \u2014 Day-To-Day",
           "Draymond Green (PF) \u2014 Out",
-          "Will Riley (G) \u2014 Out",
           "Kyshawn George (F) \u2014 Out",
           "Felix Okpara (F) \u2014 Day-To-Day",
           "Kristaps Porzingis (C) \u2014 Out",
@@ -112,13 +112,13 @@
         ]
       },
       "pick": "Toronto Raptors",
-      "confidence": 55.8
+      "confidence": 58.3
     },
     {
       "sport": "NBA",
       "date": "2026-12-31T01:00Z",
-      "status": "2:52 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -133,10 +133,10 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 113.3,
-        "proj_away": 116.3,
-        "proj_margin": -3.0,
-        "proj_total": 229.6,
+        "proj_home": 113.1,
+        "proj_away": 117.2,
+        "proj_margin": -4.1,
+        "proj_total": 230.3,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -144,8 +144,8 @@
       },
       "home": {
         "name": "Chicago Bulls",
-        "record": "13-19",
-        "win_prob": 28.4,
+        "record": "13-20",
+        "win_prob": 25.7,
         "injury_penalty": 4.0,
         "injuries": [
           "Jalen Smith (F) \u2014 Out"
@@ -153,21 +153,21 @@
       },
       "away": {
         "name": "Boston Celtics",
-        "record": "24-8",
-        "win_prob": 71.6,
-        "injury_penalty": 4.0,
+        "record": "25-8",
+        "win_prob": 74.3,
+        "injury_penalty": 1.5,
         "injuries": [
-          "Devin Carter (G) \u2014 Out"
+          "Devin Carter (G) \u2014 Day-To-Day"
         ]
       },
       "pick": "Boston Celtics",
-      "confidence": 71.6
+      "confidence": 74.3
     },
     {
       "sport": "NBA",
       "date": "2026-12-31T02:00Z",
-      "status": "10:31 - 2nd",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -182,10 +182,10 @@
         "is_value": false
       },
       "projections": {
-        "proj_home": 112.4,
-        "proj_away": 112.6,
-        "proj_margin": -0.2,
-        "proj_total": 225.0,
+        "proj_home": 112.6,
+        "proj_away": 113.1,
+        "proj_margin": -0.4,
+        "proj_total": 225.7,
         "spread_pick": "No Line",
         "spread_edge": null,
         "total_pick": "No Line",
@@ -193,8 +193,8 @@
       },
       "home": {
         "name": "Phoenix Suns",
-        "record": "16-16",
-        "win_prob": 40.3,
+        "record": "17-16",
+        "win_prob": 40.8,
         "injury_penalty": 12.0,
         "injuries": [
           "Koa Peat (F) \u2014 Out",
@@ -204,22 +204,23 @@
       },
       "away": {
         "name": "Philadelphia 76ers",
-        "record": "22-11",
-        "win_prob": 59.7,
-        "injury_penalty": 12.0,
+        "record": "22-12",
+        "win_prob": 59.2,
+        "injury_penalty": 9.2,
         "injuries": [
-          "Joel Embiid (C) \u2014 Out",
-          "LeBron James (F) \u2014 Out",
+          "LeBron James (F) \u2014 Day-To-Day",
+          "Joel Embiid (C) \u2014 Day-To-Day",
+          "VJ Edgecombe (G) \u2014 Day-To-Day",
           "Ariel Hukporti (C) \u2014 Out"
         ]
       },
       "pick": "Philadelphia 76ers",
-      "confidence": 59.7
+      "confidence": 59.2
     },
     {
       "sport": "NBA",
       "date": "2026-12-31T02:00Z",
-      "status": "11:43 - 2nd",
+      "status": "5.0 - 4th",
       "state": "in",
       "odds": {
         "provider": null,
@@ -273,26 +274,19 @@
     {
       "sport": "NBA",
       "date": "2026-12-31T03:00Z",
-      "status": "12/30 - 10:00 PM EST",
-      "state": "pre",
+      "status": "End of 3rd",
+      "state": "in",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "HOU -5.5",
-        "total": "O/U 221.5",
-        "home_ml": "+184",
-        "away_ml": "-222",
-        "home_spread": 5.5,
-        "spread_odds": "-112",
-        "total_odds": "-112",
-        "home_spread_odds": "-112",
-        "away_spread_odds": "-108",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Golden State Warriors",
-        "edge_pct": -1.3,
-        "implied_pct": 35.2,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
@@ -300,10 +294,10 @@
         "proj_away": 111.5,
         "proj_margin": -2.4,
         "proj_total": 220.7,
-        "spread_pick": "Golden State Warriors +5.5",
-        "spread_edge": 3.1,
-        "total_pick": "Lean UNDER 221.5",
-        "total_edge": -0.8
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Golden State Warriors",
@@ -391,8 +385,8 @@
     {
       "sport": "NHL",
       "date": "2026-12-31T00:00Z",
-      "status": "5:00 - OT",
-      "state": "in",
+      "status": "Final/SO",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -418,15 +412,15 @@
       },
       "home": {
         "name": "Florida Panthers",
-        "record": "23-11-5",
-        "win_prob": 69.4,
+        "record": "24-11-5",
+        "win_prob": 70.0,
         "injury_penalty": 0.0,
         "injuries": []
       },
       "away": {
         "name": "Buffalo Sabres",
-        "record": "20-14-5",
-        "win_prob": 30.6,
+        "record": "20-14-6",
+        "win_prob": 30.0,
         "injury_penalty": 16.0,
         "injuries": [
           "Josh Norris (C) \u2014 Injured Reserve",
@@ -436,13 +430,13 @@
         ]
       },
       "pick": "Florida Panthers",
-      "confidence": 69.4
+      "confidence": 70.0
     },
     {
       "sport": "NHL",
       "date": "2026-12-31T00:30Z",
-      "status": "20:00 - 3rd",
-      "state": "in",
+      "status": "Final",
+      "state": "post",
       "odds": {
         "provider": null,
         "spread": "N/A",
@@ -468,8 +462,8 @@
       },
       "home": {
         "name": "Boston Bruins",
-        "record": "21-17-1",
-        "win_prob": 39.7,
+        "record": "21-18-1",
+        "win_prob": 38.2,
         "injury_penalty": 16.0,
         "injuries": [
           "Will Borgen (D) \u2014 Injured Reserve",
@@ -480,8 +474,8 @@
       },
       "away": {
         "name": "Edmonton Oilers",
-        "record": "28-9-4",
-        "win_prob": 60.3,
+        "record": "29-9-4",
+        "win_prob": 61.8,
         "injury_penalty": 20.0,
         "injuries": [
           "Shakir Mukhamadullin (D) \u2014 Injured Reserve",
@@ -492,12 +486,12 @@
         ]
       },
       "pick": "Edmonton Oilers",
-      "confidence": 60.3
+      "confidence": 61.8
     },
     {
       "sport": "NHL",
       "date": "2026-12-31T02:30Z",
-      "status": "15:12 - 1st",
+      "status": "5:05 - 3rd",
       "state": "in",
       "odds": {
         "provider": null,
@@ -554,44 +548,38 @@
     {
       "sport": "NHL",
       "date": "2026-12-31T03:00Z",
-      "status": "12/30 - 10:00 PM EST",
-      "state": "pre",
+      "status": "End of 2nd",
+      "state": "in",
       "odds": {
-        "provider": "Draft Kings",
-        "spread": "LA -155",
-        "total": "O/U 6.5",
-        "home_ml": "-155",
-        "away_ml": "+130",
-        "home_spread": -1.5,
-        "spread_odds": "+150",
-        "total_odds": "+100",
-        "home_spread_odds": "+150",
-        "away_spread_odds": "-180",
-        "over_odds": "+100",
-        "under_odds": "-120"
+        "provider": null,
+        "spread": "N/A",
+        "total": "N/A",
+        "home_ml": "N/A",
+        "away_ml": "N/A"
       },
       "edge": {
-        "team": "Los Angeles Kings",
-        "edge_pct": 1.2,
-        "implied_pct": 60.8,
+        "team": null,
+        "edge_pct": null,
+        "implied_pct": null,
         "is_value": false
       },
       "projections": {
-        "proj_home": 3.0,
-        "proj_away": 2.6,
+        "proj_home": 2.9,
+        "proj_away": 2.5,
         "proj_margin": 0.4,
-        "proj_total": 5.6,
-        "spread_pick": "Toronto Maple Leafs +1.5",
-        "spread_edge": -1.1,
-        "total_pick": "UNDER 6.5",
-        "total_edge": -0.9
+        "proj_total": 5.4,
+        "spread_pick": "No Line",
+        "spread_edge": null,
+        "total_pick": "No Line",
+        "total_edge": null
       },
       "home": {
         "name": "Los Angeles Kings",
         "record": "17-17-3",
-        "win_prob": 62.0,
-        "injury_penalty": 10.0,
+        "win_prob": 60.2,
+        "injury_penalty": 14.0,
         "injuries": [
+          "Quinton Byfield (RW) \u2014 Out",
           "Mikey Anderson (D) \u2014 Injured Reserve",
           "Darcy Kuemper (G) \u2014 Injured Reserve"
         ]
@@ -599,16 +587,17 @@
       "away": {
         "name": "Toronto Maple Leafs",
         "record": "13-21-7",
-        "win_prob": 38.0,
-        "injury_penalty": 12.0,
+        "win_prob": 39.8,
+        "injury_penalty": 13.5,
         "injuries": [
+          "Nick Paul (LW) \u2014 Day-To-Day",
           "Marshall Rifai (D) \u2014 Injured Reserve",
           "Elvis Merzlikins (G) \u2014 Injured Reserve",
           "William Villeneuve (D) \u2014 Injured Reserve"
         ]
       },
       "pick": "Los Angeles Kings",
-      "confidence": 62.0
+      "confidence": 60.2
     }
   ],
   "best_plays": [
@@ -704,12 +693,12 @@
   "best_plays_locked_at": "2026-12-30 14:39 UTC",
   "pnl": {
     "wins": 63,
-    "losses": 40,
+    "losses": 44,
     "pushes": 0,
-    "pending": 6,
-    "win_pct": 61.2,
-    "units": 11.15,
-    "roi_pct": 10.8,
+    "pending": 2,
+    "win_pct": 58.9,
+    "units": 7.15,
+    "roi_pct": 6.7,
     "recent": [
       {
         "id": "2026-12-30|NBA|TOTAL|New York Knicks @ Utah Jazz",
@@ -741,8 +730,8 @@
         "matchup": "Edmonton Oilers @ Boston Bruins",
         "pick": "Boston Bruins +1.5 (-225)",
         "odds": "-225",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "LOSS",
+        "profit_units": -1.0
       },
       {
         "id": "2026-12-30|NBA|SPREAD|New Orleans Pelicans @ Detroit Pistons",
@@ -763,8 +752,8 @@
         "matchup": "Washington Wizards @ Toronto Raptors",
         "pick": "Washington Wizards (+250)",
         "odds": "+250",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "LOSS",
+        "profit_units": -1.0
       },
       {
         "id": "2026-12-30|NBA|SPREAD|Boston Celtics @ Chicago Bulls",
@@ -774,8 +763,8 @@
         "matchup": "Boston Celtics @ Chicago Bulls",
         "pick": "Chicago Bulls +11.5 (-105)",
         "odds": "-105",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "LOSS",
+        "profit_units": -1.0
       },
       {
         "id": "2026-12-30|NBA|ML|Philadelphia 76ers @ Phoenix Suns",
@@ -785,8 +774,8 @@
         "matchup": "Philadelphia 76ers @ Phoenix Suns",
         "pick": "Philadelphia 76ers (+124)",
         "odds": "+124",
-        "status": "PENDING",
-        "profit_units": 0.0
+        "status": "LOSS",
+        "profit_units": -1.0
       },
       {
         "id": "2026-12-30|NHL|ML|Seattle Kraken @ Vancouver Canucks",

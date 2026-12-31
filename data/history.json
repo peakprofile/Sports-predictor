@@ -1129,8 +1129,8 @@
     "matchup": "Philadelphia 76ers @ Phoenix Suns",
     "pick": "Philadelphia 76ers (+124)",
     "odds": "+124",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-30|NBA|SPREAD|Boston Celtics @ Chicago Bulls",
@@ -1140,8 +1140,8 @@
     "matchup": "Boston Celtics @ Chicago Bulls",
     "pick": "Chicago Bulls +11.5 (-105)",
     "odds": "-105",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-30|NBA|ML|Washington Wizards @ Toronto Raptors",
@@ -1151,8 +1151,8 @@
     "matchup": "Washington Wizards @ Toronto Raptors",
     "pick": "Washington Wizards (+250)",
     "odds": "+250",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-30|NBA|SPREAD|New Orleans Pelicans @ Detroit Pistons",
@@ -1173,8 +1173,8 @@
     "matchup": "Edmonton Oilers @ Boston Bruins",
     "pick": "Boston Bruins +1.5 (-225)",
     "odds": "-225",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-30|NHL|SPREAD|Washington Capitals @ New York Islanders",
