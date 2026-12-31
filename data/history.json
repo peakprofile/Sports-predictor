@@ -1217,8 +1217,8 @@
     "matchup": "Milwaukee Bucks @ Atlanta Hawks",
     "pick": "UNDER 228.5 (-106)",
     "odds": "-106",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-31|NBA|TOTAL|LA Clippers @ Cleveland Cavaliers",
@@ -1228,8 +1228,8 @@
     "matchup": "LA Clippers @ Cleveland Cavaliers",
     "pick": "UNDER 229.5 (-114)",
     "odds": "-114",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-31|NBA|ML|Miami Heat @ Oklahoma City Thunder",
@@ -1272,8 +1272,8 @@
     "matchup": "Washington Capitals @ Columbus Blue Jackets",
     "pick": "Columbus Blue Jackets +1.5 (-258)",
     "odds": "-258",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-31|NHL|SPREAD|Colorado Avalanche @ Utah Mammoth",
