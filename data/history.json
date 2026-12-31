@@ -1162,8 +1162,8 @@
     "matchup": "New Orleans Pelicans @ Detroit Pistons",
     "pick": "New Orleans Pelicans +9.5 (-118)",
     "odds": "-118",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-30|NHL|SPREAD|Edmonton Oilers @ Boston Bruins",
