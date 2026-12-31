@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 08:47 UTC",
+  "updated_at": "2026-12-31 10:44 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -69,16 +69,16 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "ATL -10.5",
-        "total": "O/U 229.5",
+        "total": "O/U 228.5",
         "home_ml": "-438",
         "away_ml": "+341",
         "home_spread": -10.5,
         "spread_odds": "-112",
-        "total_odds": "-105",
+        "total_odds": "-115",
         "home_spread_odds": "-112",
         "away_spread_odds": "-108",
-        "over_odds": "-105",
-        "under_odds": "-115"
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Milwaukee Bucks",
@@ -93,8 +93,8 @@
         "proj_total": 214.6,
         "spread_pick": "Milwaukee Bucks +10.5",
         "spread_edge": -2.1,
-        "total_pick": "UNDER 229.5",
-        "total_edge": -14.9
+        "total_pick": "UNDER 228.5",
+        "total_edge": -13.9
       },
       "home": {
         "name": "Atlanta Hawks",
@@ -257,8 +257,8 @@
         "provider": "DraftKings",
         "spread": "DEN -2.5",
         "total": "O/U 230.5",
-        "home_ml": "+114",
-        "away_ml": "-135",
+        "home_ml": "+110",
+        "away_ml": "-130",
         "home_spread": 2.5,
         "spread_odds": "-112",
         "total_odds": "-113",
@@ -269,8 +269,8 @@
       },
       "edge": {
         "team": "Minnesota Timberwolves",
-        "edge_pct": 6.4,
-        "implied_pct": 46.7,
+        "edge_pct": 5.5,
+        "implied_pct": 47.6,
         "is_value": false
       },
       "projections": {
@@ -442,11 +442,11 @@
         "away_ml": "+113",
         "home_spread": -2.5,
         "spread_odds": "-108",
-        "total_odds": "-110",
+        "total_odds": "-105",
         "home_spread_odds": "-108",
         "away_spread_odds": "-112",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Miami Heat",
@@ -496,8 +496,8 @@
         "provider": "DraftKings",
         "spread": "NY -2.5",
         "total": "O/U 213.5",
-        "home_ml": "+106",
-        "away_ml": "-126",
+        "home_ml": "+110",
+        "away_ml": "-130",
         "home_spread": 2.5,
         "spread_odds": "-115",
         "total_odds": "-110",
@@ -508,8 +508,8 @@
       },
       "edge": {
         "team": "Phoenix Suns",
-        "edge_pct": 2.2,
-        "implied_pct": 48.5,
+        "edge_pct": 3.1,
+        "implied_pct": 47.6,
         "is_value": false
       },
       "projections": {
@@ -622,11 +622,11 @@
         "away_ml": "-278",
         "home_spread": 1.5,
         "spread_odds": "-115",
-        "total_odds": "+105",
+        "total_odds": "+102",
         "home_spread_odds": "-115",
         "away_spread_odds": "-105",
-        "over_odds": "+105",
-        "under_odds": "-125"
+        "over_odds": "+102",
+        "under_odds": "-122"
       },
       "edge": {
         "team": "Carolina Hurricanes",
@@ -744,10 +744,10 @@
         "home_ml": "-102",
         "away_ml": "-118",
         "home_spread": 1.5,
-        "spread_odds": "-245",
+        "spread_odds": "-258",
         "total_odds": "-115",
-        "home_spread_odds": "-245",
-        "away_spread_odds": "+200",
+        "home_spread_odds": "-258",
+        "away_spread_odds": "+210",
         "over_odds": "-115",
         "under_odds": "-105"
       },
@@ -1046,10 +1046,10 @@
       "matchup": "Milwaukee Bucks @ Atlanta Hawks",
       "status": "12/31 - 3:00 PM EST",
       "market": "TOTAL",
-      "pick": "UNDER 229.5 (-115)",
-      "edge_label": "+14.9 pts vs O/U",
-      "reason": "Line: O/U 229.5 \u00b7 Proj total 214.6",
-      "score": 26.82,
+      "pick": "UNDER 228.5 (-105)",
+      "edge_label": "+13.9 pts vs O/U",
+      "reason": "Line: O/U 228.5 \u00b7 Proj total 214.6",
+      "score": 25.02,
       "is_top": true
     },
     {
@@ -1101,7 +1101,7 @@
       "matchup": "Washington Capitals @ Columbus Blue Jackets",
       "status": "12/31 - 2:00 PM EST",
       "market": "SPREAD",
-      "pick": "Columbus Blue Jackets +1.5 (-245)",
+      "pick": "Columbus Blue Jackets +1.5 (-258)",
       "edge_label": "+1.7 goals vs line",
       "reason": "Line: WSH -118 \u00b7 Proj margin +0.2",
       "score": 17.0,
