@@ -1206,8 +1206,8 @@
     "matchup": "San Antonio Spurs @ Charlotte Hornets",
     "pick": "OVER 206.5 (-105)",
     "odds": "-105",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.95
   },
   {
     "id": "2026-12-31|NBA|TOTAL|Milwaukee Bucks @ Atlanta Hawks",
