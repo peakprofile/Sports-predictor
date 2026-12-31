@@ -1197,5 +1197,93 @@
     "odds": "-112",
     "status": "WIN",
     "profit_units": 0.89
+  },
+  {
+    "id": "2026-12-31|NBA|TOTAL|San Antonio Spurs @ Charlotte Hornets",
+    "date": "2026-12-31",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "San Antonio Spurs @ Charlotte Hornets",
+    "pick": "OVER 206.5 (-105)",
+    "odds": "-105",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-31|NBA|TOTAL|Milwaukee Bucks @ Atlanta Hawks",
+    "date": "2026-12-31",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Milwaukee Bucks @ Atlanta Hawks",
+    "pick": "UNDER 228.5 (-106)",
+    "odds": "-106",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-31|NBA|TOTAL|LA Clippers @ Cleveland Cavaliers",
+    "date": "2026-12-31",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "LA Clippers @ Cleveland Cavaliers",
+    "pick": "UNDER 229.5 (-114)",
+    "odds": "-114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-31|NBA|ML|Miami Heat @ Oklahoma City Thunder",
+    "date": "2026-12-31",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Miami Heat @ Oklahoma City Thunder",
+    "pick": "Miami Heat (+114)",
+    "odds": "+114",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-31|NBA|TOTAL|Denver Nuggets @ Minnesota Timberwolves",
+    "date": "2026-12-31",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Denver Nuggets @ Minnesota Timberwolves",
+    "pick": "UNDER 231.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-31|NBA|TOTAL|Brooklyn Nets @ Sacramento Kings",
+    "date": "2026-12-31",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Brooklyn Nets @ Sacramento Kings",
+    "pick": "UNDER 224.5 (-106)",
+    "odds": "-106",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-31|NHL|SPREAD|Washington Capitals @ Columbus Blue Jackets",
+    "date": "2026-12-31",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Washington Capitals @ Columbus Blue Jackets",
+    "pick": "Columbus Blue Jackets +1.5 (-258)",
+    "odds": "-258",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2026-12-31|NHL|SPREAD|Colorado Avalanche @ Utah Mammoth",
+    "date": "2026-12-31",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Colorado Avalanche @ Utah Mammoth",
+    "pick": "Utah Mammoth +1.5 (-230)",
+    "odds": "-230",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
