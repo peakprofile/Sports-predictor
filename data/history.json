@@ -1184,8 +1184,8 @@
     "matchup": "Washington Capitals @ New York Islanders",
     "pick": "New York Islanders +1.5 (-218)",
     "odds": "-218",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-30|NBA|TOTAL|New York Knicks @ Utah Jazz",
