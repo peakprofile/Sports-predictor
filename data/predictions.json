@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 14:38 UTC",
+  "updated_at": "2027-01-01 14:45 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -7,23 +7,23 @@
       "status": "1/1 - 5:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "San Antonio Spurs -12.5",
+        "provider": "Draft Kings",
+        "spread": "SA -12.5",
         "total": "O/U 217.5",
-        "home_ml": "+520",
-        "away_ml": "-720",
+        "home_ml": "+498",
+        "away_ml": "-690",
         "home_spread": 12.5,
-        "spread_odds": "-106",
-        "total_odds": "-118",
-        "home_spread_odds": "-106",
-        "away_spread_odds": "-114",
-        "over_odds": "-118",
-        "under_odds": "-104"
+        "spread_odds": "-105",
+        "total_odds": "-115",
+        "home_spread_odds": "-105",
+        "away_spread_odds": "-115",
+        "over_odds": "-115",
+        "under_odds": "-105"
       },
       "edge": {
         "team": "Washington Wizards",
-        "edge_pct": 0.8,
-        "implied_pct": 16.1,
+        "edge_pct": 0.2,
+        "implied_pct": 16.7,
         "is_value": false
       },
       "projections": {
@@ -74,23 +74,23 @@
       "status": "1/1 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Detroit Pistons -7.5",
-        "total": "O/U 210.5",
-        "home_ml": "-260",
-        "away_ml": "+215",
+        "provider": "Draft Kings",
+        "spread": "DET -7.5",
+        "total": "O/U 211.5",
+        "home_ml": "-268",
+        "away_ml": "+220",
         "home_spread": -7.5,
-        "spread_odds": "-106",
-        "total_odds": "-110",
-        "home_spread_odds": "-106",
-        "away_spread_odds": "-114",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "spread_odds": "-105",
+        "total_odds": "-112",
+        "home_spread_odds": "-105",
+        "away_spread_odds": "-115",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Orlando Magic",
-        "edge_pct": 6.4,
-        "implied_pct": 31.7,
+        "edge_pct": 6.9,
+        "implied_pct": 31.2,
         "is_value": false
       },
       "projections": {
@@ -100,8 +100,8 @@
         "proj_total": 220.7,
         "spread_pick": "Orlando Magic +7.5",
         "spread_edge": -2.1,
-        "total_pick": "OVER 210.5",
-        "total_edge": 10.2
+        "total_pick": "OVER 211.5",
+        "total_edge": 9.2
       },
       "home": {
         "name": "Detroit Pistons",
@@ -138,23 +138,23 @@
       "status": "1/1 - 7:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Toronto Raptors -8.5",
-        "total": "O/U 217.5",
-        "home_ml": "-335",
-        "away_ml": "+270",
+        "provider": "Draft Kings",
+        "spread": "TOR -8.5",
+        "total": "O/U 218.5",
+        "home_ml": "-345",
+        "away_ml": "+277",
         "home_spread": -8.5,
-        "spread_odds": "-110",
-        "total_odds": "-114",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-114",
-        "under_odds": "-106"
+        "spread_odds": "-115",
+        "total_odds": "-108",
+        "home_spread_odds": "-115",
+        "away_spread_odds": "-105",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "LA Clippers",
-        "edge_pct": 11.7,
-        "implied_pct": 27.0,
+        "edge_pct": 12.2,
+        "implied_pct": 26.5,
         "is_value": true
       },
       "projections": {
@@ -164,8 +164,8 @@
         "proj_total": 213.7,
         "spread_pick": "LA Clippers +8.5",
         "spread_edge": -5.9,
-        "total_pick": "UNDER 217.5",
-        "total_edge": -3.8
+        "total_pick": "UNDER 218.5",
+        "total_edge": -4.8
       },
       "home": {
         "name": "Toronto Raptors",
@@ -200,23 +200,23 @@
       "status": "1/1 - 8:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Philadelphia 76ers -11.5",
-        "total": "O/U 227.5",
-        "home_ml": "+460",
-        "away_ml": "-620",
-        "home_spread": 11.5,
-        "spread_odds": "-112",
-        "total_odds": "-110",
-        "home_spread_odds": "-112",
-        "away_spread_odds": "-108",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "provider": "Draft Kings",
+        "spread": "PHI -12.5",
+        "total": "O/U 228.5",
+        "home_ml": "+481",
+        "away_ml": "-660",
+        "home_spread": 12.5,
+        "spread_odds": "-107",
+        "total_odds": "-108",
+        "home_spread_odds": "-107",
+        "away_spread_odds": "-113",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "Milwaukee Bucks",
-        "edge_pct": -0.8,
-        "implied_pct": 17.9,
+        "edge_pct": -0.1,
+        "implied_pct": 17.2,
         "is_value": false
       },
       "projections": {
@@ -224,10 +224,10 @@
         "proj_away": 113.5,
         "proj_margin": -7.3,
         "proj_total": 219.8,
-        "spread_pick": "Milwaukee Bucks +11.5",
-        "spread_edge": 4.2,
-        "total_pick": "UNDER 227.5",
-        "total_edge": -7.7
+        "spread_pick": "Milwaukee Bucks +12.5",
+        "spread_edge": 5.2,
+        "total_pick": "UNDER 228.5",
+        "total_edge": -8.7
       },
       "home": {
         "name": "Milwaukee Bucks",
@@ -261,23 +261,23 @@
       "status": "1/1 - 8:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Houston Rockets -13.5",
-        "total": "O/U 220.5",
-        "home_ml": "-720",
-        "away_ml": "+520",
-        "home_spread": -13.5,
-        "spread_odds": "-110",
-        "total_odds": "-110",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
-        "over_odds": "-110",
-        "under_odds": "-110"
+        "provider": "Draft Kings",
+        "spread": "HOU -14.5",
+        "total": "O/U 221.5",
+        "home_ml": "-800",
+        "away_ml": "+556",
+        "home_spread": -14.5,
+        "spread_odds": "-105",
+        "total_odds": "-105",
+        "home_spread_odds": "-105",
+        "away_spread_odds": "-115",
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Dallas Mavericks",
-        "edge_pct": 18.2,
-        "implied_pct": 16.1,
+        "edge_pct": 19.1,
+        "implied_pct": 15.2,
         "is_value": true
       },
       "projections": {
@@ -285,10 +285,10 @@
         "proj_away": 109.2,
         "proj_margin": 7.6,
         "proj_total": 226.1,
-        "spread_pick": "Dallas Mavericks +13.5",
-        "spread_edge": -5.9,
-        "total_pick": "OVER 220.5",
-        "total_edge": 5.6
+        "spread_pick": "Dallas Mavericks +14.5",
+        "spread_edge": -6.9,
+        "total_pick": "OVER 221.5",
+        "total_edge": 4.6
       },
       "home": {
         "name": "Houston Rockets",
@@ -325,23 +325,23 @@
       "status": "1/1 - 9:30 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "FanDuel",
-        "spread": "Boston Celtics -8.5",
+        "provider": "Draft Kings",
+        "spread": "BOS -8.5",
         "total": "O/U 225.5",
-        "home_ml": "+295",
-        "away_ml": "-370",
+        "home_ml": "+278",
+        "away_ml": "-348",
         "home_spread": 8.5,
-        "spread_odds": "-110",
+        "spread_odds": "-112",
         "total_odds": "-110",
-        "home_spread_odds": "-110",
-        "away_spread_odds": "-110",
+        "home_spread_odds": "-112",
+        "away_spread_odds": "-108",
         "over_odds": "-110",
         "under_odds": "-110"
       },
       "edge": {
         "team": "Boston Celtics",
-        "edge_pct": 7.5,
-        "implied_pct": 78.7,
+        "edge_pct": 8.5,
+        "implied_pct": 77.7,
         "is_value": false
       },
       "projections": {
@@ -389,8 +389,8 @@
       "status": "1/1 - 2:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "Florida Panthers -1.5",
+        "provider": "Draft Kings",
+        "spread": "FLA -125",
         "total": "O/U 6.5",
         "home_ml": "+105",
         "away_ml": "-125",
@@ -443,8 +443,8 @@
       "status": "1/1 - 3:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "Boston Bruins -1.5",
+        "provider": "Draft Kings",
+        "spread": "BOS -155",
         "total": "O/U 6.5",
         "home_ml": "+130",
         "away_ml": "-155",
@@ -504,8 +504,8 @@
       "status": "1/1 - 4:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "New Jersey Devils -1.5",
+        "provider": "Draft Kings",
+        "spread": "NJ -148",
         "total": "O/U 6.5",
         "home_ml": "+124",
         "away_ml": "-148",
@@ -565,8 +565,8 @@
       "status": "1/1 - 4:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "San Jose Sharks -1.5",
+        "provider": "Draft Kings",
+        "spread": "SJ -112",
         "total": "O/U 6.5",
         "home_ml": "-112",
         "away_ml": "-108",
@@ -623,8 +623,8 @@
       "status": "1/1 - 6:00 PM EST",
       "state": "pre",
       "odds": {
-        "provider": "DraftKings",
-        "spread": "Minnesota Wild -1.5",
+        "provider": "Draft Kings",
+        "spread": "MIN -218",
         "total": "O/U 6.5",
         "home_ml": "+180",
         "away_ml": "-218",
