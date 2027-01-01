@@ -1250,8 +1250,8 @@
     "matchup": "Denver Nuggets @ Minnesota Timberwolves",
     "pick": "UNDER 231.5 (-110)",
     "odds": "-110",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-31|NBA|TOTAL|Brooklyn Nets @ Sacramento Kings",
