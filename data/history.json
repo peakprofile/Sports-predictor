@@ -1285,5 +1285,93 @@
     "odds": "-230",
     "status": "WIN",
     "profit_units": 0.43
+  },
+  {
+    "id": "2027-01-01|NBA|ML|Dallas Mavericks @ Houston Rockets",
+    "date": "2027-01-01",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Dallas Mavericks @ Houston Rockets",
+    "pick": "Dallas Mavericks (+520)",
+    "odds": "+520",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-01|NBA|TOTAL|Orlando Magic @ Detroit Pistons",
+    "date": "2027-01-01",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Orlando Magic @ Detroit Pistons",
+    "pick": "OVER 210.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-01|NHL|SPREAD|Boston Bruins @ Chicago Blackhawks",
+    "date": "2027-01-01",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Boston Bruins @ Chicago Blackhawks",
+    "pick": "Chicago Blackhawks +1.5 (-205)",
+    "odds": "-205",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-01|NHL|SPREAD|Florida Panthers @ Nashville Predators",
+    "date": "2027-01-01",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Florida Panthers @ Nashville Predators",
+    "pick": "Nashville Predators +1.5 (-238)",
+    "odds": "-238",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-01|NBA|SPREAD|LA Clippers @ Toronto Raptors",
+    "date": "2027-01-01",
+    "sport": "NBA",
+    "market": "SPREAD",
+    "matchup": "LA Clippers @ Toronto Raptors",
+    "pick": "LA Clippers +8.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-01|NHL|SPREAD|New Jersey Devils @ Anaheim Ducks",
+    "date": "2027-01-01",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "New Jersey Devils @ Anaheim Ducks",
+    "pick": "Anaheim Ducks +1.5 (-205)",
+    "odds": "-205",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-01|NBA|TOTAL|Philadelphia 76ers @ Milwaukee Bucks",
+    "date": "2027-01-01",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Philadelphia 76ers @ Milwaukee Bucks",
+    "pick": "UNDER 227.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-01|NHL|SPREAD|Philadelphia Flyers @ San Jose Sharks",
+    "date": "2027-01-01",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Philadelphia Flyers @ San Jose Sharks",
+    "pick": "Philadelphia Flyers +1.5 (-270)",
+    "odds": "-270",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
