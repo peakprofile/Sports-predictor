@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 16:40 UTC",
+  "updated_at": "2027-01-01 18:38 UTC",
   "games": [
     {
       "sport": "NBA",
@@ -8,38 +8,38 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "SA -12.5",
-        "total": "O/U 217.5",
-        "home_ml": "+498",
-        "away_ml": "-690",
-        "home_spread": 12.5,
-        "spread_odds": "-105",
-        "total_odds": "-107",
-        "home_spread_odds": "-105",
-        "away_spread_odds": "-115",
-        "over_odds": "-107",
-        "under_odds": "-113"
+        "spread": "SA -11.5",
+        "total": "O/U 216.5",
+        "home_ml": "+404",
+        "away_ml": "-534",
+        "home_spread": 11.5,
+        "spread_odds": "-108",
+        "total_odds": "-112",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
+        "over_odds": "-112",
+        "under_odds": "-108"
       },
       "edge": {
         "team": "Washington Wizards",
-        "edge_pct": 0.2,
-        "implied_pct": 16.7,
+        "edge_pct": 0.7,
+        "implied_pct": 19.8,
         "is_value": false
       },
       "projections": {
         "proj_home": 107.0,
-        "proj_away": 114.8,
-        "proj_margin": -7.7,
-        "proj_total": 221.8,
-        "spread_pick": "Washington Wizards +12.5",
-        "spread_edge": 4.8,
-        "total_pick": "OVER 217.5",
-        "total_edge": 4.3
+        "proj_away": 112.4,
+        "proj_margin": -5.3,
+        "proj_total": 219.4,
+        "spread_pick": "Washington Wizards +11.5",
+        "spread_edge": 6.2,
+        "total_pick": "OVER 216.5",
+        "total_edge": 2.9
       },
       "home": {
         "name": "Washington Wizards",
         "record": "12-22",
-        "win_prob": 16.9,
+        "win_prob": 20.6,
         "injury_penalty": 22.0,
         "injuries": [
           "Draymond Green (PF) \u2014 Out",
@@ -56,17 +56,19 @@
       "away": {
         "name": "San Antonio Spurs",
         "record": "30-6",
-        "win_prob": 83.1,
-        "injury_penalty": 13.5,
+        "win_prob": 79.4,
+        "injury_penalty": 21.5,
         "injuries": [
-          "Jayden Quaintance (F) \u2014 Out",
+          "Julian Champagnie (F) \u2014 Out",
           "Keldon Johnson (F) \u2014 Out",
+          "Stephon Castle (G) \u2014 Out",
+          "Jayden Quaintance (F) \u2014 Out",
           "Maliq Brown (F) \u2014 Day-To-Day",
           "De'Aaron Fox (G) \u2014 Out"
         ]
       },
       "pick": "San Antonio Spurs",
-      "confidence": 83.1
+      "confidence": 79.4
     },
     {
       "sport": "NBA",
@@ -75,17 +77,17 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "DET -7.5",
-        "total": "O/U 211.5",
+        "spread": "DET -6.5",
+        "total": "O/U 213.5",
         "home_ml": "-259",
         "away_ml": "+212",
-        "home_spread": -7.5,
-        "spread_odds": "-103",
-        "total_odds": "-112",
-        "home_spread_odds": "-103",
-        "away_spread_odds": "-118",
-        "over_odds": "-112",
-        "under_odds": "-108"
+        "home_spread": -6.5,
+        "spread_odds": "-112",
+        "total_odds": "-105",
+        "home_spread_odds": "-112",
+        "away_spread_odds": "-108",
+        "over_odds": "-105",
+        "under_odds": "-115"
       },
       "edge": {
         "team": "Orlando Magic",
@@ -98,10 +100,10 @@
         "proj_away": 107.6,
         "proj_margin": 5.4,
         "proj_total": 220.7,
-        "spread_pick": "Orlando Magic +7.5",
-        "spread_edge": -2.1,
-        "total_pick": "OVER 211.5",
-        "total_edge": 9.2
+        "spread_pick": "Orlando Magic +6.5",
+        "spread_edge": -1.1,
+        "total_pick": "OVER 213.5",
+        "total_edge": 7.2
       },
       "home": {
         "name": "Detroit Pistons",
@@ -140,37 +142,37 @@
       "odds": {
         "provider": "DraftKings",
         "spread": "TOR -9.5",
-        "total": "O/U 219.5",
-        "home_ml": "-405",
-        "away_ml": "+319",
+        "total": "O/U 218.5",
+        "home_ml": "-382",
+        "away_ml": "+302",
         "home_spread": -9.5,
-        "spread_odds": "-112",
-        "total_odds": "-106",
-        "home_spread_odds": "-112",
-        "away_spread_odds": "-108",
-        "over_odds": "-106",
-        "under_odds": "-114"
+        "spread_odds": "-108",
+        "total_odds": "-108",
+        "home_spread_odds": "-108",
+        "away_spread_odds": "-112",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "LA Clippers",
-        "edge_pct": 14.9,
-        "implied_pct": 23.9,
-        "is_value": true
+        "edge_pct": 9.4,
+        "implied_pct": 24.9,
+        "is_value": false
       },
       "projections": {
         "proj_home": 108.2,
-        "proj_away": 105.6,
-        "proj_margin": 2.6,
-        "proj_total": 213.7,
+        "proj_away": 103.6,
+        "proj_margin": 4.6,
+        "proj_total": 211.8,
         "spread_pick": "LA Clippers +9.5",
-        "spread_edge": -6.9,
-        "total_pick": "UNDER 219.5",
-        "total_edge": -5.8
+        "spread_edge": -4.9,
+        "total_pick": "UNDER 218.5",
+        "total_edge": -6.7
       },
       "home": {
         "name": "Toronto Raptors",
         "record": "14-19",
-        "win_prob": 61.2,
+        "win_prob": 65.8,
         "injury_penalty": 22.0,
         "injuries": [
           "Jakob Poeltl (C) \u2014 Day-To-Day",
@@ -183,16 +185,17 @@
       "away": {
         "name": "LA Clippers",
         "record": "6-27",
-        "win_prob": 38.8,
-        "injury_penalty": 9.5,
+        "win_prob": 34.2,
+        "injury_penalty": 16.0,
         "injuries": [
-          "Baba Miller (F) \u2014 Day-To-Day",
+          "Baba Miller (F) \u2014 Out",
+          "Darius Garland (G) \u2014 Out",
           "Bradley Beal (G) \u2014 Out",
           "Jordan Miller (G) \u2014 Out"
         ]
       },
       "pick": "Toronto Raptors",
-      "confidence": 61.2
+      "confidence": 65.8
     },
     {
       "sport": "NBA",
@@ -276,26 +279,27 @@
       },
       "edge": {
         "team": "Dallas Mavericks",
-        "edge_pct": 18.5,
+        "edge_pct": 19.5,
         "implied_pct": 15.8,
         "is_value": true
       },
       "projections": {
-        "proj_home": 116.9,
+        "proj_home": 116.4,
         "proj_away": 109.2,
-        "proj_margin": 7.6,
-        "proj_total": 226.1,
+        "proj_margin": 7.2,
+        "proj_total": 225.6,
         "spread_pick": "Dallas Mavericks +13.5",
-        "spread_edge": -5.9,
+        "spread_edge": -6.3,
         "total_pick": "OVER 219.5",
-        "total_edge": 6.6
+        "total_edge": 6.1
       },
       "home": {
         "name": "Houston Rockets",
         "record": "22-11",
-        "win_prob": 65.7,
-        "injury_penalty": 6.0,
+        "win_prob": 64.7,
+        "injury_penalty": 7.5,
         "injuries": [
+          "Marcus Smart (G) \u2014 Day-To-Day",
           "Tari Eason (F) \u2014 Day-To-Day",
           "Julian Phillips (F) \u2014 Day-To-Day"
         ]
@@ -303,7 +307,7 @@
       "away": {
         "name": "Dallas Mavericks",
         "record": "20-11",
-        "win_prob": 34.3,
+        "win_prob": 35.3,
         "injury_penalty": 22.0,
         "injuries": [
           "Tobi Lawal (F) \u2014 Out",
@@ -317,7 +321,7 @@
         ]
       },
       "pick": "Houston Rockets",
-      "confidence": 65.7
+      "confidence": 64.7
     },
     {
       "sport": "NBA",
@@ -328,20 +332,20 @@
         "provider": "DraftKings",
         "spread": "BOS -8.5",
         "total": "O/U 225.5",
-        "home_ml": "+278",
-        "away_ml": "-348",
+        "home_ml": "+293",
+        "away_ml": "-369",
         "home_spread": 8.5,
         "spread_odds": "-105",
-        "total_odds": "-115",
+        "total_odds": "-110",
         "home_spread_odds": "-105",
         "away_spread_odds": "-115",
-        "over_odds": "-115",
-        "under_odds": "-106"
+        "over_odds": "-110",
+        "under_odds": "-110"
       },
       "edge": {
         "team": "Boston Celtics",
-        "edge_pct": 8.5,
-        "implied_pct": 77.7,
+        "edge_pct": 7.5,
+        "implied_pct": 78.7,
         "is_value": false
       },
       "projections": {
@@ -395,12 +399,12 @@
         "home_ml": "+120",
         "away_ml": "-142",
         "home_spread": 1.5,
-        "spread_odds": "-218",
-        "total_odds": "+105",
-        "home_spread_odds": "-218",
-        "away_spread_odds": "+180",
-        "over_odds": "+105",
-        "under_odds": "-125"
+        "spread_odds": "-205",
+        "total_odds": "-108",
+        "home_spread_odds": "-205",
+        "away_spread_odds": "+170",
+        "over_odds": "-108",
+        "under_odds": "-112"
       },
       "edge": {
         "team": "Nashville Predators",
@@ -446,22 +450,22 @@
       "state": "pre",
       "odds": {
         "provider": "DraftKings",
-        "spread": "BOS -142",
+        "spread": "BOS -135",
         "total": "O/U 6.5",
-        "home_ml": "+120",
-        "away_ml": "-142",
+        "home_ml": "+114",
+        "away_ml": "-135",
         "home_spread": 1.5,
-        "spread_odds": "-205",
+        "spread_odds": "-218",
         "total_odds": "+105",
-        "home_spread_odds": "-205",
-        "away_spread_odds": "+170",
+        "home_spread_odds": "-218",
+        "away_spread_odds": "+180",
         "over_odds": "+105",
         "under_odds": "-125"
       },
       "edge": {
         "team": "Chicago Blackhawks",
-        "edge_pct": 0.1,
-        "implied_pct": 45.5,
+        "edge_pct": -1.2,
+        "implied_pct": 46.7,
         "is_value": false
       },
       "projections": {
@@ -513,11 +517,11 @@
         "away_ml": "-148",
         "home_spread": 1.5,
         "spread_odds": "-205",
-        "total_odds": "-130",
+        "total_odds": "-135",
         "home_spread_odds": "-205",
         "away_spread_odds": "+170",
-        "over_odds": "-130",
-        "under_odds": "+110"
+        "over_odds": "-135",
+        "under_odds": "+114"
       },
       "edge": {
         "team": "New Jersey Devils",
