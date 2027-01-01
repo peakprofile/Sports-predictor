@@ -1239,8 +1239,8 @@
     "matchup": "Miami Heat @ Oklahoma City Thunder",
     "pick": "Miami Heat (+114)",
     "odds": "+114",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "LOSS",
+    "profit_units": -1.0
   },
   {
     "id": "2026-12-31|NBA|TOTAL|Denver Nuggets @ Minnesota Timberwolves",
