@@ -1373,5 +1373,93 @@
     "odds": "-270",
     "status": "WIN",
     "profit_units": 0.37
+  },
+  {
+    "id": "2027-01-02|NHL|ML|Toronto Maple Leafs @ San Jose Sharks",
+    "date": "2027-01-02",
+    "sport": "NHL",
+    "market": "ML",
+    "matchup": "Toronto Maple Leafs @ San Jose Sharks",
+    "pick": "San Jose Sharks (+120)",
+    "odds": "+120",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-02|NBA|ML|Brooklyn Nets @ Golden State Warriors",
+    "date": "2027-01-02",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Brooklyn Nets @ Golden State Warriors",
+    "pick": "Brooklyn Nets (+265)",
+    "odds": "+265",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-02|NBA|TOTAL|Utah Jazz @ Oklahoma City Thunder",
+    "date": "2027-01-02",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Utah Jazz @ Oklahoma City Thunder",
+    "pick": "UNDER 230.5 (-115)",
+    "odds": "-115",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-02|NHL|SPREAD|New York Islanders @ Seattle Kraken",
+    "date": "2027-01-02",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "New York Islanders @ Seattle Kraken",
+    "pick": "Seattle Kraken +1.5 (-230)",
+    "odds": "-230",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-02|NBA|ML|Dallas Mavericks @ Atlanta Hawks",
+    "date": "2027-01-02",
+    "sport": "NBA",
+    "market": "ML",
+    "matchup": "Dallas Mavericks @ Atlanta Hawks",
+    "pick": "Dallas Mavericks (+190)",
+    "odds": "+190",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-02|NHL|SPREAD|Colorado Avalanche @ Vegas Golden Knights",
+    "date": "2027-01-02",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Colorado Avalanche @ Vegas Golden Knights",
+    "pick": "Vegas Golden Knights +1.5 (-225)",
+    "odds": "-225",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-02|NHL|SPREAD|Edmonton Oilers @ Detroit Red Wings",
+    "date": "2027-01-02",
+    "sport": "NHL",
+    "market": "SPREAD",
+    "matchup": "Edmonton Oilers @ Detroit Red Wings",
+    "pick": "Detroit Red Wings +1.5 (-218)",
+    "odds": "-218",
+    "status": "PENDING",
+    "profit_units": 0.0
+  },
+  {
+    "id": "2027-01-02|NBA|TOTAL|Sacramento Kings @ Phoenix Suns",
+    "date": "2027-01-02",
+    "sport": "NBA",
+    "market": "TOTAL",
+    "matchup": "Sacramento Kings @ Phoenix Suns",
+    "pick": "UNDER 225.5 (-110)",
+    "odds": "-110",
+    "status": "PENDING",
+    "profit_units": 0.0
   }
 ]
