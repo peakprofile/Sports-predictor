@@ -1316,8 +1316,8 @@
     "matchup": "Boston Bruins @ Chicago Blackhawks",
     "pick": "Chicago Blackhawks +1.5 (-205)",
     "odds": "-205",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.49
   },
   {
     "id": "2027-01-01|NHL|SPREAD|Florida Panthers @ Nashville Predators",
@@ -1349,8 +1349,8 @@
     "matchup": "New Jersey Devils @ Anaheim Ducks",
     "pick": "Anaheim Ducks +1.5 (-205)",
     "odds": "-205",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.49
   },
   {
     "id": "2027-01-01|NBA|TOTAL|Philadelphia 76ers @ Milwaukee Bucks",
@@ -1371,7 +1371,7 @@
     "matchup": "Philadelphia Flyers @ San Jose Sharks",
     "pick": "Philadelphia Flyers +1.5 (-270)",
     "odds": "-270",
-    "status": "PENDING",
-    "profit_units": 0.0
+    "status": "WIN",
+    "profit_units": 0.37
   }
 ]
